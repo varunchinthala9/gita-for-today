@@ -1,0 +1,85 @@
+{
+  "id": "BG-3-35",
+  "chapter": 3,
+  "verse": 35,
+  "sanskrit": [
+    "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।",
+    "स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥"
+  ],
+  "english": [
+    "Better your own path, though imperfect, than another's walked well.",
+    "Better to fall on your own path; another's path is full of fear."
+  ],
+  "beats": [
+    {
+      "shot": "feed",
+      "key": "b1"
+    },
+    {
+      "shot": "couch",
+      "key": "b2"
+    },
+    {
+      "shot": "crossroads",
+      "key": "b3"
+    },
+    {
+      "shot": "kuru_wide",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "kuru_close",
+      "key": "b7"
+    },
+    {
+      "shot": "painter",
+      "key": "b8"
+    },
+    {
+      "shot": "run",
+      "key": "b9"
+    },
+    {
+      "shot": "peak",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Scroll for one minute. Someone bought a car. Someone got promoted.",
+        "b2": "And suddenly, your own life feels small.",
+        "b3": "Engineer. Doctor. MBA abroad. Whose dream are you really chasing?",
+        "b4": "Krishna's advice here is surprisingly direct.",
+        "b5": "Better your own path, even done imperfectly, than someone else's done perfectly.",
+        "b6": "Living another person's life is full of fear.",
+        "b7": "Arjuna was a warrior. Running away from his duty was never his path.",
+        "b8": "Find what's truly yours. The thing you'd do, even if no one was watching.",
+        "b9": "Then grow at your own pace, on your own road.",
+        "b10": "Your path. Your pace. Your life.",
+        "b11": "Run your own race."
+      }
+    }
+  }
+}

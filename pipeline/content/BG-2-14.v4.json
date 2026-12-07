@@ -1,0 +1,85 @@
+{
+  "id": "BG-2-14",
+  "chapter": 2,
+  "verse": 14,
+  "sanskrit": [
+    "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।",
+    "आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥"
+  ],
+  "english": [
+    "Contact with the senses brings cold and heat, pleasure and pain.",
+    "They come and go, they never last. Endure them bravely, Arjuna."
+  ],
+  "beats": [
+    {
+      "shot": "sun_walk",
+      "key": "b1"
+    },
+    {
+      "shot": "rain",
+      "key": "b2"
+    },
+    {
+      "shot": "rejected",
+      "key": "b3"
+    },
+    {
+      "shot": "kuru_wide",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "kuru_close",
+      "key": "b7"
+    },
+    {
+      "shot": "sky_clear",
+      "key": "b8"
+    },
+    {
+      "shot": "calm_walk",
+      "key": "b9"
+    },
+    {
+      "shot": "lotus",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Some days, everything goes right.",
+        "b2": "And some days, it all falls apart.",
+        "b3": "A rejection. A harsh word. A day that just hurts.",
+        "b4": "Krishna gave Arjuna a simple truth for days like these.",
+        "b5": "Heat and cold, pleasure and pain. They come from our senses touching the world.",
+        "b6": "They come, and they go. They never last. So bear them bravely.",
+        "b7": "Like winter turning into summer, every feeling passes.",
+        "b8": "The storm you're in right now? It's already moving.",
+        "b9": "Don't let one bad day decide who you are. Or one good day, either.",
+        "b10": "Stay steady. Breathe. Keep going.",
+        "b11": "It comes. It goes. Stay steady."
+      }
+    }
+  }
+}

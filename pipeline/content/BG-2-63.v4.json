@@ -1,0 +1,85 @@
+{
+  "id": "BG-2-63",
+  "chapter": 2,
+  "verse": 63,
+  "sanskrit": [
+    "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।",
+    "स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥"
+  ],
+  "english": [
+    "From anger comes delusion; from delusion, loss of memory.",
+    "From lost memory, reason is ruined; and when reason is gone, one is lost."
+  ],
+  "beats": [
+    {
+      "shot": "traffic",
+      "key": "b1"
+    },
+    {
+      "shot": "angry_text",
+      "key": "b2"
+    },
+    {
+      "shot": "regret",
+      "key": "b3"
+    },
+    {
+      "shot": "kuru_wide",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "kuru_close",
+      "key": "b7"
+    },
+    {
+      "shot": "breathe",
+      "key": "b8"
+    },
+    {
+      "shot": "calm_walk",
+      "key": "b9"
+    },
+    {
+      "shot": "lotus",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Someone cuts you off in traffic. Your blood starts to boil.",
+        "b2": "You fire off a message you can't take back.",
+        "b3": "And an hour later, you wonder why you ever said it.",
+        "b4": "Krishna explained exactly how this happens.",
+        "b5": "From anger comes confusion. And from confusion, you forget yourself.",
+        "b6": "When that memory is lost, reason is destroyed. And when reason goes, you fall.",
+        "b7": "Anger doesn't just hurt others. It clouds your own judgment first.",
+        "b8": "So next time, pause. Take one slow, deep breath.",
+        "b9": "Let the wave pass, before you speak.",
+        "b10": "A calm mind sees clearly.",
+        "b11": "Pause. Breathe. Then respond."
+      }
+    }
+  }
+}

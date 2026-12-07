@@ -1,0 +1,85 @@
+{
+  "id": "BG-2-47",
+  "chapter": 2,
+  "verse": 47,
+  "sanskrit": [
+    "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।",
+    "मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥"
+  ],
+  "english": [
+    "Your right is to action alone, never to its fruits.",
+    "Let results not be your motive, nor cling to inaction."
+  ],
+  "beats": [
+    {
+      "shot": "interview",
+      "key": "b1"
+    },
+    {
+      "shot": "clock",
+      "key": "b2"
+    },
+    {
+      "shot": "night",
+      "key": "b3"
+    },
+    {
+      "shot": "kuru_wide",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "kuru_close",
+      "key": "b7"
+    },
+    {
+      "shot": "focus",
+      "key": "b8"
+    },
+    {
+      "shot": "lotus",
+      "key": "b9"
+    },
+    {
+      "shot": "calm_walk",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You gave it everything. Weeks of late nights, and hard work.",
+        "b2": "And now? The result isn't in your hands.",
+        "b3": "You check your phone again and again. You can't even sleep.",
+        "b4": "Thousands of years ago, on a battlefield, Krishna answered this very question.",
+        "b5": "Your right is to your work, never to its results.",
+        "b6": "So don't work just for the reward. But don't stop working, either.",
+        "b7": "He said this to Arjuna, a warrior so lost in doubt, he had put down his bow.",
+        "b8": "So give the effort your all.",
+        "b9": "And let go of what you can't control.",
+        "b10": "Watch what happens. The worry fades, and your work gets better.",
+        "b11": "The effort is yours. The result... is not."
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "BG-2-47",
+  "chapter": 2,
+  "verse": 47,
+  "sanskrit": [
+    "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।",
+    "मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥"
+  ],
+  "english": [
+    "Your right is to action alone, never to its fruits.",
+    "Let results not be your motive, nor cling to inaction."
+  ],
+  "beats": [
+    {
+      "shot": "interview_close",
+      "key": "b1"
+    },
+    {
+      "shot": "clock",
+      "key": "b2"
+    },
+    {
+      "shot": "night",
+      "key": "b3"
+    },
+    {
+      "shot": "phone",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "kurukshetra",
+      "key": "b7"
+    },
+    {
+      "shot": "kurukshetra_close",
+      "key": "b8"
+    },
+    {
+      "shot": "focus",
+      "key": "b9"
+    },
+    {
+      "shot": "lotus",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "lang": {
+    "te": {
+      "voice": "te-IN-MohanNeural",
+      "rate": "+12%",
+      "cta": "రోజుకో శ్లోకం · Follow",
+      "lines": {
+        "b1": "వారాల తరబడి కష్టపడ్డారు.",
+        "b2": "కానీ ఫలితం మాత్రం మీ చేతిలో లేదు.",
+        "b3": "రిజల్ట్ ఏమవుతుందో అని, రాత్రి నిద్ర కూడా పట్టదు.",
+        "b4": "ఈ ప్రశ్నకు, వేల ఏళ్ల క్రితమే శ్రీకృష్ణుడు సమాధానం చెప్పాడు.",
+        "b5": "నీ పని చేసే హక్కు మాత్రమే నీది. ఫలితం మీద కాదు.",
+        "b6": "ఫలితం కోసమే పని చేయకు. అలాగని, పని మానేయకు.",
+        "b7": "యుద్ధం ముందు గందరగోళంలో ఆయుధాలు వదిలేసిన అర్జునుడికి,",
+        "b8": "కృష్ణుడు చెప్పిన మాట ఇదే.",
+        "b9": "మీ దృష్టి ఫలితం మీద కాదు, ప్రయత్నం మీద పెట్టండి.",
+        "b10": "ఆందోళన తగ్గుతుంది. పని మెరుగవుతుంది.",
+        "b11": "ప్రయత్నం నీది. ఫలితం కాదు."
+      }
+    },
+    "hi": {
+      "voice": "hi-IN-MadhurNeural",
+      "rate": "+15%",
+      "cta": "रोज़ एक श्लोक · Follow",
+      "lines": {
+        "b1": "हफ़्तों तक जी-जान से मेहनत की।",
+        "b2": "लेकिन नतीजा आपके हाथ में नहीं।",
+        "b3": "रिज़ल्ट क्या होगा, इसी चिंता में रात को नींद भी नहीं आती।",
+        "b4": "इसी सवाल का जवाब, हज़ारों साल पहले श्रीकृष्ण ने दिया था।",
+        "b5": "तुम्हारा अधिकार केवल कर्म पर है, फल पर कभी नहीं।",
+        "b6": "फल के लिए कर्म मत करो। और कर्म छोड़ो भी मत।",
+        "b7": "युद्ध से पहले दुविधा में हथियार रख देने वाले अर्जुन से,",
+        "b8": "श्रीकृष्ण ने यही कहा।",
+        "b9": "अपना ध्यान नतीजे पर नहीं, मेहनत पर रखिए।",
+        "b10": "चिंता घटेगी। काम बेहतर होगा।",
+        "b11": "कर्म आपका है। फल नहीं।"
+      }
+    },
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You gave it everything. Weeks of late nights, and hard work.",
+        "b2": "And now? The result isn't in your hands.",
+        "b3": "You check your phone again and again. You can't even sleep.",
+        "b4": "Thousands of years ago, Krishna answered this very question.",
+        "b5": "Your right is to your work, never to its results.",
+        "b6": "So don't work just for the reward. But don't stop working, either.",
+        "b7": "He said this to Arjuna, a warrior so lost in doubt, he dropped his bow before the war.",
+        "b8": "And it changed everything.",
+        "b9": "So give the effort your all, and let go of the outcome.",
+        "b10": "Watch what happens. The worry fades, and your work gets better.",
+        "b11": "The effort is yours. The result... is not."
+      }
+    }
+  }
+}
