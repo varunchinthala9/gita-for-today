@@ -1,0 +1,38 @@
+name: Post next reel
+
+on:
+  schedule:
+    - cron: "0 14 * * *"   # daily 14:00 UTC = 15:00 Berlin (winter) = 19:30 India
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check the token and show what would be posted"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency: post-reel
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish next reel
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
+        run: python poster/post_next.py
+      - name: Save queue
+        run: |
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add poster/queue.json
+          git diff --cached --quiet || (git commit -m "Posted reel" && git push)

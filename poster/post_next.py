@@ -1,0 +1,61 @@
+"""Publish the next unposted reel from poster/queue.json to Instagram (Instagram API with Instagram Login).
+
+Env:
+  IG_TOKEN    long-lived Instagram user access token (GitHub secret)
+  PAGES_BASE  public base URL where videos/ is served, e.g. https://<user>.github.io/<repo>
+  DRY_RUN     "1" = only check the token and print what would be posted
+"""
+import json, os, sys, time, datetime
+import requests
+
+API = "https://graph.instagram.com/v23.0"
+QUEUE = os.path.join(os.path.dirname(__file__), "queue.json")
+
+
+def call(method, path, **params):
+    params["access_token"] = os.environ["IG_TOKEN"]
+    r = requests.request(method, f"{API}/{path}", params=params, timeout=60)
+    data = r.json()
+    if r.status_code >= 400 or "error" in data:
+        sys.exit(f"Instagram API error on {path}: {json.dumps(data.get('error', data))}")
+    return data
+
+
+def main():
+    q = json.load(open(QUEUE, encoding="utf-8"))
+    nxt = next((p for p in q["posts"] if not p.get("posted")), None)
+    me = call("GET", "me", fields="user_id,username")
+    print(f"Logged in as @{me['username']} ({me['user_id']})")
+    if not nxt:
+        print("Queue is empty: nothing to post.")
+        return
+    url = f"{os.environ['PAGES_BASE'].rstrip('/')}/{nxt['video']}"
+    print(f"Next: {nxt['id']} -> {url}")
+    if os.environ.get("DRY_RUN") == "1":
+        print("Dry run: not posting.\n---\n" + nxt["caption"])
+        return
+    head = requests.head(url, timeout=30, allow_redirects=True)
+    if head.status_code != 200:
+        sys.exit(f"Video not reachable at {url} (HTTP {head.status_code})")
+    c = call("POST", f"{me['user_id']}/media", media_type="REELS", video_url=url, caption=nxt["caption"],
+             share_to_feed="true", is_ai_generated="true")
+    cid = c["id"]
+    for _ in range(60):  # Instagram fetches and processes the video; wait until it's ready
+        st = call("GET", cid, fields="status_code,status")
+        print("container status:", st.get("status_code"))
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            sys.exit(f"Processing failed: {st}")
+        time.sleep(10)
+    else:
+        sys.exit("Timed out waiting for Instagram to process the video")
+    pub = call("POST", f"{me['user_id']}/media_publish", creation_id=cid)
+    nxt["posted"] = datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"
+    nxt["media_id"] = pub["id"]
+    json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print(f"Published {nxt['id']} as media {pub['id']}")
+
+
+if __name__ == "__main__":
+    main()
