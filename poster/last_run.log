@@ -1,0 +1,17 @@
+/home/runner/work/gita-for-today/gita-for-today/poster/post_next.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("Run at", datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z", "| dry run:", os.environ.get("DRY_RUN"))
+Run at 2026-12-07T12:16:27Z | dry run: 1
+Logged in as @gita_for.today (17841455576513442)
+Next: BG-2-47 -> https://varunchinthala9.github.io/gita-for-today/videos/BG-2-47_en.mp4
+Video URL check: HTTP 404, text/html; charset=utf-8
+Dry run: not posting.
+---
+You did everything right. And the result still isn't in your hands. 🪷
+
+"Your right is to action alone, never to its fruits." (Bhagavad Gita 2.47)
+
+Give the effort your all, and let go of what you can't control.
+
+Save this for the next time you're waiting on a result.
+
+#bhagavadgita #gita #krishna #shloka #karma #mindset #stoic #motivation #spirituality #hinduism #sanatandharma #anxiety #selfgrowth #wisdom #dailyquotes
