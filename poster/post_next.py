@@ -26,6 +26,7 @@ def call(method, path, **params):
 
 
 def main():
+    print("Run at", datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z", "| dry run:", os.environ.get("DRY_RUN"))
     q = json.load(open(QUEUE, encoding="utf-8"))
     nxt = next((p for p in q["posts"] if not p.get("posted")), None)
     if os.environ.get("IG_USER_ID"):
@@ -39,10 +40,11 @@ def main():
         return
     url = f"{os.environ['PAGES_BASE'].rstrip('/')}/{nxt['video']}"
     print(f"Next: {nxt['id']} -> {url}")
+    head = requests.head(url, timeout=30, allow_redirects=True)
+    print(f"Video URL check: HTTP {head.status_code}, {head.headers.get('content-type')}")
     if os.environ.get("DRY_RUN") == "1":
         print("Dry run: not posting.\n---\n" + nxt["caption"])
         return
-    head = requests.head(url, timeout=30, allow_redirects=True)
     if head.status_code != 200:
         sys.exit(f"Video not reachable at {url} (HTTP {head.status_code})")
     c = call("POST", f"{me['user_id']}/media", media_type="REELS", video_url=url, caption=nxt["caption"],

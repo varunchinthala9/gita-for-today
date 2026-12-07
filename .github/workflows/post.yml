@@ -3,6 +3,8 @@ name: Post next reel
 on:
   schedule:
     - cron: "0 14 * * *"   # daily 14:00 UTC = 15:00 Berlin (winter) = 19:30 India
+  push:
+    paths: ["poster/test-run.txt"]   # pushing this file starts a dry run (nothing is posted)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -27,13 +29,15 @@ jobs:
       - name: Publish next reel
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841455576513442' }}
           PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
-          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
-        run: python poster/post_next.py
-      - name: Save queue
+          DRY_RUN: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run)) && '1' || '0' }}
+        run: python poster/post_next.py 2>&1 | tee poster/last_run.log; exit ${PIPESTATUS[0]}
+      - name: Save queue and log
+        if: always()
         run: |
           git config user.name "reel-bot"
           git config user.email "reel-bot@users.noreply.github.com"
-          git add poster/queue.json
-          git diff --cached --quiet || (git commit -m "Posted reel" && git push)
+          git pull --rebase -q || true
+          git add poster/queue.json poster/last_run.log
+          git diff --cached --quiet || (git commit -m "Reel bot run [skip ci]" && git push)
