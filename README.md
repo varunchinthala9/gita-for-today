@@ -9,9 +9,10 @@ to Instagram through the official Instagram API, then marks it as posted.
 - `.github/workflows/post.yml`: daily schedule (also runnable by hand, as a dry run by default)
 - `.github/workflows/refresh-token.yml`: weekly token refresh
 
-## Secrets (Settings → Secrets and variables → Actions)
-- `IG_TOKEN`: Instagram access token from the Meta app dashboard
-- `GH_PAT` (optional): fine-grained GitHub token for this repo with "Secrets: read and write", so the weekly refresh can save the new token. Without it, regenerate `IG_TOKEN` every ~50 days.
+## Secrets and variables (Settings → Secrets and variables → Actions)
+- Secret `IG_TOKEN`: access token from the Meta app dashboard
+- Variable `IG_USER_ID`: the Instagram account ID (only for the never-expiring system-user token from "Unified login")
+- Secret `GH_PAT` (optional, only for 60-day Instagram-login tokens): fine-grained GitHub token for this repo with "Secrets: read and write", so the weekly refresh can save the new token. Without it, regenerate `IG_TOKEN` every ~50 days.
 
 ## Pause posting
 Actions → "Post next reel" → ⋯ → Disable workflow.

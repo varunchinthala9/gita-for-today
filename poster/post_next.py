@@ -1,14 +1,16 @@
 """Publish the next unposted reel from poster/queue.json to Instagram (Instagram API with Instagram Login).
 
 Env:
-  IG_TOKEN    long-lived Instagram user access token (GitHub secret)
+  IG_TOKEN    access token (GitHub secret): either an Instagram-login token, or a system-user token
+              from "Instagram API with Unified login" (never expires)
+  IG_USER_ID  Instagram account ID (needed for the system-user token; then calls go to graph.facebook.com)
   PAGES_BASE  public base URL where videos/ is served, e.g. https://<user>.github.io/<repo>
   DRY_RUN     "1" = only check the token and print what would be posted
 """
 import json, os, sys, time, datetime
 import requests
 
-API = "https://graph.instagram.com/v23.0"
+API = ("https://graph.facebook.com/v23.0" if os.environ.get("IG_USER_ID") else "https://graph.instagram.com/v23.0")
 QUEUE = os.path.join(os.path.dirname(__file__), "queue.json")
 
 
@@ -24,7 +26,11 @@ def call(method, path, **params):
 def main():
     q = json.load(open(QUEUE, encoding="utf-8"))
     nxt = next((p for p in q["posts"] if not p.get("posted")), None)
-    me = call("GET", "me", fields="user_id,username")
+    if os.environ.get("IG_USER_ID"):
+        acct = call("GET", os.environ["IG_USER_ID"], fields="id,username")
+        me = {"user_id": acct["id"], "username": acct.get("username", "?")}
+    else:
+        me = call("GET", "me", fields="user_id,username")
     print(f"Logged in as @{me['username']} ({me['user_id']})")
     if not nxt:
         print("Queue is empty: nothing to post.")
