@@ -26,9 +26,10 @@ def call(method, path, **params):
 
 
 def main():
-    print("Run at", datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z", "| dry run:", os.environ.get("DRY_RUN"))
+    print("Run at", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "| dry run:", os.environ.get("DRY_RUN"))
     q = json.load(open(QUEUE, encoding="utf-8"))
-    nxt = next((p for p in q["posts"] if not p.get("posted")), None)
+    want = os.environ.get("POST_ID", "").strip()
+    nxt = next((p for p in q["posts"] if not p.get("posted") and (not want or p["id"] == want)), None)
     if os.environ.get("IG_USER_ID"):
         acct = call("GET", os.environ["IG_USER_ID"], fields="id,username")
         me = {"user_id": acct["id"], "username": acct.get("username", "?")}
@@ -61,7 +62,7 @@ def main():
     else:
         sys.exit("Timed out waiting for Instagram to process the video")
     pub = call("POST", f"{me['user_id']}/media_publish", creation_id=cid)
-    nxt["posted"] = datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"
+    nxt["posted"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     nxt["media_id"] = pub["id"]
     json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"Published {nxt['id']} as media {pub['id']}")

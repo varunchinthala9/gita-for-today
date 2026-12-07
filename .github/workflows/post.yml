@@ -1,10 +1,11 @@
-name: Post next reel
+name: Post reel
 
+# Posting is manual for now: a push of poster/post-now.txt with "[post-now]" in the commit message posts one reel
+# (the reel id written in that file, or the next in the queue). A push of poster/test-run.txt is a dry run.
+# To post daily automatically again, add:   schedule: [{cron: "0 14 * * *"}]
 on:
-  schedule:
-    - cron: "0 14 * * *"   # daily 14:00 UTC = 15:00 Berlin (winter) = 19:30 India
   push:
-    paths: ["poster/test-run.txt"]   # pushing this file starts a dry run (nothing is posted)
+    paths: ["poster/test-run.txt", "poster/post-now.txt"]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -31,8 +32,10 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ vars.IG_USER_ID || '17841455576513442' }}
           PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
-          DRY_RUN: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run)) && '1' || '0' }}
-        run: python poster/post_next.py 2>&1 | tee poster/last_run.log; exit ${PIPESTATUS[0]}
+          DRY_RUN: ${{ ((github.event_name == 'push' && !contains(github.event.head_commit.message, '[post-now]')) || (github.event_name == 'workflow_dispatch' && inputs.dry_run)) && '1' || '0' }}
+        run: |
+          export POST_ID=$(head -n1 poster/post-now.txt 2>/dev/null | tr -d '[:space:]')
+          python poster/post_next.py 2>&1 | tee poster/last_run.log; exit ${PIPESTATUS[0]}
       - name: Save queue and log
         if: always()
         run: |
