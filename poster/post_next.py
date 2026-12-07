@@ -10,7 +10,9 @@ Env:
 import json, os, sys, time, datetime
 import requests
 
-API = ("https://graph.facebook.com/v23.0" if os.environ.get("IG_USER_ID") else "https://graph.instagram.com/v23.0")
+# Instagram-login tokens start with "IG" and use graph.instagram.com; Facebook/system-user tokens ("EAA…") use graph.facebook.com
+API = ("https://graph.instagram.com/v23.0" if os.environ.get("IG_TOKEN", "").startswith("IG")
+       else "https://graph.facebook.com/v23.0")
 QUEUE = os.path.join(os.path.dirname(__file__), "queue.json")
 
 
