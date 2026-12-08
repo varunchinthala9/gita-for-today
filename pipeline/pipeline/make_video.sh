@@ -3,6 +3,9 @@
 set -e
 V=$1; W=/home/claude/work/v4/$V/en; ROOT=$(cd "$(dirname "$0")/.." && pwd)
 cd "$ROOT"
+# refuse a shloka that already has a video (repo checkout of gita-for-today)
+REPO=${REPO:-/home/claude/gita-poster}
+[ -z "$FORCE" ] && python3 $REPO/pipeline/pipeline/check_unique.py $V content/$V.v4.json
 python3 pipeline/tts_edge.py content/$V.v4.json en $W/voice
 python3 pipeline/layers2.py content/$V.v4.json en $W/voice/timing.json $W/layers
 SHOTS3_DIR=build/shots4 python3 pipeline/compose3.py content/$V.v4.json en $W out/${V}_en.mp4

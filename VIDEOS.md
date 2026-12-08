@@ -1,0 +1,13 @@
+# Gita for Today: video list
+
+Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
+
+| # | Shloka | Takeaway | Status | Posted (IST) | Sanskrit |
+|---|---|---|---|---|---|
+| 1 | BG 2.47 | The effort is yours. The result... is not. | Posted | 2026-12-07 17:53 | कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । |
+| 2 | BG 2.14 | It comes. It goes. Stay steady. | Posted | 2026-12-07 18:07 | मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः । |
+| 3 | BG 6.5 | Lift yourself. No one else can do it for you. | Posted | 2026-12-08 06:50 | उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । |
+| 4 | BG 3.35 | Run your own race. | Queued |  | श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । |
+| 5 | BG 2.63 | Pause. Breathe. Then respond. | Queued |  | क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः । |
+| 6 | BG 6.35 | Practice. Let go. Repeat. | Queued |  | असंशयं महाबाहो मनो दुर्निग्रहं चलम् । |
+| 7 | BG 6.17 | Not too much. Not too little. Just balanced. | Queued |  | युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । |
