@@ -441,6 +441,76 @@ def regret():
             *person_layers(F, "idle", extra={"head": {"sway": (2, 4, 0)}}), PROC("rain", type="rain", n=60, color=(170, 180, 220), region=(0, 0, 1080, 1340))]
 
 
+# ================================================================== scenes added for 6.35 / 6.17
+def notif_card(x, y, col, title, sub, w=380):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="104" rx="26" fill="#fff" stroke="#e1e4ee" stroke-width="3"/>'
+            f'<circle cx="{x+52}" cy="{y+52}" r="30" fill="{col}"/>' + text(x + 96, y + 46, title, 28, "#2b2d42", 700, "start")
+            + text(x + 96, y + 82, sub, 24, "#6b7088", 400, "start"))
+
+
+def distracted():
+    layers = desk_scene("worried", "idle", "code", shirt="#457b9d", sex="m")
+    cards = [(560, 300, "#e63946", "New message", "Hey, you free?"), (90, 420, "#f4a261", "Sale: 50% off", "Only today!"),
+             (600, 560, "#2a9d8f", "12 new likes", "on your photo"), (120, 760, "#8338ec", "Breaking news", "Tap to read"),
+             (580, 840, "#ffb703", "Reminder", "Reply to emails")]
+    for i, (x, y, c, t1, t2) in enumerate(cards):
+        layers.append(L(f"n{i}", notif_card(x, y, c, t1, t2), pivot=(x + 190, y + 52), pop=0.25 + i * 0.42, bob=(6, 1.6 + i * .2, i * .3)))
+    return layers
+
+
+def icon(kind, cx, cy, r=46, col="#fff"):
+    base = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{col}"/>'
+    k = {
+        "mail": f'<rect x="{cx-24}" y="{cy-16}" width="48" height="32" rx="4" fill="#e63946"/><path d="M{cx-24} {cy-16} L{cx} {cy+4} L{cx+24} {cy-16}" stroke="#fff" stroke-width="4" fill="none"/>',
+        "bell": f'<path d="M{cx-20} {cy+12} Q{cx-20} {cy-24} {cx} {cy-24} Q{cx+20} {cy-24} {cx+20} {cy+12} Z" fill="#f4a261"/><circle cx="{cx}" cy="{cy+18}" r="6" fill="#f4a261"/>',
+        "play": f'<rect x="{cx-26}" y="{cy-18}" width="52" height="36" rx="10" fill="#ff0033"/><path d="M{cx-6} {cy-9} L{cx+10} {cy} L{cx-6} {cy+9} Z" fill="#fff"/>',
+        "cart": f'<path d="M{cx-24} {cy-16} L{cx-14} {cy-16} L{cx-6} {cy+10} L{cx+20} {cy+10} L{cx+24} {cy-8} L{cx-10} {cy-8}" stroke="#2a9d8f" stroke-width="5" fill="none"/><circle cx="{cx-2}" cy="{cy+20}" r="5" fill="#2a9d8f"/><circle cx="{cx+16}" cy="{cy+20}" r="5" fill="#2a9d8f"/>',
+        "chat": f'<path d="M{cx-26} {cy-18} h52 v30 h-30 l-12 12 v-12 h-10 Z" fill="#4361ee"/>',
+        "heart": f'<path d="M{cx} {cy+20} c-30 -20 -30 -44 -12 -46 c8 0 12 6 12 10 c0 -4 4 -10 12 -10 c18 2 18 26 -12 46Z" fill="#ff4d6d"/>',
+        "clock": f'<circle cx="{cx}" cy="{cy}" r="22" fill="none" stroke="#2b2d42" stroke-width="5"/><path d="M{cx} {cy-12} L{cx} {cy} L{cx+10} {cy+6}" stroke="#2b2d42" stroke-width="5" fill="none"/>',
+        "money": text(cx, cy + 16, "₹", 48, "#2a9d8f", 800),
+    }[kind]
+    return base + k
+
+
+def chaos_mind():
+    bg = bg_rect("cm", [(0, "#3a0ca3"), (1, "#7209b7")]) + glow(540, 760, 700, "#f72585", .35, "cmg")
+    F = person(540, 1820, 2.3, pose="stand", expr="worried", shirt="#4cc9f0", arm_l=6, arm_r=-6)
+    hx, hy = F.piv["head_c"]
+    ring1 = "".join(icon(k, hx + 330 * math.cos(math.radians(a)), hy + 330 * math.sin(math.radians(a))) for k, a in zip(["mail", "bell", "play", "cart"], [0, 90, 180, 270]))
+    ring2 = "".join(icon(k, hx + 470 * math.cos(math.radians(a)), hy + 470 * math.sin(math.radians(a)), 40) for k, a in zip(["chat", "heart", "clock", "money"], [45, 135, 225, 315]))
+    swirl = "".join(f'<path d="M{hx-220+i*20} {hy-260} q60 -60 120 0 t120 0" stroke="#fff" stroke-width="5" fill="none" opacity=".35"/>' for i in range(3))
+    return [L("bg", bg), L("swirl", swirl, pivot=(hx, hy - 260), sway=(8, 1.5, 0)), *person_layers(F, "nervous"),
+            L("ring1", ring1, pivot=(hx, hy), rotate=28), L("ring2", ring2, pivot=(hx, hy), rotate=-18),
+            PROC("sparks", type="sparks", n=40, color=(255, 200, 255), region=(0, 200, 1080, 1700))]
+
+
+def late_work():
+    layers = desk_scene("sad", "typing", "code", night=True, shirt="#6c757d", sex="m")
+    digital = ('<rect x="560" y="300" width="300" height="130" rx="18" fill="#111827"/>' + text(710, 395, "2:07 AM", 66, "#ef4444", 700, "middle", "Courier New, monospace"))
+    cups = "".join(f'<path d="M{x} 1222 l8 -70 h56 l8 70 Z" fill="{c}"/><rect x="{x+6}" y="1170" width="60" height="10" fill="#fff" opacity=".5"/>' for x, c in [(70, "#e9c46a"), (150, "#f4a261"), (230, "#e76f51")])
+    steam = "".join(f'<path d="M{x} 1140 q12 -20 0 -40 q-12 -20 0 -40" stroke="#fff" stroke-width="5" fill="none" opacity=".5"/>' for x in (110, 190, 270))
+    yawn = text(330, 690, "Z", 54, "#9aa5c0", 700, "middle", "Georgia") + text(380, 640, "z", 40, "#9aa5c0", 700, "middle", "Georgia")
+    layers.insert(2, L("digital", digital, alpha=(.75, 1.0)))
+    layers += [L("cups", cups), L("steam", steam, drift=(0, -30), alpha=(.2, 1.2)), L("yawn", yawn, drift=(8, -20), alpha=(.2, 1.5))]
+    return layers
+
+
+def balance():
+    bg = bg_rect("bl", [(0, "#fdf0d5"), (1, "#f7d6a8")]) + glow(540, 760, 600, "#fff8e1", .9, "blg")
+    stand = '<rect x="522" y="700" width="36" height="760" rx="10" fill="#8d5524"/><path d="M380 1500 L700 1500 L640 1440 L440 1440 Z" fill="#6b4226"/><circle cx="540" cy="700" r="30" fill="#e9c46a"/>'
+    beam = '<rect x="170" y="688" width="740" height="26" rx="13" fill="#b5651d"/><circle cx="190" cy="701" r="16" fill="#e9c46a"/><circle cx="890" cy="701" r="16" fill="#e9c46a"/>'
+    def pan(cx, label, items, col):
+        return (f'<line x1="{cx}" y1="701" x2="{cx-130}" y2="980" stroke="#6b4226" stroke-width="4"/><line x1="{cx}" y1="701" x2="{cx+130}" y2="980" stroke="#6b4226" stroke-width="4"/>'
+                f'<path d="M{cx-160} 980 Q{cx} 1060 {cx+160} 980 Z" fill="{col}"/>{items}' + text(cx, 1110, label, 44, "#3d2c1e", 800))
+    work = pan(190, "WORK", '<rect x="120" y="900" width="140" height="80" rx="8" fill="#2b2d42"/><rect x="130" y="910" width="120" height="58" rx="5" fill="#9ad1ff"/><path d="M230 980 l6 -46 h40 l6 46 Z" fill="#e76f51"/>', "#d4a373")
+    rest = pan(890, "REST", '<path d="M830 980 Q860 900 930 930 Q900 935 890 960 Q880 985 830 980 Z" fill="#ffd166"/><rect x="900" y="940" width="70" height="40" rx="18" fill="#cdb4db"/><circle cx="860" cy="890" r="14" fill="#fff"/>', "#a3c4bc")
+    return [L("bg", bg), L("stand", stand),
+            L("work", work, bob=(28, 3.2, 0)), L("rest", rest, bob=(28, 3.2, 1.6)),
+            L("beam", beam, pivot=(540, 701), sway=(4.5, 3.2, .8)),
+            PROC("sparks", type="sparks", n=35, color=(255, 210, 120), region=(100, 300, 1000, 1400))]
+
+
 IV = (60, 260, 760, 1351)
 SHOTS = {
     "kuru_wide": {"vb": FULL, "layers": kuru_wide(), "cam": {"zoom": (1.04, 1.12), "pan": ((-40, 0), (40, -20))}},
@@ -470,4 +540,8 @@ SHOTS = {
     "angry_text": {"vb": FULL, "layers": angry_text(), "cam": {"zoom": (1.04, 1.10), "pan": ((0, 20), (0, -20))}},
     "regret": {"vb": FULL, "layers": regret(), "cam": {"zoom": (1.04, 1.12), "pan": ((0, 20), (0, -20))}},
     "breathe": {"vb": FULL, "layers": breathe(), "cam": {"zoom": (1.08, 1.02), "pan": ((0, -20), (0, 0))}},
+    "distracted": {"vb": FULL, "layers": distracted(), "cam": {"zoom": (1.04, 1.12), "pan": ((0, 20), (0, -20))}},
+    "chaos_mind": {"vb": FULL, "layers": chaos_mind(), "cam": {"zoom": (1.04, 1.12), "pan": ((0, 0), (0, -30))}},
+    "late_work": {"vb": FULL, "layers": late_work(), "cam": {"zoom": (1.04, 1.14), "pan": ((30, 20), (50, 0))}},
+    "balance": {"vb": FULL, "layers": balance(), "cam": {"zoom": (1.06, 1.12), "pan": ((0, 20), (0, -10))}},
 }

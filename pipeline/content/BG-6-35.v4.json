@@ -1,0 +1,86 @@
+{
+  "id": "BG-6-35",
+  "chapter": 6,
+  "verse": 35,
+  "sanskrit": [
+    "असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।",
+    "अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥"
+  ],
+  "english": [
+    "No doubt, mighty Arjuna, the mind is restless and hard to hold.",
+    "But through practice and letting go, it can be mastered."
+  ],
+  "beats": [
+    {
+      "shot": "distracted",
+      "key": "b1"
+    },
+    {
+      "shot": "chaos_mind",
+      "key": "b2"
+    },
+    {
+      "shot": "night",
+      "key": "b3"
+    },
+    {
+      "shot": "kuru_wide",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "kuru_close",
+      "key": "b7"
+    },
+    {
+      "shot": "breathe",
+      "key": "b8"
+    },
+    {
+      "shot": "focus",
+      "key": "b9"
+    },
+    {
+      "shot": "lotus",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Five minutes into work… and you're on your phone again. 📱\n\n\"No doubt, the mind is restless and hard to hold. But through practice and letting go, it can be mastered.\" (Bhagavad Gita 6.35)\n\nEven Arjuna struggled with this. Start with five minutes of real focus today.\n\nSave this for the next time you can't concentrate.\n\n#bhagavadgita #gita #krishna #shloka #focus #digitaldetox #mindfulness #productivity #deepwork #mindset #spirituality #hinduism #sanatandharma #meditation #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You sit down to work. Five minutes later, you're on your phone.",
+        "b2": "Messages. Videos. Sales. Ten thoughts at once, and nothing gets done.",
+        "b3": "And at night, your mind just won't switch off.",
+        "b4": "Even Arjuna, the greatest warrior of his time, felt the same.",
+        "b5": "Krishna told him: yes, the mind is restless, and very hard to control.",
+        "b6": "But with practice, and by letting go, it can be trained.",
+        "b7": "Arjuna said taming the mind felt harder than taming the wind. Krishna didn't laugh. He gave him a method.",
+        "b8": "So start small. Five minutes of focus. One thing at a time.",
+        "b9": "When the mind wanders, gently bring it back. Again, and again.",
+        "b10": "That's the practice. And slowly, the storm settles.",
+        "b11": "Practice. Let go. Repeat."
+      }
+    }
+  }
+}

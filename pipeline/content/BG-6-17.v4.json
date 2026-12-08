@@ -1,0 +1,86 @@
+{
+  "id": "BG-6-17",
+  "chapter": 6,
+  "verse": 17,
+  "sanskrit": [
+    "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु ।",
+    "युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥"
+  ],
+  "english": [
+    "For one balanced in food and rest, measured in effort at work,",
+    "and balanced in sleep and waking, yoga ends all sorrow."
+  ],
+  "beats": [
+    {
+      "shot": "late_work",
+      "key": "b1"
+    },
+    {
+      "shot": "alarm",
+      "key": "b2"
+    },
+    {
+      "shot": "regret",
+      "key": "b3"
+    },
+    {
+      "shot": "kuru_wide",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "kuru_close",
+      "key": "b7"
+    },
+    {
+      "shot": "balance",
+      "key": "b8"
+    },
+    {
+      "shot": "run",
+      "key": "b9"
+    },
+    {
+      "shot": "calm_walk",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "2 a.m. work nights, coffee for breakfast, then a weekend crash. Sound familiar? ☕😴\n\n\"For one balanced in food and rest, measured in work, balanced in sleep and waking, yoga ends all sorrow.\" (Bhagavad Gita 6.17)\n\nNot too much. Not too little. Balance is how you last.\n\nSend this to someone who needs a break.\n\n#bhagavadgita #gita #krishna #shloka #burnout #worklifebalance #selfcare #sleep #healthyhabits #mindset #spirituality #hinduism #sanatandharma #wellbeing #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Working till two a.m. Coffee for breakfast. Lunch? Skipped again.",
+        "b2": "Then a whole weekend lost in bed, too tired to do anything.",
+        "b3": "You're exhausted all the time, and you don't even know why.",
+        "b4": "Krishna described the cure, thousands of years ago.",
+        "b5": "Be balanced in what you eat, and how you relax. Measured in how hard you work.",
+        "b6": "Balanced in sleep, and in waking. That is the yoga that ends suffering.",
+        "b7": "Not too much, not too little. Krishna's path is the middle path.",
+        "b8": "Eat real food, on time. Work with focus, then truly stop.",
+        "b9": "Move your body. Step outside. Sleep like it matters.",
+        "b10": "Balance isn't laziness. It's how you go the distance.",
+        "b11": "Not too much. Not too little. Just balanced."
+      }
+    }
+  }
+}
