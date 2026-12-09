@@ -12,7 +12,7 @@ Everything needed to make the reels: scripts, artwork, fonts and the per-shloka 
 
 ```
 bash setup.sh
-ART=art_v4 python pipeline/render_layers3.py build/shots4   # render the artwork layers (once, or after art changes)
+ART=art_v5 python pipeline/render_layers3.py build/shots5   # render the artwork layers (once, or after art changes)
 pipeline/make_video.sh BG-6-5
 ```
 Then copy the video to `../videos/` and add an entry to `../poster/queue.json`.

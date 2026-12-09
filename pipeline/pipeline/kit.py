@@ -106,7 +106,7 @@ def hair_front(cx, cy, style, col, r=48):
 
 # ------------------------------------------------------------------ modern person
 def person(x, y, s=1.0, pose="stand", shirt="#2a9d8f", pants="#2b2d42", sex="m", hair="#21160f", style=None,
-           expr="neutral", flip=False, arm_l=6, arm_r=-6, eyes_closed=False, head_tilt=0):
+           expr="neutral", flip=False, arm_l=6, arm_r=-6, eyes_closed=False, head_tilt=0, head_scale=1.0):
     F = Fig(x, y, s, flip)
     skin = SKIN[sex]
     style = style or ("short" if sex == "m" else "long")
@@ -151,8 +151,8 @@ def person(x, y, s=1.0, pose="stand", shirt="#2a9d8f", pants="#2b2d42", sex="m",
     # head
     cx, cy = hc
     if hair_back(cx, cy, style, hair):
-        F.parts["hair_back"] = F.g(f'<g transform="rotate({head_tilt} {cx} {neck[1]})">{hair_back(cx, cy, style, hair)}</g>', defs)
-    head = (f'<g transform="rotate({head_tilt} {cx} {neck[1]})">'
+        F.parts["hair_back"] = F.g(f'<g transform="rotate({head_tilt} {cx} {neck[1]}) translate({cx} {neck[1]}) scale({head_scale}) translate({-cx} {-neck[1]})">{hair_back(cx, cy, style, hair)}</g>', defs)
+    head = (f'<g transform="rotate({head_tilt} {cx} {neck[1]}) translate({cx} {neck[1]}) scale({head_scale}) translate({-cx} {-neck[1]})">'
             f'{face(cx, cy, expr, skin, eyes_closed=eyes_closed)}{hair_front(cx, cy, style, hair)}</g>')
     F.parts["head"] = F.g(head, defs)
     F.piv["neck"] = F.m(cx, neck[1] + 4)
@@ -201,7 +201,7 @@ def anims_person(F, mood="idle", t0=0.0):
 
 
 # ------------------------------------------------------------------ Krishna (standing, teaching)
-def krishna(x, y, s=1.0, flip=False):
+def krishna(x, y, s=1.0, flip=False, pose="bless"):
     F = Fig(x, y, s, flip)
     blue, blue_d, gold, gold_d, yellow = "#3f78c8", "#244f8f", "#f0c24b", "#b8861f", "#f6c445"
     defs = (rgrad("kskin", "#6a9ee0", blue_d) + grad("kdhoti", "#ffd86b", "#d99a16") + grad("kgold", "#ffe08a", gold_d)
@@ -225,6 +225,15 @@ def krishna(x, y, s=1.0, flip=False):
                  f'<rect x="-128" y="-520" width="22" height="10" rx="5" fill="url(#kgold)" transform="rotate(-10 -117 -515)"/>'
                  f'<rect x="-136" y="-612" width="34" height="50" rx="14" fill="{blue}"/><rect x="-104" y="-590" width="12" height="26" rx="6" fill="{blue}" transform="rotate(30 -98 -577)"/>'
                  f'<path d="M-130 -600 L-130 -580 M-122 -604 L-122 -580 M-114 -604 L-114 -580" stroke="{blue_d}" stroke-width="2" opacity=".6"/>')
+    if pose == "flute":
+        arm_rest = (f'<path d="M58 -462 Q100 -470 120 -540" stroke="url(#kskin)" stroke-width="30" stroke-linecap="round" fill="none"/>'
+                    f'<circle cx="122" cy="-548" r="16" fill="{blue}"/>')
+        arm_bless = (f'<path d="M-56 -462 Q-40 -500 10 -520" stroke="url(#kskin)" stroke-width="30" stroke-linecap="round" fill="none"/>'
+                     f'<path d="M-24 -512 L190 -566" stroke="#7a4a1d" stroke-width="13" stroke-linecap="round"/>'
+                     f'<path d="M40 -528 l0 0 M80 -538 l0 0 M120 -548 l0 0" stroke="#2b1a0e" stroke-width="5" stroke-linecap="round"/>'
+                     f'<path d="M-10 -515 l8 -2 M170 -561 l8 -2" stroke="{gold}" stroke-width="15"/>'
+                     f'<circle cx="16" cy="-522" r="15" fill="{blue}"/>')
+        F.parts["arm_rest"] = F.g(arm_rest, defs)
     F.parts["arm_bless"] = F.g(arm_bless, defs)
     F.piv["arm_bless"] = F.m(-56, -462)
     cx, cy = 0, -540

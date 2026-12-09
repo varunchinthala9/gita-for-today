@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-40",
+  "chapter": 2,
+  "verse": 40,
+  "sanskrit": [
+    "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते ।",
+    "स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥"
+  ],
+  "english": [
+    "On this path, no effort is ever lost, and no harm is ever done.",
+    "Even a little of it protects you from great fear."
+  ],
+  "beats": [
+    {
+      "shot": "guitar",
+      "key": "b1"
+    },
+    {
+      "shot": "birthday",
+      "key": "b2"
+    },
+    {
+      "shot": "race_track",
+      "key": "b3"
+    },
+    {
+      "shot": "chariot_run",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_teal",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_teal",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_portrait",
+      "key": "b7"
+    },
+    {
+      "shot": "habit_calendar",
+      "key": "b8"
+    },
+    {
+      "shot": "sapling",
+      "key": "b9"
+    },
+    {
+      "shot": "stage_show",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_teal",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Thirty, and just starting? Good. 🎸\n\n\"On this path no effort is ever lost. Even a little of it protects you from great fear.\" (Bhagavad Gita 2.40)\n\nTen minutes a day still counts. Start small. Start today.\n\nSend this to a friend who thinks it's too late.\n\n#bhagavadgita #gita #krishna #shloka #nevertoolate #consistency #habits #learning #selfimprovement #mindset #spirituality #hinduism #sanatandharma #motivation #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You finally pick up the guitar. Your fingers hurt. It sounds terrible.",
+        "b2": "And a voice in your head says: you're thirty. It's too late to start.",
+        "b3": "Everyone else seems miles ahead. So why even try?",
+        "b4": "Krishna had an answer for exactly this fear.",
+        "b5": "On this path, no effort is ever wasted. Nothing you do goes in vain.",
+        "b6": "Even a little progress protects you from great fear.",
+        "b7": "Krishna was speaking of the inner journey. But the truth holds everywhere: every sincere step counts.",
+        "b8": "Ten minutes a day. Day after day. Tick. Tick. Tick.",
+        "b9": "Growth is quiet. And then one day, it shows.",
+        "b10": "It's never too late. Start small. Start today.",
+        "b11": "No effort is ever wasted."
+      }
+    }
+  }
+}

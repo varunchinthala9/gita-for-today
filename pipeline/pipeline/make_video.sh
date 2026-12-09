@@ -8,7 +8,7 @@ REPO=${REPO:-/home/claude/gita-poster}
 [ -z "$FORCE" ] && python3 $REPO/pipeline/pipeline/check_unique.py $V content/$V.v4.json
 python3 pipeline/tts_edge.py content/$V.v4.json en $W/voice
 python3 pipeline/layers2.py content/$V.v4.json en $W/voice/timing.json $W/layers
-SHOTS3_DIR=build/shots4 python3 pipeline/compose3.py content/$V.v4.json en $W out/${V}_en.mp4
+SHOTS3_DIR=${SHOTS3_DIR:-build/shots5} python3 pipeline/compose3.py content/$V.v4.json en $W out/${V}_en.mp4
 # shareable size (grain is costly to compress; Instagram re-compresses anyway)
 ffmpeg -loglevel error -y -i out/${V}_en.mp4 -vf "hqdn3d=1.2:1.2:4:4" -c:v libx264 -preset medium -crf 23 -maxrate 3.6M -bufsize 7M -pix_fmt yuv420p -c:a copy -movflags +faststart out/${V}_en.small.mp4
 mv out/${V}_en.small.mp4 out/${V}_en.mp4

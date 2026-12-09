@@ -31,7 +31,8 @@ def build(c, timing, man):
             speech = bt["dur"]  # keep the take's own pauses
         pre = b.get("pre", 0.0)
         nxt = c["beats"][i + 1]["shot"] if i + 1 < len(c["beats"]) else None
-        post = 1.9 if b.get("big") else (0.3 if b["shot"] == "shloka" and nxt != "shloka" else (0.0 if bt.get("natural") else GAP))
+        nxt_is_shloka = i + 1 < len(c["beats"]) and "sanskrit" in c["beats"][i + 1]
+        post = 1.9 if b.get("big") else (0.3 if "sanskrit" in b and not nxt_is_shloka else (0.0 if bt.get("natural") else GAP))
         d = pre + speech + post
         beats.append({**b, "t0": t, "dur": d, "pre": pre, "speech": speech, "bt": bt})
         t += d
@@ -50,7 +51,7 @@ def screen_layers(seg, man, c):
     for b in seg["beats"]:
         r0 = b["t0"] - seg["t0"]
         vs = r0 + b["pre"]
-        if b["shot"] == "shloka":
+        if "sanskrit" in b:
             li = b["sanskrit"]
             ids = man["sanskrit"][str(li)]
             step = (b["pre"] - 0.7) / len(ids)
@@ -216,7 +217,7 @@ def build_audio(beats, segs, total, out_wav):
     # soft pulse (84 bpm), dropped during the shloka for contrast
     beat = 60 / 84
     k, sh = kick(), shaker()
-    shloka = [(s["t0"], s["t0"] + s["dur"]) for s in segs if s["shot"] == "shloka"]
+    shloka = [(s["t0"], s["t0"] + s["dur"]) for s in segs if s["shot"].startswith("shloka")]
     for j in range(int(total / beat) + 1):
         tb = j * beat
         if any(a - 0.2 <= tb < b for a, b in shloka) or tb > total - 0.3:
@@ -228,10 +229,10 @@ def build_audio(beats, segs, total, out_wav):
     sa2 = 138.59 * 2
     phrase = [sa2 * r for r in (1, 9 / 8, 5 / 4, 3 / 2, 5 / 4, 9 / 8, 1, 3 / 4 * 2 / 2 * 2)]  # Sa Re Ga Pa Ga Re Sa Pa(low)
     for si, s in enumerate(segs):
-        if si > 0 and s["shot"] not in ("shloka", "takeaway"):
+        if si > 0 and not s["shot"].startswith(("shloka", "takeaway")):
             x = pluck(phrase[(si - 1) % len(phrase)])
             a = int(s["t0"] * SR); x = x[: max(0, min(len(x), n - a))]; sfx[a:a + len(x)] += 0.22 * x
-        if s["shot"] in ("shloka", "takeaway"):
+        if s["shot"].startswith(("shloka", "takeaway")):
             a = int(s["t0"] * SR); x = bl[: max(0, min(len(bl), n - a))]; sfx[a:a + len(x)] += 0.45 * x
     win = int(0.3 * SR)
     act = np.convolve(np.abs(voice) > 0.03, np.ones(win) / win, mode="same")

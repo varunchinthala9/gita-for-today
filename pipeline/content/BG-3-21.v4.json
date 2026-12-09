@@ -1,0 +1,86 @@
+{
+  "id": "BG-3-21",
+  "chapter": 3,
+  "verse": 21,
+  "sanskrit": [
+    "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।",
+    "स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥"
+  ],
+  "english": [
+    "Whatever a great person does, others will do as well.",
+    "Whatever standard they set, the world follows."
+  ],
+  "beats": [
+    {
+      "shot": "dinner_phones",
+      "key": "b1"
+    },
+    {
+      "shot": "parent_kid",
+      "key": "b2"
+    },
+    {
+      "shot": "office_late",
+      "key": "b3"
+    },
+    {
+      "shot": "conch_dawn",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_plum",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_plum",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_flute",
+      "key": "b7"
+    },
+    {
+      "shot": "reading_together",
+      "key": "b8"
+    },
+    {
+      "shot": "walk_kid",
+      "key": "b9"
+    },
+    {
+      "shot": "mentor",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_plum",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "\"Put that phone down!\" …says the parent scrolling at dinner. 📱\n\n\"Whatever a great person does, others will do as well. Whatever standard they set, the world follows.\" (Bhagavad Gita 3.21)\n\nKids don't do what we say. They do what we do. Same with teams.\n\nTag a parent or a leader who walks the talk.\n\n#bhagavadgita #gita #krishna #shloka #parenting #leadership #rolemodel #family #mindfulparenting #mindset #spirituality #hinduism #sanatandharma #wisdom #leadbyexample",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Family dinner. Everyone's on their phone. Even the kids.",
+        "b2": "And then we tell them: put that phone down!",
+        "b3": "At work, the boss stays till ten. So the whole team burns out.",
+        "b4": "Krishna explained this, thousands of years ago.",
+        "b5": "Whatever a leader does, others will copy.",
+        "b6": "Whatever standard they set, the whole world follows.",
+        "b7": "Krishna even said: I have nothing left to gain, yet I keep acting, because people follow my example.",
+        "b8": "Kids don't do what we say. They do what we do.",
+        "b9": "So put the phone away first. Walk with them. Read with them.",
+        "b10": "At work too, lead the way you want your team to work.",
+        "b11": "Don't just say it. Be the example."
+      }
+    }
+  }
+}

@@ -143,13 +143,22 @@ class Shot:
             mn, per = an["alpha"]
             alpha *= mn + (1 - mn) * (0.5 + 0.5 * math.sin(2 * math.pi * t / per))
         src = im.alpha(alpha) if alpha < 0.999 else im.im
+        Y = im.y
         if "wipe" in an:
             ws, wd = an["wipe"]
             frac = min(max((t - ws) / wd, 0), 1)
             if frac <= 0:
                 return
             src = src.crop((0, 0, max(1, int(src.width * frac)), src.height))
-        X, Y = im.x, im.y
+        if "wipe_up" in an:
+            ws, wd = an["wipe_up"]
+            frac = min(max((t - ws) / wd, 0), 1)
+            if frac <= 0:
+                return
+            cut = int(src.height * (1 - frac))
+            src = src.crop((0, cut, src.width, src.height))
+            Y = im.y + cut
+        X = im.x
         px, py = self.map(*an["pivot"]) if "pivot" in an else (X + src.width / 2, Y + src.height / 2)
         if abs(ang) < 1e-3 and abs(sx - 1) < 1e-3 and abs(sy - 1) < 1e-3:
             self.paste_clip(canvas, src, int(round(X + dx)), int(round(Y + dy)))
