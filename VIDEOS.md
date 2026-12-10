@@ -9,7 +9,7 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 3 | BG 6.5 | Lift yourself. No one else can do it for you. | Posted | 2026-12-08 06:50 | उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । |
 | 4 | BG 3.35 | Run your own race. | Posted | 2026-12-08 21:49 | श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । |
 | 5 | BG 2.63 | Pause. Breathe. Then respond. | Posted | 2026-12-09 16:47 | क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः । |
-| 6 | BG 6.35 | Practice. Let go. Repeat. | Queued |  | असंशयं महाबाहो मनो दुर्निग्रहं चलम् । |
+| 6 | BG 6.35 | Practice. Let go. Repeat. | Posted | 2026-12-10 20:29 | असंशयं महाबाहो मनो दुर्निग्रहं चलम् । |
 | 7 | BG 6.17 | Not too much. Not too little. Just balanced. | Queued |  | युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । |
 | 8 | BG 2.40 | No effort is ever wasted. | Queued |  | नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । |
 | 9 | BG 3.21 | Don't just say it. Be the example. | Queued |  | यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । |
