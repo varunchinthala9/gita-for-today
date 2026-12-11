@@ -29,7 +29,10 @@ def main():
     print("Run at", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "| dry run:", os.environ.get("DRY_RUN"))
     q = json.load(open(QUEUE, encoding="utf-8"))
     want = os.environ.get("POST_ID", "").strip()
-    nxt = next((p for p in q["posts"] if not p.get("posted") and (not want or p["id"] == want)), None)
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # new reels can carry "hold_until" (UTC): a review window before they may go out automatically
+    ready = lambda p: want or not p.get("hold_until") or p["hold_until"] <= now
+    nxt = next((p for p in q["posts"] if not p.get("posted") and (not want or p["id"] == want) and ready(p)), None)
     if os.environ.get("IG_USER_ID"):
         acct = call("GET", os.environ["IG_USER_ID"], fields="id,username")
         me = {"user_id": acct["id"], "username": acct.get("username", "?")}

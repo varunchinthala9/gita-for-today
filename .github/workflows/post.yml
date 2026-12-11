@@ -2,8 +2,12 @@ name: Post reel
 
 # Posting is manual for now: a push of poster/post-now.txt with "[post-now]" in the commit message posts one reel
 # (the reel id written in that file, or the next in the queue). A push of poster/test-run.txt is a dry run.
-# To post daily automatically again, add:   schedule: [{cron: "0 14 * * *"}]
+# Scheduled: one reel at 12:00 Berlin (the run whose hour isn't 12 in Berlin skips) and one at 19:30 IST.
 on:
+  schedule:
+    - cron: "0 10 * * *"   # Germany slot: 12:00 Berlin in summer (CEST)
+    - cron: "0 11 * * *"   # Germany slot: 12:00 Berlin in winter (CET)
+    - cron: "0 14 * * *"   # India slot: 19:30 IST
   push:
     paths: ["poster/test-run.txt", "poster/post-now.txt"]
   workflow_dispatch:
@@ -34,7 +38,10 @@ jobs:
           PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           DRY_RUN: ${{ ((github.event_name == 'push' && !contains(github.event.head_commit.message, '[post-now]')) || (github.event_name == 'workflow_dispatch' && inputs.dry_run)) && '1' || '0' }}
         run: |
-          export POST_ID=$(head -n1 poster/post-now.txt 2>/dev/null | tr -d '[:space:]')
+          if [ "${{ github.event_name }}" = "push" ]; then export POST_ID=$(head -n1 poster/post-now.txt 2>/dev/null | tr -d '[:space:]'); fi
+          if [ "${{ github.event.schedule }}" = "0 10 * * *" ] || [ "${{ github.event.schedule }}" = "0 11 * * *" ]; then
+            H=$(TZ=Europe/Berlin date +%H); if [ "$H" != "12" ]; then echo "Germany slot: Berlin hour is $H, skipping this run"; exit 0; fi
+          fi
           python poster/post_next.py 2>&1 | tee poster/last_run.log; exit ${PIPESTATUS[0]}
       - name: Save queue and log
         if: always()
