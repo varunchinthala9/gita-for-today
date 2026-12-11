@@ -9,6 +9,20 @@ Env:
 """
 import json, os, sys, time, datetime
 import requests
+from zoneinfo import ZoneInfo
+
+# Posting slots (local time windows). Scheduled runs fire several times inside each window, because GitHub
+# can start scheduled runs late or drop them; the first run in a window posts, later ones see the slot is done.
+SLOTS = [("de", "Europe/Berlin", (12, 0), (15, 0)),   # Germany: 12:00, catch-up until 14:59
+         ("in", "Asia/Kolkata", (19, 30), (22, 0))]   # India: 19:30, catch-up until 21:59
+
+
+def current_slot(now_utc):
+    for name, tz, start, end in SLOTS:
+        t = now_utc.astimezone(ZoneInfo(tz))
+        if start <= (t.hour, t.minute) < end:
+            return f"{name}-{t:%Y-%m-%d}"
+    return None
 
 # Instagram-login tokens start with "IG" and use graph.instagram.com; Facebook/system-user tokens ("EAA…") use graph.facebook.com
 API = ("https://graph.instagram.com/v23.0" if os.environ.get("IG_TOKEN", "").startswith("IG")
@@ -26,8 +40,14 @@ def call(method, path, **params):
 
 
 def main():
-    print("Run at", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "| dry run:", os.environ.get("DRY_RUN"))
     q = json.load(open(QUEUE, encoding="utf-8"))
+    slot = current_slot(datetime.datetime.now(datetime.timezone.utc))
+    if os.environ.get("SCHEDULED") == "1":
+        if not slot:
+            print("SKIP: outside the posting windows"); return
+        if any(p.get("slot") == slot for p in q["posts"]):
+            print(f"SKIP: slot {slot} already posted"); return
+    print("Run at", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "| dry run:", os.environ.get("DRY_RUN"))
     want = os.environ.get("POST_ID", "").strip()
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     # new reels can carry "hold_until" (UTC): a review window before they may go out automatically
@@ -67,6 +87,8 @@ def main():
     pub = call("POST", f"{me['user_id']}/media_publish", creation_id=cid)
     nxt["posted"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     nxt["media_id"] = pub["id"]
+    if slot:
+        nxt["slot"] = slot
     json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"Published {nxt['id']} as media {pub['id']}")
 
