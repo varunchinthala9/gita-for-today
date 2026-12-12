@@ -1,0 +1,86 @@
+{
+  "id": "BG-17-15",
+  "chapter": 17,
+  "verse": 15,
+  "sanskrit": [
+    "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् ।",
+    "स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते ॥"
+  ],
+  "english": [
+    "Words that cause no distress, that are true, pleasing and beneficial,",
+    "and the regular study of scripture: this is called austerity of speech."
+  ],
+  "beats": [
+    {
+      "shot": "comment_troll",
+      "key": "b1"
+    },
+    {
+      "shot": "gossip_pantry",
+      "key": "b2"
+    },
+    {
+      "shot": "snap_call",
+      "key": "b3"
+    },
+    {
+      "shot": "river_ghat",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_jade",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_jade",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_garden",
+      "key": "b7"
+    },
+    {
+      "shot": "three_filter",
+      "key": "b8"
+    },
+    {
+      "shot": "thank_note",
+      "key": "b9"
+    },
+    {
+      "shot": "video_call",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_jade",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Typed in 10 seconds. Felt for 10 days. 💬\n\n\"Words that cause no distress, that are true, pleasing and beneficial: this is called austerity of speech.\" (Bhagavad Gita 17.15)\n\nBefore you send it, ask: is it true? Is it kind? Is it helpful?\n\nShare this with someone whose words always make your day better.\n\n#bhagavadgita #gita #krishna #shloka #kindness #wordsmatter #speech #mindfulness #relationships #selfcontrol #spirituality #hinduism #sanatandharma #wisdom #bekind",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "One angry comment. Typed in ten seconds. Felt for days.",
+        "b2": "Gossip in the office kitchen, about someone who isn't there.",
+        "b3": "And the person we snap at most? Usually someone who loves us.",
+        "b4": "Krishna described a better way to speak.",
+        "b5": "Words that don't upset others, words that are true, kind and helpful,",
+        "b6": "and the habit of studying wisdom. This is the discipline of speech.",
+        "b7": "Krishna called it tapas, a discipline, just like training the body and the mind. Speech can be trained too.",
+        "b8": "Before you hit send, ask: is it true? Is it kind? Is it helpful?",
+        "b9": "Say the good things out loud. A thank you costs nothing.",
+        "b10": "And call home. Speak gently to the people who love you.",
+        "b11": "True, kind, helpful. Then speak."
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-56",
+  "chapter": 2,
+  "verse": 56,
+  "sanskrit": [
+    "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।",
+    "वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥"
+  ],
+  "english": [
+    "One whose mind is unshaken in sorrow, who does not crave pleasure,",
+    "free from attachment, fear and anger, is called a sage of steady wisdom."
+  ],
+  "beats": [
+    {
+      "shot": "presentation",
+      "key": "b1"
+    },
+    {
+      "shot": "likes_high",
+      "key": "b2"
+    },
+    {
+      "shot": "bad_review",
+      "key": "b3"
+    },
+    {
+      "shot": "gita_manuscript",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_ocean",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_ocean",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_tortoise",
+      "key": "b7"
+    },
+    {
+      "shot": "box_breath",
+      "key": "b8"
+    },
+    {
+      "shot": "phone_down",
+      "key": "b9"
+    },
+    {
+      "shot": "rock_seasons",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_ocean",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Up with every like. Down with every bad review. Sound familiar? 🌊\n\n\"One whose mind is unshaken in sorrow, who does not crave pleasure, free from attachment, fear and anger, is called a sage of steady wisdom.\" (Bhagavad Gita 2.56)\n\nPraise and criticism both pass. Your steadiness can stay.\n\nSend this to a friend with a big day coming up.\n\n#bhagavadgita #gita #krishna #shloka #anxiety #calm #innerpeace #mentalstrength #stoic #mindset #fear #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Your name is called. Heart pounding. Hands shaking.",
+        "b2": "A post blows up, and you can't stop checking the likes.",
+        "b3": "Then one bad review ruins your whole week.",
+        "b4": "Krishna described a mind that stays steady.",
+        "b5": "Not shaken by sorrow. Not craving pleasure.",
+        "b6": "Free from attachment, fear and anger. That person is steady in wisdom.",
+        "b7": "Arjuna asked: what does a steady person look like? Krishna said: like a tortoise, they can draw their senses in.",
+        "b8": "Before the big moment, slow your breath. In for four. Out for four.",
+        "b9": "Turn the phone face down. You don't need every like.",
+        "b10": "Good day or bad day, stay the same person.",
+        "b11": "Stay steady. Through it all."
+      }
+    }
+  }
+}

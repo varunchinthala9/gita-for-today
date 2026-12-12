@@ -1,0 +1,86 @@
+{
+  "id": "BG-3-8",
+  "chapter": 3,
+  "verse": 8,
+  "sanskrit": [
+    "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।",
+    "शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥"
+  ],
+  "english": [
+    "Do your duty, for action is better than inaction.",
+    "Without action, even your body could not be sustained."
+  ],
+  "beats": [
+    {
+      "shot": "todo_pile",
+      "key": "b1"
+    },
+    {
+      "shot": "monday_calendar",
+      "key": "b2"
+    },
+    {
+      "shot": "gym_bag",
+      "key": "b3"
+    },
+    {
+      "shot": "temple_lamps",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_ember",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_ember",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "arjuna_bow_down",
+      "key": "b7"
+    },
+    {
+      "shot": "shoes_on",
+      "key": "b8"
+    },
+    {
+      "shot": "one_task",
+      "key": "b9"
+    },
+    {
+      "shot": "bike_ride",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_ember",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "\"I'll start on Monday.\" …and Monday never comes. 📅\n\n\"Do your duty, for action is better than inaction.\" (Bhagavad Gita 3.8)\n\nYou don't need to feel ready. You need two minutes and a first step.\n\nSave this for the next time you catch yourself saying \"tomorrow\".\n\n#bhagavadgita #gita #krishna #shloka #procrastination #productivity #discipline #justdoit #motivation #mindset #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Your to-do list keeps growing. And you keep scrolling.",
+        "b2": "I'll start on Monday. Then next Monday. Then next month.",
+        "b3": "The gym bag by the door hasn't moved in weeks.",
+        "b4": "Krishna spoke about this, thousands of years ago.",
+        "b5": "Do the work that is yours to do. Action is better than doing nothing.",
+        "b6": "Without action, you couldn't even keep your own body going.",
+        "b7": "Arjuna wanted to put down his bow and walk away. Krishna told him: doing nothing is not an escape.",
+        "b8": "So don't wait until you feel ready. Start small. Just two minutes.",
+        "b9": "Pick one task. Finish it. Tick it off.",
+        "b10": "Action builds momentum. And momentum builds you.",
+        "b11": "Don't wait. Begin."
+      }
+    }
+  }
+}

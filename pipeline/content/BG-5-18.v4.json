@@ -1,0 +1,86 @@
+{
+  "id": "BG-5-18",
+  "chapter": 5,
+  "verse": 18,
+  "sanskrit": [
+    "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि ।",
+    "शुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥"
+  ],
+  "english": [
+    "In a learned and humble scholar, in a cow, in an elephant,",
+    "in a dog and in an outcast, the wise see the same."
+  ],
+  "beats": [
+    {
+      "shot": "delivery_rude",
+      "key": "b1"
+    },
+    {
+      "shot": "cleaner_ignored",
+      "key": "b2"
+    },
+    {
+      "shot": "party_judge",
+      "key": "b3"
+    },
+    {
+      "shot": "gopuram_dusk",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_saffron",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_saffron",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_all_beings",
+      "key": "b7"
+    },
+    {
+      "shot": "guard_greet",
+      "key": "b8"
+    },
+    {
+      "shot": "water_rider",
+      "key": "b9"
+    },
+    {
+      "shot": "shared_lunch",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_saffron",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "How you treat the delivery rider says more than how you treat the boss. 🛵\n\n\"In a learned and humble scholar, in a cow, in an elephant, in a dog and in an outcast, the wise see the same.\" (Bhagavad Gita 5.18)\n\nSame light, every person. Treat them that way.\n\nTag someone who is kind to everyone they meet.\n\n#bhagavadgita #gita #krishna #shloka #respect #kindness #equality #humanity #humility #character #spirituality #hinduism #sanatandharma #wisdom #bekind",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "The food is late, so we snap at the rider at the door.",
+        "b2": "Big smile for the boss. Not even a glance for the cleaner.",
+        "b3": "At a party, we size people up by their car, their clothes, their job title.",
+        "b4": "Krishna saw people very differently.",
+        "b5": "A learned, humble scholar. A cow. An elephant.",
+        "b6": "A dog, or someone the world looks down on. The wise see them all with equal eyes.",
+        "b7": "Krishna explained that the wise see the same divine Self in every living being.",
+        "b8": "So learn the security guard's name. Greet them like a friend.",
+        "b9": "Offer the delivery rider a glass of water, and a real thank you.",
+        "b10": "Sit with everyone. Every person carries the same light.",
+        "b11": "See everyone. Respect everyone."
+      }
+    }
+  }
+}
