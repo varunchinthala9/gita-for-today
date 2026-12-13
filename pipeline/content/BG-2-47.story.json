@@ -1,0 +1,51 @@
+{
+ "id": "BG-2-47-story",
+ "chapter": 2,
+ "verse": 47,
+ "sanskrit": [
+  "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।",
+  "मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥"
+ ],
+ "english": [
+  "Your right is to action alone, never to its fruits.",
+  "Let results not be your motive, nor cling to inaction."
+ ],
+ "beats": [
+  {
+   "shot": "shloka",
+   "key": "b1",
+   "sanskrit": 0,
+   "pre": 1.7
+  },
+  {
+   "shot": "shloka",
+   "key": "b2",
+   "sanskrit": 1,
+   "pre": 1.7
+  },
+  {
+   "shot": "lotus",
+   "key": "b3"
+  },
+  {
+   "shot": "takeaway",
+   "key": "b4",
+   "big": true
+  }
+ ],
+ "lang": {
+  "en": {
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+0%",
+   "continuous": true,
+   "cta": "One shloka a day · Follow",
+   "lines": {
+    "b1": "Your right is to your work, never to its results.",
+    "b2": "So don't work just for the reward. But don't stop working, either.",
+    "b3": "Krishna's point is simple. Give your best effort, then let go of the outcome you can't control.",
+    "b4": "The effort is yours. The result... is not."
+   }
+  }
+ },
+ "music": "bansuri"
+}
