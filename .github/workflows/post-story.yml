@@ -1,0 +1,43 @@
+name: Post story
+
+# Manual only: a push of poster/story-now.txt with "[story-now]" in the commit message posts the video named
+# on that file's first line as an Instagram story. Without "[story-now]" it is a dry run. Nothing is scheduled.
+on:
+  push:
+    paths: ["poster/story-now.txt"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check the token and the video URL"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency: post-reel
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish story
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841455576513442' }}
+          PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          DRY_RUN: ${{ ((github.event_name == 'push' && !contains(github.event.head_commit.message, '[story-now]')) || (github.event_name == 'workflow_dispatch' && inputs.dry_run)) && '1' || '0' }}
+        run: python poster/post_story.py
+      - name: Save story log
+        if: always()
+        run: |
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git pull --rebase -q || true
+          git add poster/stories.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Story bot run [skip ci]" && git push)
