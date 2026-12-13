@@ -11,8 +11,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 5 | BG 2.63 | Pause. Breathe. Then respond. | Posted | 2026-12-09 16:47 | क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः । |
 | 6 | BG 6.35 | Practice. Let go. Repeat. | Posted | 2026-12-10 20:29 | असंशयं महाबाहो मनो दुर्निग्रहं चलम् । |
 | 7 | BG 6.17 | Not too much. Not too little. Just balanced. | Posted | 2026-12-11 17:33 | युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । |
-| 8 | BG 2.40 | No effort is ever wasted. | Queued |  | नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । |
-| 9 | BG 3.21 | Don't just say it. Be the example. | Queued |  | यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । |
+| 8 | BG 2.40 | No effort is ever wasted. | Posted | 2026-12-12 16:36 | नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । |
+| 9 | BG 3.21 | Don't just say it. Be the example. | Posted | 2026-12-12 19:36 | यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । |
 | 10 | BG 3.8 | Don't wait. Begin. | Queued |  | नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः । |
 | 11 | BG 17.15 | True, kind, helpful. Then speak. | Queued |  | अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् । |
 | 12 | BG 2.56 | Stay steady. Through it all. | Queued |  | दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः । |
