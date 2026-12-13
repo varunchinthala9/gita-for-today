@@ -38,7 +38,8 @@ def main(content_path, out_dir):
     torch.set_num_threads(os.cpu_count())
     from render_core import Renderer
     c = json.load(open(content_path, encoding="utf-8"))
-    meter = c.get("meter", "anushtubh")
+    from render_core import detect_meter_key
+    meter = c.get("meter") or detect_meter_key(" । ".join(c["sanskrit"])) or "anushtubh"  # auto-detect from the full verse
     os.makedirs(out_dir, exist_ok=True)
     dev = "cuda" if torch.cuda.is_available() else "cpu"
     t = time.time()

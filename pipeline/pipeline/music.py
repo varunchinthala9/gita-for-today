@@ -26,7 +26,16 @@ def pick_style(vid, repo=None):
     repo = repo or os.environ.get("REPO", "")
     q = os.path.join(repo, "poster", "queue.json") if repo else ""
     ids = [p["id"] for p in json.load(open(q, encoding="utf-8"))["posts"]] if q and os.path.exists(q) else []
-    idx = ids.index(vid) if vid in ids else len(ids) if ids else zlib.crc32(vid.encode()) % len(STYLES)
+    if vid in ids:
+        idx = ids.index(vid)
+    elif ids:  # new reels not queued yet: continue the rotation in order of their content files
+        import glob, re
+        key = lambda i: tuple(int(x) for x in re.findall(r"\d+", i))
+        here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "content")
+        pend = sorted({os.path.basename(f).split(".")[0] for f in glob.glob(f"{here}/BG-*.v4.json")} - set(ids) | {vid}, key=key)
+        idx = len(ids) + pend.index(vid)
+    else:
+        idx = zlib.crc32(vid.encode()) % len(STYLES)
     return STYLES[idx % len(STYLES)]
 
 
