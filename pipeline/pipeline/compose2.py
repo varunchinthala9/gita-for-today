@@ -13,6 +13,7 @@ from compose import tanpura_note, bell, ease, load_sr, SR
 
 W, H, FPS, S = 1080, 1920, 30, 1.2
 GAP = 0.08
+RECITE_LEAD, RECITE_TAIL = 0.35, 0.55  # recitation starts 0.35 s into the shloka beat; English 0.55 s after it ends
 
 
 def ease_back(x):
@@ -30,6 +31,11 @@ def build(c, timing, man):
         if bt.get("natural"):
             speech = bt["dur"]  # keep the take's own pauses
         pre = b.get("pre", 0.0)
+        rec = (c.get("_recite") or {}).get("lines")
+        if "sanskrit" in b and rec and b["sanskrit"] < len(rec):
+            r = rec[b["sanskrit"]]
+            b = {**b, "recite": {"wav": r["wav"], "t": RECITE_LEAD, "dur": r["dur"]}}
+            pre = max(pre, RECITE_LEAD + r["dur"] + RECITE_TAIL)  # words reveal while it is recited, then English
         nxt = c["beats"][i + 1]["shot"] if i + 1 < len(c["beats"]) else None
         nxt_is_shloka = i + 1 < len(c["beats"]) and "sanskrit" in c["beats"][i + 1]
         post = 1.9 if b.get("big") else (0.3 if "sanskrit" in b and not nxt_is_shloka else (0.0 if bt.get("natural") else GAP))
@@ -54,9 +60,16 @@ def screen_layers(seg, man, c):
         if "sanskrit" in b:
             li = b["sanskrit"]
             ids = man["sanskrit"][str(li)]
-            step = (b["pre"] - 0.7) / len(ids)
+            if "recite" in b:  # each word appears as it is recited (spread by syllable weight)
+                wts = [max(1, len(w)) if w not in "।॥" else 1 for w in c["sanskrit"][li].split()][:len(ids)]
+                wts += [1] * (len(ids) - len(wts))
+                edges = np.cumsum([0] + wts) / sum(wts) * b["recite"]["dur"]
+                starts = [r0 + b["recite"]["t"] + e - 0.1 for e in edges[:-1]]
+            else:
+                step = (b["pre"] - 0.7) / len(ids)
+                starts = [r0 + 0.25 + n * step for n in range(len(ids))]
             for n, lid in enumerate(ids):
-                out.append((lid, r0 + 0.25 + n * step, (r0 + 0.25 + (n + 1) * step) if n < len(ids) - 1 else seg["dur"], "cut"))
+                out.append((lid, starts[n], starts[n + 1] if n < len(ids) - 1 else seg["dur"], "cut"))
             out.append((f"en_{li}", r0 + b["pre"] - 0.45, seg["dur"], "rise"))
             if b is seg["beats"][0]:
                 out.append(("sk_title", 0.1, seg["dur"], "rise"))
@@ -192,53 +205,48 @@ def shaker():
     return x * np.exp(-np.arange(n) / (0.02 * SR)) * 0.4
 
 
-def build_audio(beats, segs, total, out_wav):
+def build_audio(beats, segs, total, out_wav, c=None):
+    from music import generate, pick_style
+    c = c or {}
     n = int(total * SR) + 1
-    voice, music, sfx = np.zeros(n), np.zeros(n), np.zeros(n)
+    voice, chant, sfx = np.zeros(n), np.zeros(n), np.zeros(n)
     for b in beats:
         x = load_sr(b["bt"]["wav"])
         a = int((b["t0"] + b["pre"]) * SR)
         x = x[: max(0, min(len(x), int((b["speech"] + (0.0 if b["bt"].get("natural") else 0.1)) * SR), n - a))]
         voice[a:a + len(x)] += x
     voice /= np.max(np.abs(voice)) + 1e-9
-    # tanpura drone
-    sa = 138.59
-    cyc = [sa * 0.75, sa * 2, sa * 2, sa]
-    tt, i, notes = 0.0, 0, {}
-    while tt < total:
-        fq = cyc[i % 4]
-        nt = notes.setdefault(fq, tanpura_note(fq, 4.5))
-        a = int(tt * SR); seg = nt[: max(0, min(len(nt), n - a))]
-        music[a:a + len(seg)] += seg
-        i += 1; tt += 1.0 if i % 4 else 1.25
-    music /= np.max(np.abs(music)) + 1e-9
-    tl = np.arange(n) / SR
-    music += 0.35 * sum(w * np.sin(2 * np.pi * f * tl) for f, w in [(sa / 2, .5), (sa, .3), (sa * 1.5, .2)])
-    # soft pulse (84 bpm), dropped during the shloka for contrast
-    beat = 60 / 84
-    k, sh = kick(), shaker()
-    shloka = [(s["t0"], s["t0"] + s["dur"]) for s in segs if s["shot"].startswith("shloka")]
-    for j in range(int(total / beat) + 1):
-        tb = j * beat
-        if any(a - 0.2 <= tb < b for a, b in shloka) or tb > total - 0.3:
-            continue
-        a = int(tb * SR); s = k[: max(0, min(len(k), n - a))]; music[a:a + len(s)] += 0.55 * s
-        a2 = int((tb + beat / 2) * SR); s2 = sh[: max(0, min(len(sh), n - a2))]; music[a2:a2 + len(s2)] += s2
-    # sound design
-    bl = bell()
-    sa2 = 138.59 * 2
-    phrase = [sa2 * r for r in (1, 9 / 8, 5 / 4, 3 / 2, 5 / 4, 9 / 8, 1, 3 / 4 * 2 / 2 * 2)]  # Sa Re Ga Pa Ga Re Sa Pa(low)
+    spans = []
+    for b in beats:
+        if "recite" in b:
+            x = load_sr(b["recite"]["wav"])
+            t = b["t0"] + b["recite"]["t"]
+            a = int(t * SR); x = x[: max(0, min(len(x), n - a))]
+            chant[a:a + len(x)] += x
+            spans.append((t, t + b["recite"]["dur"]))
+    if spans:
+        chant /= np.max(np.abs(chant)) + 1e-9
+    else:  # no recitation: keep the old contrast (music thins out on the shloka shots)
+        spans = [(s["t0"], s["t0"] + s["dur"]) for s in segs if s["shot"].startswith("shloka")]
+    sa = float((c.get("_recite") or {}).get("tonic_hz") or 138.59)
+    style = c.get("music") or os.environ.get("MUSIC") or pick_style(c.get("id", "x"))
+    print("music:", style, "Sa", round(sa, 1), "Hz", flush=True)
+    music = generate(style, total, sa, spans, seed=c.get("id", "x"))[:n]
+    # sound design, in the same key
+    bl = bell(f0=sa * 4)
+    phrase = [sa * 2 * r for r in (1, 9 / 8, 5 / 4, 3 / 2, 5 / 4, 9 / 8, 1, 3 / 4)]
     for si, s in enumerate(segs):
         if si > 0 and not s["shot"].startswith(("shloka", "takeaway")):
             x = pluck(phrase[(si - 1) % len(phrase)])
             a = int(s["t0"] * SR); x = x[: max(0, min(len(x), n - a))]; sfx[a:a + len(x)] += 0.22 * x
-        if s["shot"].startswith(("shloka", "takeaway")):
-            a = int(s["t0"] * SR); x = bl[: max(0, min(len(bl), n - a))]; sfx[a:a + len(x)] += 0.45 * x
+        if s["shot"].startswith(("shloka", "takeaway")) and not (s["shot"].startswith("shloka") and si > 0 and segs[si - 1]["shot"] == s["shot"]):
+            a = int(s["t0"] * SR); x = bl[: max(0, min(len(bl), n - a))]
+            sfx[a:a + len(x)] += (0.3 if s["shot"].startswith("shloka") and "recite" in s["beats"][0] else 0.45) * x
     win = int(0.3 * SR)
-    act = np.convolve(np.abs(voice) > 0.03, np.ones(win) / win, mode="same")
+    act = np.convolve((np.abs(voice) > 0.03) | (np.abs(chant) > 0.03), np.ones(win) / win, mode="same")
     act = np.convolve(np.clip(act * 4, 0, 1), np.ones(win) / win, mode="same")
     music *= (0.32 - 0.21 * act) / (np.max(np.abs(music)) + 1e-9)
-    mix = voice * 0.9 + music + sfx * 0.6
+    mix = voice * 0.9 + chant * 0.95 + music + sfx * 0.6
     mix /= np.max(np.abs(mix)) + 1e-9
     sf.write(out_wav, np.stack([mix, mix], 1).astype(np.float32) * 0.95, SR)
 

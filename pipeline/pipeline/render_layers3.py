@@ -9,7 +9,9 @@ async def main(outdir, scale=1.2):
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome")
         pg = await b.new_page(viewport={"width": A.W, "height": A.H}, device_scale_factor=scale)
-        for name, s in A.SHOTS.items():
+        only = [x for x in os.environ.get("ONLY", "").split(",") if x]
+        shots = {k: getattr(A, "ALL", A.SHOTS)[k] for k in only} if only else A.SHOTS
+        for name, s in shots.items():
             d = f"{outdir}/{name}"; os.makedirs(d, exist_ok=True)
             x, y, w, h = s["vb"]
             meta[name] = {"vb": s["vb"], "cam": s["cam"], "layers": []}
@@ -22,5 +24,6 @@ async def main(outdir, scale=1.2):
                 await pg.screenshot(path=f"{d}/{lay['id']}.png", omit_background=(i > 0))
                 meta[name]["layers"].append({"id": lay["id"], "anim": lay["anim"]})
         await b.close()
-    json.dump(meta, open(f"{outdir}/shots3.json", "w"), indent=1)
+    old = json.load(open(f"{outdir}/shots3.json")) if os.path.exists(f"{outdir}/shots3.json") else {}
+    json.dump({**old, **meta}, open(f"{outdir}/shots3.json", "w"), indent=1)
 asyncio.run(main(sys.argv[1]))

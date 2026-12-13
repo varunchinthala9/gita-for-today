@@ -287,6 +287,9 @@ def render_seg(seg, si, shot, layer_dir, man, c, out, prev_last):
 
 def main(cp, lang, work, out_mp4):
     c = json.load(open(cp, encoding="utf-8"))
+    rp = f"{work}/recite/recite.json"  # Sanskrit recitation from recite.py (skipped if absent or NO_RECITE=1)
+    if os.path.exists(rp) and not os.environ.get("NO_RECITE"):
+        c["_recite"] = json.load(open(rp, encoding="utf-8"))
     timing = json.load(open(f"{work}/voice/timing.json", encoding="utf-8"))
     man = json.load(open(f"{work}/layers/manifest.json", encoding="utf-8"))
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -306,7 +309,7 @@ def main(cp, lang, work, out_mp4):
     open(f"{odir}/list.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in files))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{odir}/list.txt", "-c", "copy",
                     f"{odir}/video.mp4"], check=True)
-    build_audio(beats, segs, total, f"{work}/mix.wav")
+    build_audio(beats, segs, total, f"{work}/mix.wav", c)
     tmp = out_mp4[:-4] + ".part.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{odir}/video.mp4", "-i", f"{work}/mix.wav", "-map", "0:v",
                     "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
