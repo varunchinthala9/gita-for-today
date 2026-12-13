@@ -205,6 +205,24 @@ def shaker():
     return x * np.exp(-np.arange(n) / (0.02 * SR)) * 0.4
 
 
+# Recitation voice treatment (Varun picked "B", Dec 2026): bass boost and warmth, light compression, temple-hall reverb.
+# Same pitch as Vāgdhenu. RECITE_FX=none turns it off.
+RECITE_EQ = ("bass=g=5:f=170:w=0.7,equalizer=f=3200:t=q:w=1.2:g=-1.5,"
+             "acompressor=threshold=-20dB:ratio=3:attack=10:release=200:makeup=2")
+
+
+def recite_fx(wav):
+    if os.environ.get("RECITE_FX", "bass") == "none":
+        return load_sr(wav)
+    import subprocess, tempfile
+    from music import reverb
+    tmp = tempfile.mktemp(suffix=".wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-af", RECITE_EQ, "-ar", str(SR), "-ac", "1", tmp], check=True)
+    x = load_sr(tmp); os.remove(tmp)
+    x = reverb(x, 2.2, 0.22, 11)
+    return x
+
+
 def build_audio(beats, segs, total, out_wav, c=None):
     from music import generate, pick_style
     c = c or {}
@@ -219,7 +237,7 @@ def build_audio(beats, segs, total, out_wav, c=None):
     spans = []
     for b in beats:
         if "recite" in b:
-            x = load_sr(b["recite"]["wav"])
+            x = recite_fx(b["recite"]["wav"])
             t = b["t0"] + b["recite"]["t"]
             a = int(t * SR); x = x[: max(0, min(len(x), n - a))]
             chant[a:a + len(x)] += x
@@ -246,7 +264,7 @@ def build_audio(beats, segs, total, out_wav, c=None):
     act = np.convolve((np.abs(voice) > 0.03) | (np.abs(chant) > 0.03), np.ones(win) / win, mode="same")
     act = np.convolve(np.clip(act * 4, 0, 1), np.ones(win) / win, mode="same")
     music *= (0.32 - 0.21 * act) / (np.max(np.abs(music)) + 1e-9)
-    mix = voice * 0.9 + chant * 0.95 + music + sfx * 0.6
+    mix = voice * 0.9 + chant * (0.95 if os.environ.get("RECITE_FX") == "none" else 0.8) + music + sfx * 0.6  # treated voice is denser, so a bit lower
     mix /= np.max(np.abs(mix)) + 1e-9
     sf.write(out_wav, np.stack([mix, mix], 1).astype(np.float32) * 0.95, SR)
 

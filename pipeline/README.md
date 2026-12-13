@@ -6,7 +6,7 @@ Everything needed to make the reels: scripts, artwork, fonts and the per-shloka 
 - `pipeline/kit.py`, `pipeline/art_v4.py`, `art_v5.py`, `art_v6.py`: characters and the animated scenes (original vector art); `art_v6` adds 32 scenes + 4 panel themes (renders only its new shots unless `ART_ALL=1`)
 - `pipeline/tts_edge.py`: voiceover (Microsoft neural voice "Andrew", one continuous take, word timings)
 - `pipeline/layers2.py`: captions and Sanskrit/English text layers
-- `pipeline/recite.py`: Sanskrit recitation of the shloka (Vāgdhenu by Prof. Prathosh, IISc), one clip per half-verse; it plays while the Sanskrit appears word by word, then the English line follows
+- `pipeline/recite.py`: Sanskrit recitation of the shloka (Vāgdhenu by Prof. Prathosh, IISc), one clip per half-verse; it plays while the Sanskrit appears word by word, then the English line follows. The recitation gets a bass boost, light compression and a temple-hall reverb at composition time (`RECITE_FX=none` turns it off)
 - `pipeline/music.py`: generated background music in 5 styles (bansuri, sitar + tabla, santoor + pads, lo-fi keys, temple bells), tuned to the reciter's pitch; the style rotates by queue position so consecutive reels never share one, and every style drops to a soft tanpura during the recitation
 - `pipeline/compose3.py`: animation, camera, transitions, music and sound
 - `pipeline/make_video.sh <id>`: builds `out/<id>_en.mp4`
