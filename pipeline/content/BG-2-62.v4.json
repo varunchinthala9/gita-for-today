@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-62",
+  "chapter": 2,
+  "verse": 62,
+  "sanskrit": [
+    "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।",
+    "सङ्गात्संजायते कामः कामात्क्रोधोऽभिजायते ॥"
+  ],
+  "english": [
+    "When one dwells on the objects of the senses, attachment to them is born.",
+    "From attachment springs desire, and from desire, anger arises."
+  ],
+  "beats": [
+    {
+      "shot": "cart_scroll",
+      "key": "b1"
+    },
+    {
+      "shot": "envy_post",
+      "key": "b2"
+    },
+    {
+      "shot": "sold_out",
+      "key": "b3"
+    },
+    {
+      "shot": "peacock_grove",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_rose",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_rose",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_mist",
+      "key": "b7"
+    },
+    {
+      "shot": "mute_button",
+      "key": "b8"
+    },
+    {
+      "shot": "wait_week",
+      "key": "b9"
+    },
+    {
+      "shot": "garden_hobby",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_rose",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "It never starts with anger. It starts with one more scroll. 🛒\n\n\"When one dwells on the objects of the senses, attachment is born. From attachment springs desire, and from desire, anger.\" (Bhagavad Gita 2.62)\n\nWhat you keep looking at grows. Choose it on purpose.\n\nSave this for the next time you're stuck in the scroll.\n\n#bhagavadgita #gita #krishna #shloka #mindfulness #desire #anger #digitalwellbeing #selfcontrol #mindset #spirituality #hinduism #sanatandharma #wisdom #selfgrowth",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "It starts with one late-night scroll through a shopping app.",
+        "b2": "Then a friend's perfect holiday photos. You keep looking.",
+        "b3": "And when you can't have it, you're suddenly angry.",
+        "b4": "Krishna traced exactly where this begins.",
+        "b5": "When you keep dwelling on something, attachment to it is born.",
+        "b6": "From attachment comes desire. And from desire, anger.",
+        "b7": "Arjuna asked how a steady person lives. Krishna showed him how the mind slips: one thought, held too long.",
+        "b8": "So notice what you feed your mind. Mute what keeps you wanting.",
+        "b9": "Want something? Wait a week. Most cravings fade.",
+        "b10": "Give your attention to things that help you grow.",
+        "b11": "Watch what you dwell on."
+      }
+    }
+  }
+}

@@ -3,7 +3,7 @@
 Everything needed to make the reels: scripts, artwork, fonts and the per-shloka content files.
 
 - `content/<id>.v4.json`: one script per shloka (Sanskrit, English translation, scene per line, voiceover lines)
-- `pipeline/kit.py`, `pipeline/art_v4.py`, `art_v5.py`, `art_v6.py`: characters and the animated scenes (original vector art); `art_v6` adds 32 scenes + 4 panel themes (renders only its new shots unless `ART_ALL=1`)
+- `pipeline/kit.py`, `pipeline/art_v4.py`, `art_v5.py`, `art_v6.py`: characters and the animated scenes (original vector art); `art_v6` and `art_v7` each add 32 scenes + 4 panel themes (render only their new shots unless `ART_ALL=1`; v7 shots live in build/shots7)
 - `pipeline/tts_edge.py`: voiceover (Microsoft neural voice "Andrew", one continuous take, word timings)
 - `pipeline/layers2.py`: captions and Sanskrit/English text layers
 - `pipeline/recite.py`: Sanskrit recitation of the shloka (Vāgdhenu by Prof. Prathosh, IISc), one clip per half-verse; it plays while the Sanskrit appears word by word, then the English line follows. The recitation gets a bass boost, light compression and a temple-hall reverb at composition time (`RECITE_FX=none` turns it off)

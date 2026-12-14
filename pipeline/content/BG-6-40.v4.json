@@ -1,0 +1,86 @@
+{
+  "id": "BG-6-40",
+  "chapter": 6,
+  "verse": 40,
+  "sanskrit": [
+    "पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।",
+    "न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति ॥"
+  ],
+  "english": [
+    "O Partha, neither in this world nor the next is there any loss for him;",
+    "for no one who does good, dear friend, ever comes to a bad end."
+  ],
+  "beats": [
+    {
+      "shot": "streak_lost",
+      "key": "b1"
+    },
+    {
+      "shot": "shop_closed",
+      "key": "b2"
+    },
+    {
+      "shot": "dnf_runner",
+      "key": "b3"
+    },
+    {
+      "shot": "himalaya_shrine",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_slate",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_slate",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_cloud",
+      "key": "b7"
+    },
+    {
+      "shot": "restart_mat",
+      "key": "b8"
+    },
+    {
+      "shot": "regrow_stump",
+      "key": "b9"
+    },
+    {
+      "shot": "brick_wall",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_slate",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Fell short? Your effort didn't disappear. 🧱\n\n\"Neither in this world nor the next is there any loss for him; for no one who does good, dear friend, ever comes to a bad end.\" (Bhagavad Gita 6.40)\n\nEvery sincere attempt counts. Start again from where you are.\n\nShare this with someone who's about to give up.\n\n#bhagavadgita #gita #krishna #shloka #motivation #neverquit #resilience #failure #trustheprocess #growth #mindset #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Your streak just reset to zero. Again.",
+        "b2": "The little shop you poured your heart into had to close.",
+        "b3": "You trained for months, and still didn't finish.",
+        "b4": "Arjuna once asked Krishna: is all that effort wasted?",
+        "b5": "O Arjuna, there is no loss for such a person, neither in this world nor the next.",
+        "b6": "For no one who does good, my dear friend, ever comes to a bad end.",
+        "b7": "Arjuna feared that one who falls short is lost, like a scattered cloud. Krishna's answer: no sincere effort is ever wasted.",
+        "b8": "So roll out the mat again. Day one is still a day.",
+        "b9": "What you tried isn't gone. It's still growing, even if you can't see it yet.",
+        "b10": "Every attempt is a brick. Keep building.",
+        "b11": "No good effort is wasted."
+      }
+    }
+  }
+}

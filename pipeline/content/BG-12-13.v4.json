@@ -1,0 +1,86 @@
+{
+  "id": "BG-12-13",
+  "chapter": 12,
+  "verse": 13,
+  "sanskrit": [
+    "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।",
+    "निर्ममो निरहंकारः समदुःखसुखः क्षमी ॥"
+  ],
+  "english": [
+    "One who bears hatred toward no being, who is friendly and compassionate,",
+    "free from 'mine' and from ego, equal in pain and pleasure, and forgiving."
+  ],
+  "beats": [
+    {
+      "shot": "old_message",
+      "key": "b1"
+    },
+    {
+      "shot": "family_silent",
+      "key": "b2"
+    },
+    {
+      "shot": "replay_mirror",
+      "key": "b3"
+    },
+    {
+      "shot": "dwarka_shore",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_lavender",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_lavender",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_doves",
+      "key": "b7"
+    },
+    {
+      "shot": "send_sorry",
+      "key": "b8"
+    },
+    {
+      "shot": "release_balloons",
+      "key": "b9"
+    },
+    {
+      "shot": "hug_door",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_lavender",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Still replaying an argument from years ago? 🕊️\n\n\"One who bears hatred toward no being, who is friendly and compassionate, free from ego, equal in pain and pleasure, and forgiving.\" (Bhagavad Gita 12.13)\n\nForgiving doesn't mean it was okay. It means you stop carrying it.\n\nSend this to someone you've been meaning to call.\n\n#bhagavadgita #gita #krishna #shloka #forgiveness #letgo #compassion #kindness #relationships #family #peace #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Three years later, you still reread that old argument.",
+        "b2": "Family dinner, and two people who won't even look at each other.",
+        "b3": "In your head, you're still winning a fight that ended long ago.",
+        "b4": "Krishna described the kind of person he holds dear.",
+        "b5": "One who hates no living being, who is friendly and compassionate,",
+        "b6": "free from 'mine' and from ego, steady in pain and pleasure, and forgiving.",
+        "b7": "Arjuna asked who is truly dear to Krishna. Among the very first answers: one who hates no one, and forgives.",
+        "b8": "So send the message. 'Can we talk?' is enough.",
+        "b9": "Forgiving doesn't mean it was fine. It means you stop carrying it.",
+        "b10": "And sometimes, the door opens again.",
+        "b11": "Hold no hate. Forgive."
+      }
+    }
+  }
+}

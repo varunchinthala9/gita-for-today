@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-50",
+  "chapter": 2,
+  "verse": 50,
+  "sanskrit": [
+    "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते ।",
+    "तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥"
+  ],
+  "english": [
+    "One whose mind is steady casts off both good and bad deeds, even here.",
+    "So devote yourself to yoga. Yoga is skill in action."
+  ],
+  "beats": [
+    {
+      "shot": "copy_paste",
+      "key": "b1"
+    },
+    {
+      "shot": "clock_watch",
+      "key": "b2"
+    },
+    {
+      "shot": "redo_stamp",
+      "key": "b3"
+    },
+    {
+      "shot": "konark_wheel",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_moss",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_moss",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_reins",
+      "key": "b7"
+    },
+    {
+      "shot": "potter_wheel",
+      "key": "b8"
+    },
+    {
+      "shot": "chef_plate",
+      "key": "b9"
+    },
+    {
+      "shot": "double_check",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_moss",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "\"Good enough\" is rarely good enough for you. 🏺\n\n\"Devote yourself to yoga. Yoga is skill in action.\" (Bhagavad Gita 2.50)\n\nWork with a steady mind and full attention, and the work itself becomes practice.\n\nSave this for your next Monday morning.\n\n#bhagavadgita #gita #krishna #shloka #yoga #work #craftsmanship #focus #excellence #mindset #worklife #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Copy, paste, send. Good enough, right?",
+        "b2": "Watching the clock until five, just waiting for the day to end.",
+        "b3": "Then it all comes back. Do it again.",
+        "b4": "Krishna had a very different idea of work.",
+        "b5": "One whose mind is steady leaves behind both good and bad deeds, even here.",
+        "b6": "So commit yourself to yoga. Yoga is skill in action.",
+        "b7": "Krishna told Arjuna: act with a clear, steady mind, not tangled up in the outcome. That itself is yoga.",
+        "b8": "So whatever you make, make it with care, like a potter at the wheel.",
+        "b9": "Give the small details your full attention.",
+        "b10": "And check it once more before you hit send.",
+        "b11": "Do it well. That is yoga."
+      }
+    }
+  }
+}
