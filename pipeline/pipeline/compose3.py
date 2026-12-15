@@ -315,6 +315,9 @@ def main(cp, lang, work, out_mp4):
                     "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
                     "-ar", "44100", "-movflags", "+faststart", "-shortest", tmp], check=True)
     os.replace(tmp, out_mp4)
+    # segment times, used by make_story.py to cut the shloka part into a story clip
+    json.dump([{"shot": x["shot"], "t0": round(x["t0"], 3), "dur": round(x["dur"], 3)} for x in segs],
+              open(out_mp4[:-4] + ".segs.json", "w"))
     print("done", out_mp4, round(total, 1), "s")
 
 

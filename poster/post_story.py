@@ -1,5 +1,7 @@
-"""Post one video as an Instagram story (manual, on request; nothing is scheduled).
-The video path (relative to the Pages site, e.g. videos/stories/BG-2-47_story.mp4) comes from poster/story-now.txt.
+"""Post one video as an Instagram story.
+Scheduled mode (AUTO=1): the story clip (videos/stories/<id>_story.mp4, the reel's shloka part) of the reel
+posted 1:45-6 h ago, if that story is not posted yet. Daily Claude tasks trigger this ~2 h after each reel.
+Manual mode: the video path (relative to the Pages site, e.g. videos/stories/BG-2-47_story.mp4) comes from poster/story-now.txt.
 Each posted story is logged in poster/stories.json, and the same file is not posted twice unless STORY_FORCE=1.
 Env as post_next.py: IG_TOKEN, IG_USER_ID, PAGES_BASE, DRY_RUN.
 """
@@ -11,8 +13,29 @@ from post_next import call
 LOG = os.path.join(os.path.dirname(__file__), "stories.json")
 
 
+def auto_pick(log):
+    q = json.load(open(os.path.join(os.path.dirname(__file__), "queue.json"), encoding="utf-8"))
+    now = datetime.datetime.now(datetime.timezone.utc)
+    done = {s["video"] for s in log["stories"]}
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for p in sorted((p for p in q["posts"] if p.get("posted")), key=lambda p: p["posted"], reverse=True):
+        age = now - datetime.datetime.strptime(p["posted"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+        path = f"videos/stories/{p['id']}_story.mp4"
+        if datetime.timedelta(hours=1, minutes=45) <= age <= datetime.timedelta(hours=6) and path not in done \
+                and os.path.exists(os.path.join(root, path)):
+            print(f"Story for reel {p['id']} (posted {p['posted']}, {age.seconds // 60} min ago)")
+            return path
+    return None
+
+
 def main():
-    path = open(os.path.join(os.path.dirname(__file__), "story-now.txt"), encoding="utf-8").readline().strip()
+    if os.environ.get("AUTO") == "1":
+        log0 = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"stories": []}
+        path = auto_pick(log0)
+        if not path:
+            print("SKIP: no reel posted 1:45-6 h ago is waiting for its story"); return
+    else:
+        path = open(os.path.join(os.path.dirname(__file__), "story-now.txt"), encoding="utf-8").readline().strip()
     if not path:
         sys.exit("story-now.txt is empty: put the video path on its first line")
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"stories": []}

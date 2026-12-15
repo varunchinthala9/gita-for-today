@@ -16,3 +16,5 @@ SHOTS3_DIR=${SHOTS3_DIR:-build/shots5} python3 pipeline/compose3.py content/$V.v
 # shareable size (grain is costly to compress; Instagram re-compresses anyway)
 ffmpeg -loglevel error -y -i out/${V}_en.mp4 -vf "hqdn3d=1.2:1.2:4:4" -c:v libx264 -preset medium -crf 23 -maxrate 3.6M -bufsize 7M -pix_fmt yuv420p -c:a copy -movflags +faststart out/${V}_en.small.mp4
 mv out/${V}_en.small.mp4 out/${V}_en.mp4
+# story clip: the shloka part (Sanskrit + English meaning), posted as an Instagram story 2 h after the reel
+python3 pipeline/make_story.py out/${V}_en.mp4 out/${V}_story.mp4 out/${V}_en.segs.json
