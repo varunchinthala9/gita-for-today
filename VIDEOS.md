@@ -15,8 +15,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 9 | BG 3.21 | Don't just say it. Be the example. | Posted | 2026-12-12 19:36 | यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । |
 | 10 | BG 3.8 | Don't wait. Begin. | Posted | 2026-12-13 16:36 | नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः । |
 | 11 | BG 17.15 | True, kind, helpful. Then speak. | Posted | 2026-12-13 19:36 | अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् । |
-| 12 | BG 2.56 | Stay steady. Through it all. | Queued |  | दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः । |
-| 13 | BG 5.18 | See everyone. Respect everyone. | Queued |  | विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि । |
+| 12 | BG 2.56 | Stay steady. Through it all. | Posted | 2026-12-14 16:37 | दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः । |
+| 13 | BG 5.18 | See everyone. Respect everyone. | Posted | 2026-12-14 19:36 | विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि । |
 | 14 | BG 2.62 | Watch what you dwell on. | Queued |  | ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । |
 | 15 | BG 12.13 | Hold no hate. Forgive. | Queued |  | अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च । |
 | 16 | BG 2.50 | Do it well. That is yoga. | Queued |  | बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते । |
