@@ -6,6 +6,8 @@ on:
   schedule:
     - cron: "0 6 * * 1"
   workflow_dispatch:
+  push:
+    paths: ["poster/refresh-check.txt"]
 
 jobs:
   refresh:
@@ -16,7 +18,14 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          NEW=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('access_token',''))")
-          if [ -z "$NEW" ]; then echo "Refresh failed: generate a new token in the Meta app dashboard"; exit 1; fi
+          case "$IG_TOKEN" in
+            IG*) echo "Token type: Instagram login (expires after 60 days unless refreshed)";;
+            EAA*) echo "Token type: Facebook/system-user token: this kind is not refreshed here"; exit 0;;
+            *) echo "Token type: unknown prefix";;
+          esac
+          RESP=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN")
+          NEW=$(echo "$RESP" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('access_token',''))")
+          if [ -z "$NEW" ]; then echo "Refresh failed. Instagram said:"; echo "$RESP" | python3 -c "import sys,json; d=json.load(sys.stdin); print(json.dumps(d.get('error',d)))"; exit 1; fi
+          echo "Expires in (days):"; echo "$RESP" | python3 -c "import sys,json; print(int(json.load(sys.stdin).get('expires_in',0))//86400)"
           echo "::add-mask::$NEW"
           if [ -n "$GH_TOKEN" ]; then gh secret set IG_TOKEN --body "$NEW" --repo "${{ github.repository }}"; echo "Token refreshed"; else echo "GH_PAT not set: token extended but not saved"; fi
