@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-3",
+  "chapter": 2,
+  "verse": 3,
+  "sanskrit": [
+    "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।",
+    "क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥"
+  ],
+  "english": [
+    "Do not yield to faint-heartedness, O Partha; it does not become you.",
+    "Cast off this petty weakness of heart and arise, O scorcher of foes."
+  ],
+  "beats": [
+    {
+      "shot": "job_tab_close",
+      "key": "b1"
+    },
+    {
+      "shot": "meeting_hand",
+      "key": "b2"
+    },
+    {
+      "shot": "sunday_snooze",
+      "key": "b3"
+    },
+    {
+      "shot": "forest_ashram",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_coral",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_coral",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_arise",
+      "key": "b7"
+    },
+    {
+      "shot": "apply_sent",
+      "key": "b8"
+    },
+    {
+      "shot": "meeting_speak",
+      "key": "b9"
+    },
+    {
+      "shot": "morning_stretch",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_coral",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Closed the tab on the thing you really wanted? 🌅\n\n\"Do not yield to faint-heartedness; it does not become you. Cast off this petty weakness of heart and arise.\" (Bhagavad Gita 2.3)\n\nFear is not who you are. Take the one brave step today.\n\nSend this to someone who's been holding back.\n\n#bhagavadgita #gita #krishna #shloka #courage #confidence #fear #standup #motivation #selfbelief #growth #mindset #spirituality #hinduism #sanatandharma",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "The application closes tonight. And you close the tab.",
+        "b2": "Your hand goes up to speak, and then slowly comes back down.",
+        "b3": "And some mornings, you just want to hide under the covers.",
+        "b4": "Krishna's very first teaching in the Gita was a wake-up call.",
+        "b5": "Do not give in to this faint heart, Arjuna. It does not suit you.",
+        "b6": "Shake off this small weakness of the heart, and stand up.",
+        "b7": "Arjuna had put down his bow and sat in despair. Krishna told him: this weakness is not who you are. Stand up.",
+        "b8": "So open the tab again, and hit apply.",
+        "b9": "Raise your hand. Your voice belongs in the room.",
+        "b10": "Then throw off the covers, and meet the day.",
+        "b11": "Shake it off. Stand up."
+      }
+    }
+  }
+}

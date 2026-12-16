@@ -1,0 +1,86 @@
+{
+  "id": "BG-4-40",
+  "chapter": 4,
+  "verse": 40,
+  "sanskrit": [
+    "अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति ।",
+    "नायं लोकोऽस्ति न परो न सुखं संशयात्मनः ॥"
+  ],
+  "english": [
+    "The ignorant, the faithless and the doubting soul are ruined.",
+    "For the doubting soul there is neither this world, nor the next, nor happiness."
+  ],
+  "beats": [
+    {
+      "shot": "draft_delete",
+      "key": "b1"
+    },
+    {
+      "shot": "menu_freeze",
+      "key": "b2"
+    },
+    {
+      "shot": "whatif_ceiling",
+      "key": "b3"
+    },
+    {
+      "shot": "banyan_shrine",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_indigo",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_indigo",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_sword_light",
+      "key": "b7"
+    },
+    {
+      "shot": "study_lamp",
+      "key": "b8"
+    },
+    {
+      "shot": "dive_board",
+      "key": "b9"
+    },
+    {
+      "shot": "sunrise_tea",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_indigo",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Typed it. Deleted it. Typed it again. 🌀\n\n\"For the doubting soul there is neither this world, nor the next, nor happiness.\" (Bhagavad Gita 4.40)\n\nLearn what you need, then trust yourself enough to take the first step.\n\nSend this to the overthinker in your life.\n\n#bhagavadgita #gita #krishna #shloka #overthinking #selfdoubt #anxiety #decisions #clarity #faith #courage #mindset #spirituality #hinduism #sanatandharma",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You typed the message five times. And deleted it five times.",
+        "b2": "Twenty minutes staring at a menu, and you still can't choose.",
+        "b3": "Lying awake at night, replaying every 'what if'.",
+        "b4": "Krishna warned Arjuna about one thing that quietly eats away at a life.",
+        "b5": "One who lacks knowledge and faith, and lives in doubt, is lost.",
+        "b6": "For the doubting mind, there is no happiness, in this world or the next.",
+        "b7": "Arjuna was torn by doubt. Krishna told him: cut it down with the sword of knowledge, and stand up.",
+        "b8": "So learn what you need to know. Clarity cuts through doubt.",
+        "b9": "Then decide. Take the first step, and trust it.",
+        "b10": "Most what-ifs never come. Live this day.",
+        "b11": "Learn. Trust. Begin."
+      }
+    }
+  }
+}

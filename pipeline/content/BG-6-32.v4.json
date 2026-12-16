@@ -1,0 +1,86 @@
+{
+  "id": "BG-6-32",
+  "chapter": 6,
+  "verse": 32,
+  "sanskrit": [
+    "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन ।",
+    "सुखं वा यदि वा दुःखं स योगी परमो मतः ॥"
+  ],
+  "english": [
+    "One who, seeing others as oneself, sees equally everywhere, O Arjuna,",
+    "their joy and their sorrow alike, is held to be the highest yogi."
+  ],
+  "beats": [
+    {
+      "shot": "laugh_fail",
+      "key": "b1"
+    },
+    {
+      "shot": "thumbs_up_reply",
+      "key": "b2"
+    },
+    {
+      "shot": "baby_flight",
+      "key": "b3"
+    },
+    {
+      "shot": "moon_lotus_pond",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_cocoa",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_cocoa",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_scale",
+      "key": "b7"
+    },
+    {
+      "shot": "call_friend",
+      "key": "b8"
+    },
+    {
+      "shot": "handshake_match",
+      "key": "b9"
+    },
+    {
+      "shot": "help_stairs",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_cocoa",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Their bad day could have been yours. 🤝\n\n\"One who sees the joy and sorrow of others as his own is held to be the highest yogi.\" (Bhagavad Gita 6.32)\n\nCall back, cheer loudly, lend a hand. Feel it as your own.\n\nTag the friend who always checks in on you.\n\n#bhagavadgita #gita #krishna #shloka #empathy #kindness #compassion #friendship #humanity #bekind #relationships #mindfulness #spirituality #hinduism #sanatandharma",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Someone slips in a video, and a million people laugh.",
+        "b2": "A friend texts 'rough day', and gets a thumbs up.",
+        "b3": "A baby cries on the flight, and the whole row rolls their eyes.",
+        "b4": "Krishna described the yogi he held highest of all.",
+        "b5": "One who sees others as their own self, everywhere, Arjuna,",
+        "b6": "feeling their joy and their sorrow alike, is the highest yogi.",
+        "b7": "Krishna said: the highest yogi feels another's joy and pain as if it were their own.",
+        "b8": "So call that friend back. Ask how they really are.",
+        "b9": "When someone else wins, celebrate like it's yours.",
+        "b10": "And when a stranger is struggling, lend a hand.",
+        "b11": "Feel it as your own."
+      }
+    }
+  }
+}

@@ -21,7 +21,7 @@ def probe_dur(v):
 def from_segments(path):
     segs = json.load(open(path))
     s = next(x for x in segs if x["shot"].startswith("shloka"))
-    return s["t0"] + TRANS, s["t0"] + s["dur"]
+    return s["t0"] + TRANS, s["t0"] + s["dur"] - 0.1  # stop before the next transition's first frame (it would be held)
 
 
 def detect(v):

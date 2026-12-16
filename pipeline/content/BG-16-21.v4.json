@@ -1,0 +1,86 @@
+{
+  "id": "BG-16-21",
+  "chapter": 16,
+  "verse": 21,
+  "sanskrit": [
+    "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः ।",
+    "कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥"
+  ],
+  "english": [
+    "This threefold gate of hell leads to the ruin of the self:",
+    "desire, anger and greed. Therefore one should give up these three."
+  ],
+  "beats": [
+    {
+      "shot": "controller_throw",
+      "key": "b1"
+    },
+    {
+      "shot": "trade_chart",
+      "key": "b2"
+    },
+    {
+      "shot": "phone_upgrade",
+      "key": "b3"
+    },
+    {
+      "shot": "three_gates",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_crimson",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_crimson",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_three_flames",
+      "key": "b7"
+    },
+    {
+      "shot": "count_breath",
+      "key": "b8"
+    },
+    {
+      "shot": "close_app",
+      "key": "b9"
+    },
+    {
+      "shot": "gratitude_list",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_crimson",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Anger, greed, wanting more. Three doors that never lead anywhere good. 🚪\n\n\"This threefold gate of hell leads to the ruin of the self: desire, anger and greed. Therefore one should give up these three.\" (Bhagavad Gita 16.21)\n\nPause before anger, stop at enough, and count what you already have.\n\nShare this with someone who needs a calm reminder today.\n\n#bhagavadgita #gita #krishna #shloka #anger #greed #desire #selfcontrol #contentment #gratitude #mindfulness #innerpeace #spirituality #hinduism #sanatandharma",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You lose one game, and the controller flies across the room.",
+        "b2": "One more trade. Just one more, to win it all back.",
+        "b3": "You just got the new phone, and you already want the next one.",
+        "b4": "Krishna named three doors that lead a person to ruin.",
+        "b5": "There are three gates to hell, and they destroy the self:",
+        "b6": "desire, anger and greed. So let go of all three.",
+        "b7": "Krishna was describing two kinds of nature in people. He said whoever walks free of these three moves toward the highest good.",
+        "b8": "When anger rises, pause. Breathe before you speak.",
+        "b9": "When greed whispers 'more', close the app. Enough is enough.",
+        "b10": "And when desire pulls, count what you already have.",
+        "b11": "Close the three gates."
+      }
+    }
+  }
+}
