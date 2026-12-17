@@ -19,8 +19,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 13 | BG 5.18 | See everyone. Respect everyone. | Posted | 2026-12-14 19:36 | विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि । |
 | 14 | BG 2.62 | Watch what you dwell on. | Posted | 2026-12-15 16:36 | ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । |
 | 15 | BG 12.13 | Hold no hate. Forgive. | Posted | 2026-12-15 19:36 | अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च । |
-| 16 | BG 2.50 | Do it well. That is yoga. | Queued |  | बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते । |
-| 17 | BG 6.40 | No good effort is wasted. | Queued |  | पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते । |
+| 16 | BG 2.50 | Do it well. That is yoga. | Posted | 2026-12-16 16:36 | बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते । |
+| 17 | BG 6.40 | No good effort is wasted. | Posted | 2026-12-16 19:38 | पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते । |
 | 18 | BG 2.3 | Shake it off. Stand up. | Queued |  | क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते । |
 | 19 | BG 4.40 | Learn. Trust. Begin. | Queued |  | अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति । |
 | 20 | BG 6.32 | Feel it as your own. | Queued |  | आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन । |
