@@ -1,0 +1,86 @@
+{
+  "id": "BG-12-15",
+  "chapter": 12,
+  "verse": 15,
+  "sanskrit": [
+    "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः ।",
+    "हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥"
+  ],
+  "english": [
+    "One by whom the world is not agitated, and who is not agitated by the world,",
+    "who is free from elation, envy, fear and anxiety: that one is dear to Me."
+  ],
+  "beats": [
+    {
+      "shot": "drill_wall",
+      "key": "b1"
+    },
+    {
+      "shot": "group_chat_storm",
+      "key": "b2"
+    },
+    {
+      "shot": "loud_call_train",
+      "key": "b3"
+    },
+    {
+      "shot": "lotus_leaf_rain",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_copper",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_copper",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_calm_storm",
+      "key": "b7"
+    },
+    {
+      "shot": "water_plants",
+      "key": "b8"
+    },
+    {
+      "shot": "quiet_talk",
+      "key": "b9"
+    },
+    {
+      "shot": "cafe_bubble",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_copper",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Your peace is precious. So is everyone else's. 🪷\n\n\"One by whom the world is not agitated, and who is not agitated by the world, who is free from elation, envy, fear and anxiety: that one is dear to Me.\" (Bhagavad Gita 12.15)\n\nDon't take anyone's peace, and don't hand yours away.\n\nShare this with the calmest person you know.\n\n#bhagavadgita #gita #krishna #shloka #innerpeace #calm #peace #mindfulness #anxiety #stressrelief #selfcontrol #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "The neighbour's drill, at seven in the morning.",
+        "b2": "A group chat argument that ruins your whole evening.",
+        "b3": "And sometimes, we are the noise that ruins someone else's day.",
+        "b4": "Krishna described the kind of person who is dear to him.",
+        "b5": "The one who does not disturb the world, and is not disturbed by the world,",
+        "b6": "free from excitement, envy, fear and anxiety. That one is dear to me.",
+        "b7": "Krishna was listing the qualities of his true devotees. This one is a two-way peace: you don't take it from others, and you don't let others take it from you.",
+        "b8": "Not every message needs a reply. Put the phone down, and do something quiet.",
+        "b9": "Lower your voice, and watch the room calm down.",
+        "b10": "Let the noise pass by, like rain off a lotus leaf.",
+        "b11": "Don't disturb. Don't be disturbed."
+      }
+    }
+  }
+}

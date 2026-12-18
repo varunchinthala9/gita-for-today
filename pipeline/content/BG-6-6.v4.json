@@ -1,0 +1,86 @@
+{
+  "id": "BG-6-6",
+  "chapter": 6,
+  "verse": 6,
+  "sanskrit": [
+    "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः ।",
+    "अनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥"
+  ],
+  "english": [
+    "For one who has conquered the self by the self, the self is a friend;",
+    "but for one who has not, the self itself behaves like an enemy."
+  ],
+  "beats": [
+    {
+      "shot": "mirror_critic",
+      "key": "b1"
+    },
+    {
+      "shot": "score_nine",
+      "key": "b2"
+    },
+    {
+      "shot": "cinema_replay",
+      "key": "b3"
+    },
+    {
+      "shot": "temple_steps_dawn",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_mulberry",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_mulberry",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_rising_steps",
+      "key": "b7"
+    },
+    {
+      "shot": "mirror_kind",
+      "key": "b8"
+    },
+    {
+      "shot": "promise_list",
+      "key": "b9"
+    },
+    {
+      "shot": "self_hug",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_mulberry",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "You'd never talk to a friend the way you talk to yourself. 🪞\n\n\"For one who has conquered the self by the self, the self is a friend; but for one who has not, the self itself behaves like an enemy.\" (Bhagavad Gita 6.6)\n\nKeep small promises to yourself, and speak to yourself with kindness.\n\nSend this to someone who's too hard on themselves.\n\n#bhagavadgita #gita #krishna #shloka #selflove #selftalk #discipline #selfgrowth #mindset #mentalhealth #motivation #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You would never talk to a friend the way you talk to yourself.",
+        "b2": "You score nine out of ten, and only see the one you missed.",
+        "b3": "And late at night, your mind replays every mistake you ever made.",
+        "b4": "Krishna said you can be your own best friend, or your own worst enemy.",
+        "b5": "For the one who has mastered himself, the self is a friend.",
+        "b6": "For the one who has not, the self acts just like an enemy.",
+        "b7": "Right before this, Krishna told Arjuna: lift yourself up by your own self. Never drag yourself down.",
+        "b8": "Speak to yourself the way you'd speak to someone you love.",
+        "b9": "Keep one small promise to yourself today. Then another tomorrow.",
+        "b10": "And when you slip, don't punish yourself. Be kind, and begin again.",
+        "b11": "Be your own friend."
+      }
+    }
+  }
+}

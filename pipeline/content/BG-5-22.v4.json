@@ -1,0 +1,86 @@
+{
+  "id": "BG-5-22",
+  "chapter": 5,
+  "verse": 22,
+  "sanskrit": [
+    "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।",
+    "आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥"
+  ],
+  "english": [
+    "Pleasures born of contact with the senses are truly sources of sorrow;",
+    "they have a beginning and an end, O son of Kunti. The wise do not delight in them."
+  ],
+  "beats": [
+    {
+      "shot": "binge_tv",
+      "key": "b1"
+    },
+    {
+      "shot": "sugar_crash",
+      "key": "b2"
+    },
+    {
+      "shot": "parcel_pile",
+      "key": "b3"
+    },
+    {
+      "shot": "floating_diyas",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_petrol",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_petrol",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_inner_light",
+      "key": "b7"
+    },
+    {
+      "shot": "spike_chart",
+      "key": "b8"
+    },
+    {
+      "shot": "park_bench_book",
+      "key": "b9"
+    },
+    {
+      "shot": "cook_together",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_petrol",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "The rush is gone before the box arrives. 📦\n\n\"Pleasures born of contact with the senses are truly sources of sorrow; they have a beginning and an end. The wise do not delight in them.\" (Bhagavad Gita 5.22)\n\nTrade one quick hit today for something slow that lasts.\n\nSave this for the next 2 AM scroll.\n\n#bhagavadgita #gita #krishna #shloka #dopamine #dopaminedetox #screentime #mindfulness #selfcontrol #happiness #innerpeace #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Just one more episode. And suddenly it's two in the morning.",
+        "b2": "A sugary snack for energy. An hour later, you crash.",
+        "b3": "You buy it for the rush. The rush is gone before the box arrives.",
+        "b4": "Krishna explained why that rush never lasts.",
+        "b5": "Pleasures born from the senses are, in truth, a source of sorrow.",
+        "b6": "They begin, and they end. So the wise do not seek their joy in them.",
+        "b7": "Krishna was describing the wise person, whose happiness comes from within. Outside pleasures come and go. That inner joy does not.",
+        "b8": "Notice the pattern. A quick high, then a low.",
+        "b9": "Swap one quick hit for something slower: a walk, a book, a real conversation.",
+        "b10": "Put your joy into what keeps growing: friends, skills, kindness.",
+        "b11": "Quick pleasure fades. Inner joy stays."
+      }
+    }
+  }
+}

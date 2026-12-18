@@ -1,0 +1,86 @@
+{
+  "id": "BG-6-26",
+  "chapter": 6,
+  "verse": 26,
+  "sanskrit": [
+    "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।",
+    "ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥"
+  ],
+  "english": [
+    "Wherever the restless, unsteady mind wanders off,",
+    "from there, restrain it and bring it back under the control of the self."
+  ],
+  "beats": [
+    {
+      "shot": "tabs_overload",
+      "key": "b1"
+    },
+    {
+      "shot": "phone_forget",
+      "key": "b2"
+    },
+    {
+      "shot": "page_daydream",
+      "key": "b3"
+    },
+    {
+      "shot": "windless_lamp",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_olive",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_olive",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_still_lake",
+      "key": "b7"
+    },
+    {
+      "shot": "timer_focus",
+      "key": "b8"
+    },
+    {
+      "shot": "single_tab",
+      "key": "b9"
+    },
+    {
+      "shot": "return_counter",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_olive",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Twenty tabs open and still can't focus? 🧠\n\n\"Wherever the restless, unsteady mind wanders, from there one should restrain it and bring it back under the control of the self.\" (Bhagavad Gita 6.26)\n\nThe mind will wander. Your job is only to bring it back, again and again.\n\nSave this for your next deep-work session.\n\n#bhagavadgita #gita #krishna #shloka #focus #deepwork #meditation #mindfulness #productivity #distraction #mindset #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You sit down to work. Ten minutes later, twenty tabs are open.",
+        "b2": "You pick up your phone for one thing, and forget what it was.",
+        "b3": "You read the same page three times. Your mind is somewhere else.",
+        "b4": "Krishna gave a simple way to bring it back.",
+        "b5": "Wherever the restless, unsteady mind wanders,",
+        "b6": "from there, gently pull it back, and rest it in the self.",
+        "b7": "Krishna was teaching Arjuna to meditate. He did not say the mind won't wander. He said: every time it does, bring it back.",
+        "b8": "Set a timer for twenty-five minutes. One task, nothing else.",
+        "b9": "Close every tab except the one you need.",
+        "b10": "And when your mind drifts, don't scold it. Notice, and return. Every return makes it stronger.",
+        "b11": "It wanders. You bring it back."
+      }
+    }
+  }
+}
