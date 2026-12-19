@@ -23,8 +23,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 17 | BG 6.40 | No good effort is wasted. | Posted | 2026-12-16 19:38 | पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते । |
 | 18 | BG 2.3 | Shake it off. Stand up. | Posted | 2026-12-17 16:37 | क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते । |
 | 19 | BG 4.40 | Learn. Trust. Begin. | Posted | 2026-12-17 19:36 | अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति । |
-| 20 | BG 6.32 | Feel it as your own. | Queued |  | आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन । |
-| 21 | BG 16.21 | Close the three gates. | Queued |  | त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः । |
+| 20 | BG 6.32 | Feel it as your own. | Posted | 2026-12-18 16:37 | आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन । |
+| 21 | BG 16.21 | Close the three gates. | Posted | 2026-12-18 19:37 | त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः । |
 | 22 | BG 5.22 | Quick pleasure fades. Inner joy stays. | Queued |  | ये हि संस्पर्शजा भोगा दुःखयोनय एव ते । |
 | 23 | BG 6.6 | Be your own friend. | Queued |  | बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः । |
 | 24 | BG 6.26 | It wanders. You bring it back. | Queued |  | यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् । |
