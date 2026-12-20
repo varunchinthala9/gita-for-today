@@ -3,7 +3,7 @@
 Everything needed to make the reels: scripts, artwork, fonts and the per-shloka content files.
 
 - `content/<id>.v4.json`: one script per shloka (Sanskrit, English translation, scene per line, voiceover lines)
-- `pipeline/kit.py`, `pipeline/art_v4.py`, `art_v5.py`, `art_v6.py`: characters and the animated scenes (original vector art); `art_v6` and `art_v7` each add 32 scenes + 4 panel themes (render only their new shots unless `ART_ALL=1`; v7 shots live in build/shots7); `art_v8` adds 43 scenes + 4 panel themes (coral, crimson, indigo, cocoa) for BG 2.3, 4.40, 6.32 and 16.21, including 11 spare scenes not used in a reel yet (shots in build/shots8); `art_v9` adds 32 scenes + 4 panel themes (olive, mulberry, copper, petrol) for BG 5.22, 6.6, 6.26 and 12.15 (shots in build/shots9)
+- `pipeline/kit.py`, `pipeline/art_v4.py`, `art_v5.py`, `art_v6.py`: characters and the animated scenes (original vector art); `art_v6` and `art_v7` each add 32 scenes + 4 panel themes (render only their new shots unless `ART_ALL=1`; v7 shots live in build/shots7); `art_v8` adds 43 scenes + 4 panel themes (coral, crimson, indigo, cocoa) for BG 2.3, 4.40, 6.32 and 16.21, including 11 spare scenes not used in a reel yet (shots in build/shots8); `art_v9` adds 32 scenes + 4 panel themes (olive, mulberry, copper, petrol) for BG 5.22, 6.6, 6.26 and 12.15 (shots in build/shots9); `art_v10` adds 32 scenes + 4 panel themes (sunset, cobalt, aurora, graphite) for BG 2.48, 3.27, 2.71 and 18.48 (shots in build/shots10)
 - `pipeline/tts_edge.py`: voiceover (Microsoft neural voice "Andrew", one continuous take, word timings)
 - `pipeline/layers2.py`: captions and Sanskrit/English text layers
 - `pipeline/recite.py`: Sanskrit recitation of the shloka (Vāgdhenu by Prof. Prathosh, IISc), one clip per half-verse; it plays while the Sanskrit appears word by word, then the English line follows. The recitation gets a bass boost, light compression and a temple-hall reverb at composition time (`RECITE_FX=none` turns it off)
@@ -19,7 +19,8 @@ ART=art_v5 python pipeline/render_layers3.py build/shots5   # render the artwork
 pipeline/make_video.sh BG-6-5
 ART=art_v6 python pipeline/render_layers3.py build/shots6   # newer scenes
 ART=art_v8 python pipeline/render_layers3.py build/shots8   # BG 2.3, 4.40, 6.32, 16.21
-ART=art_v9 python pipeline/render_layers3.py build/shots9   # newest scenes (BG 5.22, 6.6, 6.26, 12.15)
+ART=art_v9 python pipeline/render_layers3.py build/shots9   # BG 5.22, 6.6, 6.26, 12.15
+ART=art_v10 python pipeline/render_layers3.py build/shots10 # newest scenes (BG 2.48, 3.27, 2.71, 18.48)
 mkdir -p out; REPO=$(cd .. && pwd) SHOTS3_DIR=build/shots6 pipeline/make_video.sh BG-3-8
 ```
 Every reel includes the recitation (about 9 minutes per shloka on CPU). `NO_RECITE=1` skips it; `MUSIC=<style>` forces a music style.

@@ -29,3 +29,7 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 23 | BG 6.6 | Be your own friend. | Posted | 2026-12-19 19:37 | बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः । |
 | 24 | BG 6.26 | It wanders. You bring it back. | Queued |  | यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् । |
 | 25 | BG 12.15 | Don't disturb. Don't be disturbed. | Queued |  | यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः । |
+| 26 | BG 2.48 | Same mind in winning and losing. | Queued |  | योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । |
+| 27 | BG 3.27 | Do your part. Drop the I did it all. | Queued |  | प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः । |
+| 28 | BG 2.71 | Fewer cravings. More peace. | Queued |  | विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः । |
+| 29 | BG 18.48 | Every fire has smoke. Light it anyway. | Queued |  | सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् । |

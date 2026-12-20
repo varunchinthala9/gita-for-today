@@ -1,0 +1,86 @@
+{
+  "id": "BG-18-48",
+  "chapter": 18,
+  "verse": 48,
+  "sanskrit": [
+    "सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् ।",
+    "सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः ॥"
+  ],
+  "english": [
+    "Do not abandon the work that is natural to you, O Arjuna, even if it has flaws,",
+    "for every undertaking is clouded by some fault, as fire is by smoke."
+  ],
+  "beats": [
+    {
+      "shot": "rewrite_cursor",
+      "key": "b1"
+    },
+    {
+      "shot": "unfinished_canvas",
+      "key": "b2"
+    },
+    {
+      "shot": "crumpled_bin",
+      "key": "b3"
+    },
+    {
+      "shot": "havan_smoke",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_graphite",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_graphite",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_campfire",
+      "key": "b7"
+    },
+    {
+      "shot": "lopsided_pot",
+      "key": "b8"
+    },
+    {
+      "shot": "open_mic",
+      "key": "b9"
+    },
+    {
+      "shot": "sapling_steps",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_graphite",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Waiting for it to be perfect? It never will be. 🔥\n\n\"Do not abandon the work natural to you, even if it has flaws, for every undertaking is clouded by some fault, as fire is by smoke.\" (Bhagavad Gita 18.48)\n\nStart the imperfect version today, and improve it as you go.\n\nSend this to a friend sitting on an unfinished dream.\n\n#bhagavadgita #gita #krishna #shloka #perfectionism #procrastination #startnow #progress #creativity #mindset #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You have rewritten the first line twenty times.",
+        "b2": "The painting is not ready. The plan needs more work.",
+        "b3": "So nothing gets finished, or even started.",
+        "b4": "Krishna gave a simple, striking image.",
+        "b5": "Do not give up the work that is natural to you, even if it has flaws,",
+        "b6": "for every undertaking is clouded by some fault, as fire is by smoke.",
+        "b7": "Near the end of the Gita, Krishna tells Arjuna to stay with his own duty. No path is free of flaws, just as no fire burns without smoke.",
+        "b8": "Make the first version. Let it be a little lopsided.",
+        "b9": "Share it, learn from it, and make the next one better.",
+        "b10": "Progress comes from doing, not from being perfect.",
+        "b11": "Every fire has smoke. Light it anyway."
+      }
+    }
+  }
+}

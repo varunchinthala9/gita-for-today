@@ -1,0 +1,86 @@
+{
+  "id": "BG-3-27",
+  "chapter": 3,
+  "verse": 27,
+  "sanskrit": [
+    "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।",
+    "अहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥"
+  ],
+  "english": [
+    "All actions are carried out, in every way, by the qualities of nature.",
+    "But one whose mind is deluded by ego thinks, \"I am the doer.\""
+  ],
+  "beats": [
+    {
+      "shot": "credit_grab",
+      "key": "b1"
+    },
+    {
+      "shot": "unseen_helpers",
+      "key": "b2"
+    },
+    {
+      "shot": "blame_cloud",
+      "key": "b3"
+    },
+    {
+      "shot": "guna_loom",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_cobalt",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_cobalt",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_banyan",
+      "key": "b7"
+    },
+    {
+      "shot": "team_highfive",
+      "key": "b8"
+    },
+    {
+      "shot": "relay_baton",
+      "key": "b9"
+    },
+    {
+      "shot": "stargazer_small",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_cobalt",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "\"I did all of this.\" Did you, though? 🤝\n\n\"All actions are carried out by the qualities of nature. But one deluded by ego thinks, 'I am the doer.'\" (Bhagavad Gita 3.27)\n\nDo your part fully, and remember you were never the only cause.\n\nTag the teammate who never gets the credit.\n\n#bhagavadgita #gita #krishna #shloka #ego #humility #teamwork #gratitude #leadership #mindset #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "The project works, and someone says: I did all of this.",
+        "b2": "Forgetting the teammate who stayed late, the mentor, the lucky break.",
+        "b3": "And when it fails, we carry it all alone, as if we were the only cause.",
+        "b4": "Krishna pointed to what really moves every action.",
+        "b5": "All actions are carried out by the qualities of nature.",
+        "b6": "But one deluded by ego thinks, I am the doer.",
+        "b7": "Krishna taught Arjuna that every action rises from nature and its three qualities, the gunas. The ego takes it all and claims, I alone did this. Krishna asks us to see through that.",
+        "b8": "When you win, name the people who helped you get there.",
+        "b9": "Do your part fully, like one runner in a relay.",
+        "b10": "You don't have to be the hero of every story.",
+        "b11": "Do your part. Drop the I did it all."
+      }
+    }
+  }
+}

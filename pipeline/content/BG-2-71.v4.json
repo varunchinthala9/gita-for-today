@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-71",
+  "chapter": 2,
+  "verse": 71,
+  "sanskrit": [
+    "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः ।",
+    "निर्ममो निरहङ्कारः स शान्तिमधिगच्छति ॥"
+  ],
+  "english": [
+    "One who gives up all desires and moves through life free from craving,",
+    "without the sense of \"mine\" and without ego: that one attains peace."
+  ],
+  "beats": [
+    {
+      "shot": "cart_more",
+      "key": "b1"
+    },
+    {
+      "shot": "phone_week",
+      "key": "b2"
+    },
+    {
+      "shot": "wishlist_scroll",
+      "key": "b3"
+    },
+    {
+      "shot": "offering_palms",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_aurora",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_aurora",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_riverbank",
+      "key": "b7"
+    },
+    {
+      "shot": "wait_a_day",
+      "key": "b8"
+    },
+    {
+      "shot": "share_fence",
+      "key": "b9"
+    },
+    {
+      "shot": "simple_picnic",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_aurora",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Add to cart. Then another. Then just one more. 🛒\n\n\"One who gives up all desires and moves through life free from craving, without 'mine' and without ego, attains peace.\" (Bhagavad Gita 2.71)\n\nNext time you want something, wait a day and see if the wanting stays.\n\nSave this for your next late-night shopping spree.\n\n#bhagavadgita #gita #krishna #shloka #contentment #minimalism #peace #desire #mindfulness #simpleliving #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Add to cart. Then another. Then just one more.",
+        "b2": "The new phone feels amazing, for about a week.",
+        "b3": "However much we get, the list of wants keeps growing.",
+        "b4": "Krishna described where real peace is found.",
+        "b5": "One who gives up all desires and moves through life free from craving,",
+        "b6": "without mine, and without ego, that one attains peace.",
+        "b7": "Krishna was describing a person of steady wisdom. Peace does not come from filling every want. It comes when wants no longer rule you.",
+        "b8": "Before you buy, wait a day. Many wants fade on their own.",
+        "b9": "Hold things lightly. Share what you have.",
+        "b10": "Notice how little you need to feel content.",
+        "b11": "Fewer cravings. More peace."
+      }
+    }
+  }
+}

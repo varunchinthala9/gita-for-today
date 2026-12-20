@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-48",
+  "chapter": 2,
+  "verse": 48,
+  "sanskrit": [
+    "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।",
+    "सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥"
+  ],
+  "english": [
+    "Established in yoga, do your work, giving up attachment, O Arjuna,",
+    "staying even in success and failure. This evenness of mind is called yoga."
+  ],
+  "beats": [
+    {
+      "shot": "likes_rush",
+      "key": "b1"
+    },
+    {
+      "shot": "rejection_mail",
+      "key": "b2"
+    },
+    {
+      "shot": "mood_coaster",
+      "key": "b3"
+    },
+    {
+      "shot": "river_cairn",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_sunset",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_sunset",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_horizon",
+      "key": "b7"
+    },
+    {
+      "shot": "free_throw",
+      "key": "b8"
+    },
+    {
+      "shot": "win_loss_journal",
+      "key": "b9"
+    },
+    {
+      "shot": "surf_wave",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_sunset",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "One like lifts you up. One rejection knocks you down. 🌅\n\n\"Do your work established in yoga, giving up attachment, staying even in success and failure. This evenness of mind is called yoga.\" (Bhagavad Gita 2.48)\n\nGive your best, then meet the result with the same steady mind, win or lose.\n\nSave this for the day a result shakes you.\n\n#bhagavadgita #gita #krishna #shloka #yoga #equanimity #mindset #resilience #rejection #success #failure #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "A post takes off, and you feel on top of the world.",
+        "b2": "Then one rejection email, and the whole week falls apart.",
+        "b3": "Up and down, every day. Our mood rides on every result.",
+        "b4": "Krishna showed Arjuna a steadier way to work.",
+        "b5": "Established in yoga, do your work, letting go of attachment, Arjuna,",
+        "b6": "staying the same in success and failure. That evenness is called yoga.",
+        "b7": "Arjuna was frozen on the battlefield, afraid of what would happen. Krishna told him that yoga is not only a pose. It is a steady mind while you act.",
+        "b8": "Give the work your full attention, whether the crowd cheers or not.",
+        "b9": "Celebrate a win quietly. Learn from a loss quietly.",
+        "b10": "Ride the waves. Don't let the waves ride you.",
+        "b11": "Same mind in winning and losing."
+      }
+    }
+  }
+}
