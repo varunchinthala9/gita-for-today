@@ -1,0 +1,86 @@
+{
+  "id": "BG-4-39",
+  "chapter": 4,
+  "verse": 39,
+  "sanskrit": [
+    "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः ।",
+    "ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति ॥"
+  ],
+  "english": [
+    "One who has faith, is devoted to it and has mastered the senses gains knowledge;",
+    "having gained knowledge, one soon attains supreme peace."
+  ],
+  "beats": [
+    {
+      "shot": "course_graveyard",
+      "key": "b1"
+    },
+    {
+      "shot": "dusty_guitar",
+      "key": "b2"
+    },
+    {
+      "shot": "skill_hopper",
+      "key": "b3"
+    },
+    {
+      "shot": "gurukul_dawn",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_wisteria",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_wisteria",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_lamp_scroll",
+      "key": "b7"
+    },
+    {
+      "shot": "court_practice",
+      "key": "b8"
+    },
+    {
+      "shot": "one_page_desk",
+      "key": "b9"
+    },
+    {
+      "shot": "skill_tree_bloom",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_wisteria",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Started ten things this year, finished none? 📚\n\n\"One who has faith, is devoted and masters the senses gains knowledge, and having gained it, soon finds supreme peace.\" (Bhagavad Gita 4.39)\n\nPick one skill, and give it your faith and focus every day.\n\nSave this for the next time you want to quit.\n\n#bhagavadgita #gita #krishna #shloka #learning #discipline #consistency #growthmindset #habits #focus #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You bought three online courses. You finished none of them.",
+        "b2": "The guitar gathers dust. The language streak is broken.",
+        "b3": "Every week there is a new thing to learn, and nothing goes deep.",
+        "b4": "Krishna named what real learning needs.",
+        "b5": "One with faith, devoted to it, master of the senses, gains knowledge,",
+        "b6": "and having gained it, soon finds supreme peace.",
+        "b7": "In the fourth chapter, Krishna praises knowledge as the purest thing in this world. It comes to one with faith, dedication and self control.",
+        "b8": "Pick one skill. Trust it, and show up every day.",
+        "b9": "Guard your attention. Phone away. One page, one chord, one lesson.",
+        "b10": "Little by little, understanding grows, and with it, calm.",
+        "b11": "Faith, focus, practice. Then peace."
+      }
+    }
+  }
+}

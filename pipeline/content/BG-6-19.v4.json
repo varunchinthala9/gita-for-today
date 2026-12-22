@@ -1,0 +1,86 @@
+{
+  "id": "BG-6-19",
+  "chapter": 6,
+  "verse": 19,
+  "sanskrit": [
+    "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता ।",
+    "योगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥"
+  ],
+  "english": [
+    "As a lamp in a windless place does not flicker: that is the image remembered",
+    "for the yogi of disciplined mind, practising union with the Self."
+  ],
+  "beats": [
+    {
+      "shot": "inbox_chaos",
+      "key": "b1"
+    },
+    {
+      "shot": "notif_tug",
+      "key": "b2"
+    },
+    {
+      "shot": "scattered_evening",
+      "key": "b3"
+    },
+    {
+      "shot": "still_shrine_lamp",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_lamplight",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_lamplight",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_hermit_lamp",
+      "key": "b7"
+    },
+    {
+      "shot": "phone_drawer",
+      "key": "b8"
+    },
+    {
+      "shot": "focus_timer",
+      "key": "b9"
+    },
+    {
+      "shot": "lights_out",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_lamplight",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Busy all day, but did anything get your full attention? 🪔\n\n\"As a lamp in a windless place does not flicker, so is the disciplined mind of the yogi.\" (Bhagavad Gita 6.19)\n\nShelter your focus: one task, phone away, 25 minutes.\n\nSave this for your next deep-work session.\n\n#bhagavadgita #gita #krishna #shloka #focus #deepwork #productivity #mindfulness #meditation #digitaldetox #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Twelve tabs open, three chats pinging, one email half written.",
+        "b2": "Every buzz pulls your mind somewhere else.",
+        "b3": "By night you were busy all day, yet nothing got your full attention.",
+        "b4": "Krishna described a focused mind with one simple image.",
+        "b5": "As a lamp in a windless place does not flicker,",
+        "b6": "so is the disciplined mind of one who practises meditation.",
+        "b7": "In the sixth chapter, Krishna teaches Arjuna how to meditate. A mind trained by steady practice stays still, like a flame sheltered from the wind.",
+        "b8": "So shelter your flame. Put the phone in a drawer and close the extra tabs.",
+        "b9": "Give one task your full attention, even for twenty five minutes.",
+        "b10": "And end the day with a quiet mind, not a glowing screen.",
+        "b11": "Guard your flame from the wind."
+      }
+    }
+  }
+}

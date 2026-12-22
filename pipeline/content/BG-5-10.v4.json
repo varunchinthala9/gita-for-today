@@ -1,0 +1,86 @@
+{
+  "id": "BG-5-10",
+  "chapter": 5,
+  "verse": 10,
+  "sanskrit": [
+    "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।",
+    "लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥"
+  ],
+  "english": [
+    "One who acts, offering all actions to Brahman and giving up attachment,",
+    "is not touched by sin, as a lotus leaf is not touched by water."
+  ],
+  "beats": [
+    {
+      "shot": "group_chat_drama",
+      "key": "b1"
+    },
+    {
+      "shot": "road_rage",
+      "key": "b2"
+    },
+    {
+      "shot": "sponge_soak",
+      "key": "b3"
+    },
+    {
+      "shot": "lotus_leaf_macro",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_lotuspond",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_lotuspond",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_lotus_pond",
+      "key": "b7"
+    },
+    {
+      "shot": "umbrella_walk",
+      "key": "b8"
+    },
+    {
+      "shot": "mute_chat",
+      "key": "b9"
+    },
+    {
+      "shot": "calm_desk_storm",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_lotuspond",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Why does every bit of drama stick to you? 🪷\n\n\"One who acts without attachment, offering all actions to Brahman, is untouched by sin, as a lotus leaf is by water.\" (Bhagavad Gita 5.10)\n\nDo your part fully, and let the noise roll off.\n\nSend this to someone who absorbs everyone's stress.\n\n#bhagavadgita #gita #krishna #shloka #lotus #detachment #innerpeace #protectyourpeace #boundaries #mindset #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "The group chat is on fire again. Everyone is angry about something.",
+        "b2": "On the road, one honk, and you are upset for an hour.",
+        "b3": "You soak up every mood around you, like a sponge.",
+        "b4": "Krishna pointed to the lotus.",
+        "b5": "One who works, offering every action to the Divine, free of clinging,",
+        "b6": "is untouched by sin, as a lotus leaf is untouched by water.",
+        "b7": "Krishna tells Arjuna that action itself does not bind. Clinging does. Work done as an offering, without attachment, leaves no stain.",
+        "b8": "Do your work fully, and let the drama roll off.",
+        "b9": "Mute the noise, but keep the kindness.",
+        "b10": "Be in the world, without being soaked by it.",
+        "b11": "Be the lotus leaf. Let it roll off."
+      }
+    }
+  }
+}

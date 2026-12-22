@@ -1,0 +1,86 @@
+{
+  "id": "BG-17-20",
+  "chapter": 17,
+  "verse": 20,
+  "sanskrit": [
+    "दातव्यमिति यद्दानं दीयतेऽनुपकारिणे ।",
+    "देशे काले च पात्रे च तद्दानं सात्त्विकं स्मृतम् ॥"
+  ],
+  "english": [
+    "A gift given because it is right to give, to one who cannot repay,",
+    "at the proper place and time, to a worthy person: that gift is called sattvic."
+  ],
+  "beats": [
+    {
+      "shot": "favor_ledger",
+      "key": "b1"
+    },
+    {
+      "shot": "gift_tracking",
+      "key": "b2"
+    },
+    {
+      "shot": "charity_selfie",
+      "key": "b3"
+    },
+    {
+      "shot": "temple_annadanam",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_marigold",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_marigold",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_offering_arch",
+      "key": "b7"
+    },
+    {
+      "shot": "doorstep_gift",
+      "key": "b8"
+    },
+    {
+      "shot": "home_meal",
+      "key": "b9"
+    },
+    {
+      "shot": "groceries_help",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_marigold",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Still keeping score of every favour? 🎁\n\n\"A gift given because it is right to give, to one who cannot repay, at the right place and time, to a worthy person, is called sattvic.\" (Bhagavad Gita 17.20)\n\nGive quietly, and let it go.\n\nTag someone who gives without keeping count.\n\n#bhagavadgita #gita #krishna #shloka #kindness #giving #generosity #seva #gratitude #relationships #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You helped a friend move house. Now you keep waiting for them to return the favour.",
+        "b2": "You give a gift, then check if it was posted, praised, or thanked.",
+        "b3": "Even kindness turns into a deal, or a show.",
+        "b4": "Krishna described the purest kind of giving.",
+        "b5": "A gift given simply because it is right to give, to one who cannot repay,",
+        "b6": "at the right place and time, to the right person, is pure giving.",
+        "b7": "In the seventeenth chapter, Krishna explains three kinds of giving. The purest gift expects nothing in return.",
+        "b8": "Help someone quietly, with no name attached.",
+        "b9": "Share a meal with someone who cannot return the favour.",
+        "b10": "Give at the right moment, where it truly helps.",
+        "b11": "Give. Then let it go."
+      }
+    }
+  }
+}
