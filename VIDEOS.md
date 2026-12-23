@@ -31,8 +31,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 25 | BG 12.15 | Don't disturb. Don't be disturbed. | Posted | 2026-12-20 19:37 | यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः । |
 | 26 | BG 2.48 | Same mind in winning and losing. | Posted | 2026-12-21 16:37 | योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । |
 | 27 | BG 3.27 | Do your part. Drop the I did it all. | Posted | 2026-12-21 19:37 | प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः । |
-| 28 | BG 2.71 | Fewer cravings. More peace. | Queued |  | विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः । |
-| 29 | BG 18.48 | Every fire has smoke. Light it anyway. | Queued |  | सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् । |
+| 28 | BG 2.71 | Fewer cravings. More peace. | Posted | 2026-12-22 16:38 | विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः । |
+| 29 | BG 18.48 | Every fire has smoke. Light it anyway. | Posted | 2026-12-22 19:38 | सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् । |
 | 30 | BG 6.19 | Guard your flame from the wind. | Queued |  | यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । |
 | 31 | BG 5.10 | Be the lotus leaf. Let it roll off. | Queued |  | ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । |
 | 32 | BG 17.20 | Give. Then let it go. | Queued |  | दातव्यमिति यद्दानं दीयतेऽनुपकारिणे । |
