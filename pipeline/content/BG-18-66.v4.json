@@ -1,0 +1,86 @@
+{
+  "id": "BG-18-66",
+  "chapter": 18,
+  "verse": 66,
+  "sanskrit": [
+    "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज ।",
+    "अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥"
+  ],
+  "english": [
+    "Setting aside all dharmas, take refuge in me alone.",
+    "I will free you from all sins; do not grieve."
+  ],
+  "beats": [
+    {
+      "shot": "boulder_backpack",
+      "key": "b1"
+    },
+    {
+      "shot": "three_am_bills",
+      "key": "b2"
+    },
+    {
+      "shot": "plate_juggler",
+      "key": "b3"
+    },
+    {
+      "shot": "kurukshetra_dusk",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_peacock",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_peacock",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_refuge_dusk",
+      "key": "b7"
+    },
+    {
+      "shot": "bag_down_bench",
+      "key": "b8"
+    },
+    {
+      "shot": "window_diya_prayer",
+      "key": "b9"
+    },
+    {
+      "shot": "sofa_lift_friends",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_peacock",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Carrying everything on your own? 🦚\n\n\"Setting aside all dharmas, take refuge in me alone. I will free you from all sins; do not grieve.\" (Bhagavad Gita 18.66)\n\nDo your part, then set the worry down. You don't have to carry it alone.\n\nSend this to someone who's holding it all together.\n\n#bhagavadgita #gita #krishna #shloka #surrender #faith #anxiety #overthinking #letgo #trust #innerpeace #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You carry the bills, the deadlines, and everyone's expectations.",
+        "b2": "At three in the morning, your mind runs every worst case.",
+        "b3": "You try to hold it all together, all alone.",
+        "b4": "At the very end, Krishna said this.",
+        "b5": "Setting aside all dharmas, take refuge in me alone.",
+        "b6": "I will free you from all sins. Do not grieve.",
+        "b7": "This is Krishna's final teaching to Arjuna. After everything he has said about action and knowledge, he asks for trust, and he promises: do not grieve.",
+        "b8": "Set the weight down for a moment. You were never meant to carry it all alone.",
+        "b9": "Do your part, then offer the rest in prayer.",
+        "b10": "And let others help you. Trust is also strength.",
+        "b11": "Do your part. Then let go, and do not grieve."
+      }
+    }
+  }
+}

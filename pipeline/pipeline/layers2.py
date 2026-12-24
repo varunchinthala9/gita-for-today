@@ -81,7 +81,8 @@ def build(c, lang, timing):
         for n in range(1, len(ws) + 1):
             spans = "".join(f'<span class="w{"" if i < n else " hid"}">{esc(w)}</span>' for i, w in enumerate(ws))
             lid = f"sk_{li}_{n}"
-            els.append((lid, "", f"top:{top}px", f'<div class="sk">{spans}</div>'))
+            fs = f' style="font-size:{62 * 44 / len(line):.0f}px"' if len(line) > 46 else ""  # long (e.g. trishtubh) lines: shrink to fit
+            els.append((lid, "", f"top:{top}px", f'<div class="sk"{fs}>{spans}</div>'))
             man["sanskrit"][li].append(lid)
         els.append((f"en_{li}", "", f"top:{top + 120}px", f'<div class="en">{esc(c["english"][li])}</div>'))
     els.append(("sk_title", "", "top:290px", f'<div class="lab">Bhagavad Gita {c["chapter"]}.{c["verse"]}</div>'))

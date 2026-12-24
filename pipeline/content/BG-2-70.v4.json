@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-70",
+  "chapter": 2,
+  "verse": 70,
+  "sanskrit": [
+    "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् ।",
+    "तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥"
+  ],
+  "english": [
+    "As the waters enter the ocean, which is ever being filled yet stays still and unmoved,",
+    "so the one whom all desires enter finds peace, not the one who chases desires."
+  ],
+  "beats": [
+    {
+      "shot": "cart_checkout_loop",
+      "key": "b1"
+    },
+    {
+      "shot": "neighbour_upgrade",
+      "key": "b2"
+    },
+    {
+      "shot": "leaky_bucket",
+      "key": "b3"
+    },
+    {
+      "shot": "rivers_to_sea",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_ocean",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_ocean",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_sea_cliff",
+      "key": "b7"
+    },
+    {
+      "shot": "buy_button_pause",
+      "key": "b8"
+    },
+    {
+      "shot": "enough_shelf",
+      "key": "b9"
+    },
+    {
+      "shot": "beach_rock_calm",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_ocean",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Bought the thing. Still not happy? 🌊\n\n\"As rivers enter the ocean, ever full yet unmoved, so the one whom all desires enter finds peace, not the one who chases desires.\" (Bhagavad Gita 2.70)\n\nLet wants come and go. Stay deep and steady like the sea.\n\nSave this for the next time your cart is full.\n\n#bhagavadgita #gita #krishna #shloka #contentment #minimalism #enough #comparison #innerpeace #mindset #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "New phone. New shoes. New plans. And still, something feels missing.",
+        "b2": "A friend buys a new car, and suddenly yours feels old.",
+        "b3": "Every want you fill opens two more, like a bucket with holes.",
+        "b4": "Krishna pointed to the ocean.",
+        "b5": "As rivers flow into the ocean, which is ever filled, yet stays still,",
+        "b6": "so the one whom all desires enter finds peace, not the one who chases desires.",
+        "b7": "Krishna is describing a person of steady wisdom. Desires still come to them, but like rivers into the sea, they do not shake them.",
+        "b8": "Before you buy, pause. Let the wish arrive, and let it wait.",
+        "b9": "Look at what you already have. Notice how much is enough.",
+        "b10": "Be deep like the ocean. Let wants come and go, and stay steady.",
+        "b11": "Be the ocean, not the chase."
+      }
+    }
+  }
+}

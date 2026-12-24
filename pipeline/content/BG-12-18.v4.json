@@ -1,0 +1,86 @@
+{
+  "id": "BG-12-18",
+  "chapter": 12,
+  "verse": 18,
+  "sanskrit": [
+    "समः शत्रौ च मित्रे च तथा मानापमानयोः ।",
+    "शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः ॥"
+  ],
+  "english": [
+    "Alike to foe and friend, alike in honour and dishonour,",
+    "alike in cold and heat, in pleasure and pain, and free from attachment."
+  ],
+  "beats": [
+    {
+      "shot": "comment_whiplash",
+      "key": "b1"
+    },
+    {
+      "shot": "praise_snub_week",
+      "key": "b2"
+    },
+    {
+      "shot": "mood_dial",
+      "key": "b3"
+    },
+    {
+      "shot": "sun_snow_peak",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_moonstone",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_moonstone",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_two_seasons",
+      "key": "b7"
+    },
+    {
+      "shot": "read_once_close",
+      "key": "b8"
+    },
+    {
+      "shot": "same_smile_door",
+      "key": "b9"
+    },
+    {
+      "shot": "balcony_weather",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_moonstone",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Does one comment decide your whole day? 🌗\n\n\"Alike to foe and friend, in honour and dishonour, in cold and heat, joy and sorrow, free from attachment.\" (Bhagavad Gita 12.18)\n\nLearn from praise and criticism, then let both go.\n\nSend this to someone who reads every comment.\n\n#bhagavadgita #gita #krishna #shloka #equanimity #criticism #selfworth #emotionalbalance #mindset #innerpeace #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "One comment says you are amazing. The next one says you are terrible.",
+        "b2": "On Monday the boss praises you. On Tuesday, she does not even look up.",
+        "b3": "And your whole mood swings with what other people say.",
+        "b4": "Krishna described a devotee he holds dear.",
+        "b5": "Alike to foe and friend, alike in honour and insult,",
+        "b6": "alike in cold and heat, joy and sorrow, and free from attachment.",
+        "b7": "In the twelfth chapter, Krishna lists the qualities of the devotee who is dear to him. Steadiness through praise and blame is one of them.",
+        "b8": "Read the praise and the criticism once. Learn what you can, then let both go.",
+        "b9": "Meet the friend and the critic with the same calm.",
+        "b10": "The weather outside will change. Your centre does not have to.",
+        "b11": "Praise or blame, stay the same."
+      }
+    }
+  }
+}

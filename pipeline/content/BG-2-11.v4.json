@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-11",
+  "chapter": 2,
+  "verse": 11,
+  "sanskrit": [
+    "अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।",
+    "गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥"
+  ],
+  "english": [
+    "You grieve for those who should not be grieved for, and yet you speak words of wisdom.",
+    "The wise grieve neither for those who have gone nor for those who remain."
+  ],
+  "beats": [
+    {
+      "shot": "advice_video_call",
+      "key": "b1"
+    },
+    {
+      "shot": "own_spiral_floor",
+      "key": "b2"
+    },
+    {
+      "shot": "rainy_photo_album",
+      "key": "b3"
+    },
+    {
+      "shot": "conch_dawn_field",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_jasmine",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_jasmine",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_smile_chariot",
+      "key": "b7"
+    },
+    {
+      "shot": "letter_to_self",
+      "key": "b8"
+    },
+    {
+      "shot": "ages_photo_wall",
+      "key": "b9"
+    },
+    {
+      "shot": "sunrise_hill_walk",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_jasmine",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Great advice for everyone… except yourself? 🤍\n\n\"You grieve for those who should not be grieved for, yet you speak words of wisdom. The wise grieve neither for the gone nor for the living.\" (Bhagavad Gita 2.11)\n\nFeel it fully, then give yourself the advice you'd give a friend.\n\nSave this for a heavy day.\n\n#bhagavadgita #gita #krishna #shloka #grief #healing #selfcompassion #letgo #resilience #mindset #innerpeace #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You tell your friend: don't worry, it will be okay.",
+        "b2": "Then your own problem comes, and you fall apart.",
+        "b3": "You keep looking back at what is already gone.",
+        "b4": "On the battlefield, Krishna smiled and spoke.",
+        "b5": "You grieve for what is not worth grief, and yet you speak words of wisdom.",
+        "b6": "The wise grieve neither for those who have gone, nor for those who remain.",
+        "b7": "Arjuna had put down his bow in sorrow. Here Krishna's teaching begins: the true self is never destroyed, so the wise are not shaken by loss.",
+        "b8": "Give yourself the advice you give your friends.",
+        "b9": "Bodies grow and age, seasons turn. What you truly are does not pass away.",
+        "b10": "Feel the loss. Then stand up, and walk on.",
+        "b11": "Wise for others? Be wise for yourself."
+      }
+    }
+  }
+}
