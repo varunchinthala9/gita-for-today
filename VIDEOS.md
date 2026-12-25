@@ -35,8 +35,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 29 | BG 18.48 | Every fire has smoke. Light it anyway. | Posted | 2026-12-22 19:38 | सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् । |
 | 30 | BG 6.19 | Guard your flame from the wind. | Posted | 2026-12-23 16:37 | यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । |
 | 31 | BG 5.10 | Be the lotus leaf. Let it roll off. | Posted | 2026-12-23 19:37 | ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । |
-| 32 | BG 17.20 | Give. Then let it go. | Queued |  | दातव्यमिति यद्दानं दीयतेऽनुपकारिणे । |
-| 33 | BG 4.39 | Faith, focus, practice. Then peace. | Queued |  | श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः । |
+| 32 | BG 17.20 | Give. Then let it go. | Posted | 2026-12-24 16:37 | दातव्यमिति यद्दानं दीयतेऽनुपकारिणे । |
+| 33 | BG 4.39 | Faith, focus, practice. Then peace. | Posted | 2026-12-24 19:37 | श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः । |
 | 34 | BG 2.11 | Wise for others? Be wise for yourself. | Queued |  | अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे । |
 | 35 | BG 2.70 | Be the ocean, not the chase. | Queued |  | आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् । |
 | 36 | BG 12.18 | Praise or blame, stay the same. | Queued |  | समः शत्रौ च मित्रे च तथा मानापमानयोः । |
