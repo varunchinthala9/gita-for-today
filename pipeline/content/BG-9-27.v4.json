@@ -1,0 +1,86 @@
+{
+  "id": "BG-9-27",
+  "chapter": 9,
+  "verse": 27,
+  "sanskrit": [
+    "यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् ।",
+    "यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम् ॥"
+  ],
+  "english": [
+    "Whatever you do, whatever you eat, whatever you offer, whatever you give,",
+    "whatever discipline you practise, O son of Kunti, do it as an offering to Me."
+  ],
+  "beats": [
+    {
+      "shot": "routine_wheel_loop",
+      "key": "b1"
+    },
+    {
+      "shot": "grey_checklist_day",
+      "key": "b2"
+    },
+    {
+      "shot": "bus_window_grey",
+      "key": "b3"
+    },
+    {
+      "shot": "tulsi_courtyard_dawn",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_tulsi",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_tulsi",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_leaf_flower",
+      "key": "b7"
+    },
+    {
+      "shot": "cook_with_love",
+      "key": "b8"
+    },
+    {
+      "shot": "desk_flower_lamp",
+      "key": "b9"
+    },
+    {
+      "shot": "dusk_walk_bells",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_tulsi",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Same routine, every single day? 🌿\n\n\"Whatever you do, whatever you eat, whatever you offer, whatever you give, whatever discipline you practise, do it as an offering to Me.\" (Bhagavad Gita 9.27)\n\nDo the ordinary things with love, and they stop feeling ordinary.\n\nSend this to someone stuck in the daily grind.\n\n#bhagavadgita #gita #krishna #shloka #dailyroutine #meaning #gratitude #devotion #bhakti #mindfulness #purpose #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Wake up. Cook. Commute. Work. Repeat.",
+        "b2": "Every day starts to feel like a checklist.",
+        "b3": "And you wonder: does any of this mean anything?",
+        "b4": "Krishna told Arjuna something beautiful.",
+        "b5": "Whatever you do, whatever you eat, whatever you offer, whatever you give,",
+        "b6": "whatever discipline you practise, do it as an offering to Me.",
+        "b7": "Just before this, Krishna says: offer Me even a leaf, a flower, a fruit or a little water with love, and I accept it.",
+        "b8": "Cook the meal as a gift for the people you love.",
+        "b9": "Do your work with care, as if you were offering it.",
+        "b10": "Even the walk home can become a quiet prayer.",
+        "b11": "Offer it with love. Ordinary turns sacred."
+      }
+    }
+  }
+}

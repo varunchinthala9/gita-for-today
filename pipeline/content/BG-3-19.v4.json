@@ -1,0 +1,86 @@
+{
+  "id": "BG-3-19",
+  "chapter": 3,
+  "verse": 19,
+  "sanskrit": [
+    "तस्मादसक्तः सततं कार्यं कर्म समाचर ।",
+    "असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥"
+  ],
+  "english": [
+    "Therefore, without attachment, always do the work that must be done.",
+    "For by working without attachment, a person reaches the highest."
+  ],
+  "beats": [
+    {
+      "shot": "late_fix_office",
+      "key": "b1"
+    },
+    {
+      "shot": "award_spotlight",
+      "key": "b2"
+    },
+    {
+      "shot": "slump_desk_rain",
+      "key": "b3"
+    },
+    {
+      "shot": "chariot_starlit_camp",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_sandalwood",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_sandalwood",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_wheel_noon",
+      "key": "b7"
+    },
+    {
+      "shot": "deploy_quiet_tick",
+      "key": "b8"
+    },
+    {
+      "shot": "applause_meter",
+      "key": "b9"
+    },
+    {
+      "shot": "roots_underground",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_sandalwood",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Did the work. Someone else took the credit? 🌱\n\n\"Without attachment, always do the work that must be done; by working without attachment, a person reaches the highest.\" (Bhagavad Gita 3.19)\n\nDo it because it is worth doing, not for the applause.\n\nSave this for the next thankless day at work.\n\n#bhagavadgita #gita #krishna #shloka #work #worklife #credit #motivation #karmayoga #mindset #selfgrowth #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You stayed late and fixed the whole project.",
+        "b2": "In the meeting, someone else got the credit.",
+        "b3": "Now a small voice asks: why even try?",
+        "b4": "Arjuna once asked: why act at all? Krishna answered.",
+        "b5": "Without attachment, always do the work that must be done.",
+        "b6": "For by working without attachment, a person reaches the highest.",
+        "b7": "Arjuna wanted to escape his duty. Krishna reminded him that even great kings like Janaka reached perfection through action, done without clinging.",
+        "b8": "So do the work because it is worth doing.",
+        "b9": "Let the applause come, or not. Your effort is still yours.",
+        "b10": "The best work grows quietly, like roots under a tree.",
+        "b11": "Work for the work, not for the applause."
+      }
+    }
+  }
+}

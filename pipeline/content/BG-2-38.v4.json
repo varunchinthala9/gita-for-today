@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-38",
+  "chapter": 2,
+  "verse": 38,
+  "sanskrit": [
+    "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।",
+    "ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥"
+  ],
+  "english": [
+    "Treating alike pleasure and pain, gain and loss, victory and defeat,",
+    "then get ready for battle; in this way you will not incur sin."
+  ],
+  "beats": [
+    {
+      "shot": "deal_won_confetti",
+      "key": "b1"
+    },
+    {
+      "shot": "deal_lost_cloud",
+      "key": "b2"
+    },
+    {
+      "shot": "elevator_moods",
+      "key": "b3"
+    },
+    {
+      "shot": "armies_morning_mist",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_ruby",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_ruby",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_ridge_sunrise",
+      "key": "b7"
+    },
+    {
+      "shot": "trophy_back_to_desk",
+      "key": "b8"
+    },
+    {
+      "shot": "lessons_notebook",
+      "key": "b9"
+    },
+    {
+      "shot": "steady_track_run",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_ruby",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Your mood rides every win and every loss? 🎢\n\n\"Treating alike pleasure and pain, gain and loss, victory and defeat, get ready for battle.\" (Bhagavad Gita 2.38)\n\nCelebrate, learn, and get back to work with the same steady heart.\n\nSave this for the next result that shakes you.\n\n#bhagavadgita #gita #krishna #shloka #equanimity #resilience #success #failure #mindset #career #motivation #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "One week, you win the big deal.",
+        "b2": "The next week, you lose one.",
+        "b3": "And your mood goes up and down with every result.",
+        "b4": "On the battlefield, Krishna told Arjuna.",
+        "b5": "Treat alike pleasure and pain, gain and loss, victory and defeat.",
+        "b6": "Then get ready for battle. This way, you will not incur sin.",
+        "b7": "Arjuna feared the results of the war. Krishna told him to do his duty with an even mind, without being ruled by the outcome.",
+        "b8": "Celebrate the win. Then get back to work.",
+        "b9": "Learn from the loss. Then get back to work.",
+        "b10": "Same effort, same heart, whatever the score.",
+        "b11": "Win or lose, stay steady. Do your part."
+      }
+    }
+  }
+}

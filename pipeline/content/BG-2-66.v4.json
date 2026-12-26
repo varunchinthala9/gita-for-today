@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-66",
+  "chapter": 2,
+  "verse": 66,
+  "sanskrit": [
+    "नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना ।",
+    "न चाभावयतः शान्तिरशान्तस्य कुतः सुखम् ॥"
+  ],
+  "english": [
+    "For the undisciplined there is no wisdom, and no steady contemplation;",
+    "without contemplation there is no peace, and without peace, where is happiness?"
+  ],
+  "beats": [
+    {
+      "shot": "ten_screens_chaos",
+      "key": "b1"
+    },
+    {
+      "shot": "monkey_mind_branches",
+      "key": "b2"
+    },
+    {
+      "shot": "bed_scroll_glow",
+      "key": "b3"
+    },
+    {
+      "shot": "cave_lamp_sage",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_lagoon",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_lagoon",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_waterfall_pool",
+      "key": "b7"
+    },
+    {
+      "shot": "tea_one_thing",
+      "key": "b8"
+    },
+    {
+      "shot": "balcony_five_minutes",
+      "key": "b9"
+    },
+    {
+      "shot": "stepping_stones_river",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_lagoon",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Busy all day, peaceful never? 📱\n\n\"Without contemplation there is no peace, and without peace, where is happiness?\" (Bhagavad Gita 2.66)\n\nGive your mind one thing at a time, and five quiet minutes a day.\n\nSave this for when your head feels too full.\n\n#bhagavadgita #gita #krishna #shloka #focus #mindfulness #innerpeace #digitaldetox #meditation #happiness #overthinking #spirituality #hinduism #sanatandharma #wisdom",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Ten apps open. Five chats. One podcast in your ear.",
+        "b2": "You try to relax, but your mind keeps jumping.",
+        "b3": "Busy all day. Peaceful, never.",
+        "b4": "Krishna explained this to Arjuna.",
+        "b5": "For the undisciplined there is no wisdom, and no steady contemplation.",
+        "b6": "Without contemplation there is no peace. And without peace, where is happiness?",
+        "b7": "Arjuna had asked what a person of steady wisdom is like. Krishna explained: a mind pulled by every craving cannot settle, so it cannot find peace.",
+        "b8": "Give your mind one thing at a time.",
+        "b9": "Sit quietly for five minutes a day.",
+        "b10": "Steady mind first. Then peace. Then joy.",
+        "b11": "No steady mind, no peace. No peace, no joy."
+      }
+    }
+  }
+}
