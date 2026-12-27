@@ -39,8 +39,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 33 | BG 4.39 | Faith, focus, practice. Then peace. | Posted | 2026-12-24 19:37 | श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः । |
 | 34 | BG 2.11 | Wise for others? Be wise for yourself. | Posted | 2026-12-25 16:36 | अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे । |
 | 35 | BG 2.70 | Be the ocean, not the chase. | Posted | 2026-12-25 19:37 | आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् । |
-| 36 | BG 12.18 | Praise or blame, stay the same. | Queued |  | समः शत्रौ च मित्रे च तथा मानापमानयोः । |
-| 37 | BG 18.66 | Do your part. Then let go, and do not grieve. | Queued |  | सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज । |
+| 36 | BG 12.18 | Praise or blame, stay the same. | Posted | 2026-12-26 16:37 | समः शत्रौ च मित्रे च तथा मानापमानयोः । |
+| 37 | BG 18.66 | Do your part. Then let go, and do not grieve. | Posted | 2026-12-26 19:37 | सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज । |
 | 38 | BG 2.38 | Win or lose, stay steady. Do your part. | Queued |  | सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । |
 | 39 | BG 2.66 | No steady mind, no peace. No peace, no joy. | Queued |  | नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना । |
 | 40 | BG 3.19 | Work for the work, not for the applause. | Queued |  | तस्मादसक्तः सततं कार्यं कर्म समाचर । |
