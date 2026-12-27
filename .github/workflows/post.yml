@@ -46,7 +46,7 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] || [ "$MSG" = "scheduled" ]; then export SCHEDULED=1
           elif [ "${{ github.event_name }}" = "push" ]; then export POST_ID=$(head -n1 poster/post-now.txt 2>/dev/null | tr -d '[:space:]'); fi
           git pull --rebase -q || true
-          python poster/post_next.py > /tmp/run.log 2>&1; rc=$?
+          rc=0; python poster/post_next.py > /tmp/run.log 2>&1 || rc=$?
           cat /tmp/run.log
           grep -q '^SKIP' /tmp/run.log || cp /tmp/run.log poster/last_run.log
           exit $rc
