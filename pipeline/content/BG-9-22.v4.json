@@ -1,0 +1,86 @@
+{
+  "id": "BG-9-22",
+  "chapter": 9,
+  "verse": 22,
+  "sanskrit": [
+    "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।",
+    "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥"
+  ],
+  "english": [
+    "Those who worship Me, thinking of Me with undivided minds,",
+    "to them, ever united with Me, I bring what they lack and preserve what they have."
+  ],
+  "beats": [
+    {
+      "shot": "kitchen_calc_worry",
+      "key": "b1"
+    },
+    {
+      "shot": "app_refresh_loop",
+      "key": "b2"
+    },
+    {
+      "shot": "calendar_pages_wind",
+      "key": "b3"
+    },
+    {
+      "shot": "temple_bell_rain",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_terracotta",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_terracotta",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_star_canopy",
+      "key": "b7"
+    },
+    {
+      "shot": "plan_save_jar",
+      "key": "b8"
+    },
+    {
+      "shot": "hand_over_lamp_night",
+      "key": "b9"
+    },
+    {
+      "shot": "morning_window_trust",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_terracotta",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "3 a.m. and you're still doing the math on tomorrow. 🪔\n\n\"To those ever devoted to Me, I bring what they lack and preserve what they have.\" (Bhagavad Gita 9.22)\n\nDo your part fully, then put the worry down.\n\nSend this to someone who's been carrying too much.\n\n#bhagavadgita #gita #krishna #shloka #faith #trust #anxiety #worry #devotion #bhakti #spirituality #hinduism #sanatandharma #wisdom #peace",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "What if I lose my job? What if the money runs out?",
+        "b2": "You check the bank app, the news, the forecast. Again and again.",
+        "b3": "Trying to hold every tomorrow at once, you miss today.",
+        "b4": "Krishna made a promise to those who turn to Him.",
+        "b5": "Those who worship Me, thinking of Me with an undivided mind,",
+        "b6": "to them, ever united with Me, I bring what they lack and protect what they have.",
+        "b7": "In the ninth chapter, Krishna shares what He calls the royal secret. For those whose minds rest in Him, He Himself carries their welfare.",
+        "b8": "So do your part fully. Plan, save, and work honestly.",
+        "b9": "Then hand the worry over. Light a lamp, pray, and sleep.",
+        "b10": "Each morning, notice what has already been taken care of.",
+        "b11": "Do your part. Trust Him with the rest."
+      }
+    }
+  }
+}

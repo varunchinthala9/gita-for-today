@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-20",
+  "chapter": 2,
+  "verse": 20,
+  "sanskrit": [
+    "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः ।",
+    "अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥"
+  ],
+  "english": [
+    "It is never born, nor does it ever die; having been, it will never cease to be.",
+    "Unborn, eternal, everlasting, ancient, it is not slain when the body is slain."
+  ],
+  "beats": [
+    {
+      "shot": "empty_chair_dinner",
+      "key": "b1"
+    },
+    {
+      "shot": "voice_note_night",
+      "key": "b2"
+    },
+    {
+      "shot": "parents_porch_hourglass",
+      "key": "b3"
+    },
+    {
+      "shot": "chariot_dusk_grief",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_twilight",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_twilight",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_eternal_river",
+      "key": "b7"
+    },
+    {
+      "shot": "stars_over_rooftop",
+      "key": "b8"
+    },
+    {
+      "shot": "grandma_recipe_kitchen",
+      "key": "b9"
+    },
+    {
+      "shot": "evening_walk_parent",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_twilight",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "For everyone missing someone tonight. 🕯️\n\n\"It is never born, nor does it ever die. Unborn, eternal, ancient, it is not slain when the body is slain.\" (Bhagavad Gita 2.20)\n\nWhat they truly were has not ended. Keep their kindness alive.\n\nShare this with someone who is grieving.\n\n#bhagavadgita #gita #krishna #shloka #grief #loss #healing #soul #atman #love #spirituality #hinduism #sanatandharma #wisdom #remembrance",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "A chair at the table that nobody sits in anymore.",
+        "b2": "Their voice note is still on your phone.",
+        "b3": "And a quiet fear: one day, I will lose everyone I love.",
+        "b4": "Arjuna was grieving before the battle began. Krishna answered him.",
+        "b5": "The self is never born, and it never dies. Having been, it will never cease to be.",
+        "b6": "Unborn, eternal, ancient, it is not destroyed when the body is destroyed.",
+        "b7": "Krishna taught that the true self does not end. Bodies change like old clothes, but the self goes on.",
+        "b8": "When you miss someone, remember: what they truly were has not ended.",
+        "b9": "Keep their kindness alive. Cook their recipe, tell their stories.",
+        "b10": "And love the people here now, without fear.",
+        "b11": "What is real in us never dies."
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-41",
+  "chapter": 2,
+  "verse": 41,
+  "sanskrit": [
+    "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन ।",
+    "बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥"
+  ],
+  "english": [
+    "Here, O joy of the Kurus, the resolute mind is single-pointed;",
+    "but the thoughts of the irresolute are many-branched and endless."
+  ],
+  "beats": [
+    {
+      "shot": "goal_wall_scatter",
+      "key": "b1"
+    },
+    {
+      "shot": "half_done_garage",
+      "key": "b2"
+    },
+    {
+      "shot": "tug_of_ropes",
+      "key": "b3"
+    },
+    {
+      "shot": "archery_range_dawn",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_amethyst",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_amethyst",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_single_star",
+      "key": "b7"
+    },
+    {
+      "shot": "lens_sun_spark",
+      "key": "b8"
+    },
+    {
+      "shot": "dawn_desk_hour",
+      "key": "b9"
+    },
+    {
+      "shot": "bonsai_trim",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_amethyst",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Five goals. Ten tabs. Zero finished. 🎯\n\n\"The resolute mind is single-pointed; the thoughts of the irresolute are many-branched and endless.\" (Bhagavad Gita 2.41)\n\nPick one thing that matters this season, and give it your daily hour.\n\nSave this for your next new-year plan.\n\n#bhagavadgita #gita #krishna #shloka #focus #goals #productivity #discipline #newyear #mindset #spirituality #hinduism #sanatandharma #wisdom #selfgrowth",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Five new goals in January. By March, not one is left.",
+        "b2": "A half-built bike, a half-learned guitar, a course at lesson two.",
+        "b3": "Pulled in every direction, the mind gets tired and nothing moves.",
+        "b4": "Krishna drew a simple picture of the mind.",
+        "b5": "Here, O joy of the Kurus, the resolute mind is single-pointed;",
+        "b6": "but the thoughts of the undecided branch out endlessly.",
+        "b7": "Krishna warned Arjuna about a mind scattered by endless wants and rewards. A decided mind moves like one arrow, toward one aim.",
+        "b8": "So choose one thing that truly matters this season.",
+        "b9": "Give it a fixed hour, every single day.",
+        "b10": "Let the other branches wait. Grow one strong branch first.",
+        "b11": "One aim. One steady mind."
+      }
+    }
+  }
+}

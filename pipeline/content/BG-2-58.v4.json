@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-58",
+  "chapter": 2,
+  "verse": 58,
+  "sanskrit": [
+    "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः ।",
+    "इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥"
+  ],
+  "english": [
+    "When, like a tortoise drawing in its limbs on every side,",
+    "one withdraws the senses from their objects, that person's wisdom is steady."
+  ],
+  "beats": [
+    {
+      "shot": "ping_family_dinner",
+      "key": "b1"
+    },
+    {
+      "shot": "reel_rabbit_hole",
+      "key": "b2"
+    },
+    {
+      "shot": "neon_pull_street",
+      "key": "b3"
+    },
+    {
+      "shot": "ghat_tortoise_dawn",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_sapphire",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_sapphire",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_sthita_dusk",
+      "key": "b7"
+    },
+    {
+      "shot": "phone_basket_dinner",
+      "key": "b8"
+    },
+    {
+      "shot": "alerts_off_switches",
+      "key": "b9"
+    },
+    {
+      "shot": "sketch_window_sky",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_sapphire",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Your phone buzzed. Your mind left the room. 🐢\n\n\"When, like a tortoise drawing in its limbs, one withdraws the senses from their objects, that person's wisdom is steady.\" (Bhagavad Gita 2.58)\n\nYou don't have to answer every pull. Build yourself a shell.\n\nSave this for your next screen-free dinner.\n\n#bhagavadgita #gita #krishna #shloka #digitaldetox #focus #mindfulness #screentime #selfcontrol #spirituality #hinduism #sanatandharma #wisdom #innerpeace #mindset",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Dinner with family. Your phone buzzes, and your mind is already gone.",
+        "b2": "One short video becomes forty. Where did the hour go?",
+        "b3": "Every screen and sign keeps pulling: look here, want this, buy now.",
+        "b4": "Krishna described a mind that cannot be pulled around. Picture a tortoise.",
+        "b5": "When, like a tortoise drawing in its limbs on every side,",
+        "b6": "you draw your senses back from what pulls at them, your wisdom becomes steady.",
+        "b7": "Arjuna had asked how a person of steady wisdom lives. Krishna said they can draw the senses inward, the way a tortoise pulls into its shell.",
+        "b8": "So build yourself a shell. Put the phones away while you eat.",
+        "b9": "Switch off the alerts that do not really need you.",
+        "b10": "Give your eyes one slow thing each day: a sketch, a page, the sky.",
+        "b11": "Draw your senses in. Steady your mind."
+      }
+    }
+  }
+}
