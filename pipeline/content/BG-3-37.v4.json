@@ -1,0 +1,86 @@
+{
+  "id": "BG-3-37",
+  "chapter": 3,
+  "verse": 37,
+  "sanskrit": [
+    "काम एष क्रोध एष रजोगुणसमुद्भवः ।",
+    "महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥"
+  ],
+  "english": [
+    "It is desire, it is anger, born of the quality of passion;",
+    "all-devouring and most harmful, know it to be the enemy here."
+  ],
+  "beats": [
+    {
+      "shot": "kitchen_shout_spill",
+      "key": "b1"
+    },
+    {
+      "shot": "fridge_midnight_glow",
+      "key": "b2"
+    },
+    {
+      "shot": "stairs_after_slam",
+      "key": "b3"
+    },
+    {
+      "shot": "temple_fire_veil",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_pomegranate",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_pomegranate",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_ember_field",
+      "key": "b7"
+    },
+    {
+      "shot": "heat_meter_pause",
+      "key": "b8"
+    },
+    {
+      "shot": "balcony_water_breath",
+      "key": "b9"
+    },
+    {
+      "shot": "journal_name_want",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_pomegranate",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "One comment, and suddenly you're shouting. 🔥\n\n\"It is desire, it is anger… know it to be the enemy here.\" (Bhagavad Gita 3.37)\n\nWhen the heat rises, pause and find the want underneath it.\n\nSave this for the next time you feel the spark.\n\n#bhagavadgita #gita #krishna #shloka #anger #selfcontrol #desire #mindset #emotions #spirituality #hinduism #sanatandharma #wisdom #innerpeace #dailyquotes",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "One small comment, and suddenly you're shouting.",
+        "b2": "You wanted one bite. You finished the whole box, and felt worse.",
+        "b3": "Later you sit there and ask: why did I do that? I knew better.",
+        "b4": "Arjuna asked Krishna this very question.",
+        "b5": "It is desire, it is anger, born of restless passion,",
+        "b6": "never satisfied and deeply harmful. Know it as the enemy within.",
+        "b7": "Arjuna asked what drives a person to do wrong, even against their own will. Krishna named it: desire, and the anger that rises when desire is blocked.",
+        "b8": "So catch it early. Feel the heat rising, and pause before you speak.",
+        "b9": "Step outside. Drink some water. Let a few slow breaths pass.",
+        "b10": "Then name the want underneath. Anger is often a wish that didn't come true.",
+        "b11": "Know the enemy. Then you can win."
+      }
+    }
+  }
+}

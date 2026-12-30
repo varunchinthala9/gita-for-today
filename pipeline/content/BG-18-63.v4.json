@@ -1,0 +1,86 @@
+{
+  "id": "BG-18-63",
+  "chapter": 18,
+  "verse": 63,
+  "sanskrit": [
+    "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया ।",
+    "विमृश्यैतदशेषेण यथेच्छसि तथा कुरु ॥"
+  ],
+  "english": [
+    "Thus I have explained to you wisdom more secret than all secrets.",
+    "Reflect on it fully, and then do as you wish."
+  ],
+  "beats": [
+    {
+      "shot": "advice_crowd_bubbles",
+      "key": "b1"
+    },
+    {
+      "shot": "forum_tabs_stuck",
+      "key": "b2"
+    },
+    {
+      "shot": "megaphone_loudest",
+      "key": "b3"
+    },
+    {
+      "shot": "manuscript_conch_altar",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_bronze",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_bronze",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_choice_chariot",
+      "key": "b7"
+    },
+    {
+      "shot": "lake_bench_reflect",
+      "key": "b8"
+    },
+    {
+      "shot": "two_column_paper",
+      "key": "b9"
+    },
+    {
+      "shot": "door_step_light",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_bronze",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Ten opinions. Twenty posts. Still stuck? 🤔\n\n\"Reflect on this fully, then do as you wish.\" (Bhagavad Gita 18.63)\n\nEven Krishna didn't decide for Arjuna. Think it through, then own your choice.\n\nSend this to someone facing a big decision.\n\n#bhagavadgita #gita #krishna #shloka #decisions #freewill #choices #clarity #mindset #lifeadvice #spirituality #hinduism #sanatandharma #wisdom #dailyquotes",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Everyone has an opinion on your life. Your job, your city, who you marry.",
+        "b2": "You ask ten people, read twenty posts, and still feel stuck.",
+        "b3": "Or you simply do what the loudest voice tells you.",
+        "b4": "At the end of His teaching, Krishna did something surprising.",
+        "b5": "I have shared with you wisdom more secret than all secrets.",
+        "b6": "Reflect on it fully, and then do as you wish.",
+        "b7": "Krishna had taught Arjuna through almost the whole Gita. Then He didn't command him. He said: think it all through, then choose for yourself.",
+        "b8": "So gather good advice, then sit with it on your own.",
+        "b9": "Write down your options. Weigh each one honestly.",
+        "b10": "Then choose, step forward, and own your choice.",
+        "b11": "Reflect deeply. Then choose freely."
+      }
+    }
+  }
+}

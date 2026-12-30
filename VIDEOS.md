@@ -49,3 +49,7 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 43 | BG 2.41 | One aim. One steady mind. | Posted | 2026-12-29 19:37 | व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन । |
 | 44 | BG 2.58 | Draw your senses in. Steady your mind. | Queued |  | यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः । |
 | 45 | BG 9.22 | Do your part. Trust Him with the rest. | Queued |  | अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते । |
+| 46 | BG 3.37 | Know the enemy. Then you can win. | Queued |  | काम एष क्रोध एष रजोगुणसमुद्भवः । |
+| 47 | BG 6.16 | Not too much. Not too little. Steady. | Queued |  | नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । |
+| 48 | BG 2.55 | Content within. Steady without. | Queued |  | प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् । |
+| 49 | BG 18.63 | Reflect deeply. Then choose freely. | Queued |  | इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया । |

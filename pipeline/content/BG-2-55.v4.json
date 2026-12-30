@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-55",
+  "chapter": 2,
+  "verse": 55,
+  "sanskrit": [
+    "प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् ।",
+    "आत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ॥"
+  ],
+  "english": [
+    "When one gives up all the desires that arise in the mind, O Partha,",
+    "and is content in the Self by the Self, then one is called steady in wisdom."
+  ],
+  "beats": [
+    {
+      "shot": "feed_postcards_float",
+      "key": "b1"
+    },
+    {
+      "shot": "good_day_scroll_drop",
+      "key": "b2"
+    },
+    {
+      "shot": "ladder_to_more",
+      "key": "b3"
+    },
+    {
+      "shot": "rishi_meadow_tree",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_turquoise",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_turquoise",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_grass_plain",
+      "key": "b7"
+    },
+    {
+      "shot": "phone_down_tea_window",
+      "key": "b8"
+    },
+    {
+      "shot": "three_good_fridge_note",
+      "key": "b9"
+    },
+    {
+      "shot": "embroidery_sunny_corner",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_turquoise",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "You were happy… until you opened the app. 📱\n\n\"When one gives up all the cravings of the mind and is content in the Self, that one is called steady in wisdom.\" (Bhagavad Gita 2.55)\n\nStop measuring your life by someone else's feed.\n\nSave this for the next time comparison creeps in.\n\n#bhagavadgita #gita #krishna #shloka #comparison #contentment #gratitude #mindset #selfworth #spirituality #hinduism #sanatandharma #wisdom #innerpeace #dailyquotes",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Their holiday. Their new car. Their perfect wedding.",
+        "b2": "You were having a good day, until you opened the app.",
+        "b3": "Always the next thing. Then, surely, you will feel enough.",
+        "b4": "Arjuna asked Krishna: how does a person of steady wisdom live?",
+        "b5": "When you let go of all the cravings that crowd the mind, Arjuna,",
+        "b6": "and are content in your own self, by your own self, then your wisdom is steady.",
+        "b7": "This was the first thing Krishna said about a steady mind: it lets cravings go, and finds its contentment within, not in what others have.",
+        "b8": "So notice the sting. Put the phone face down and have your tea.",
+        "b9": "Write down three things that are already good in your life.",
+        "b10": "Spend time on what fills you from within: a craft, a song, quiet.",
+        "b11": "Content within. Steady without."
+      }
+    }
+  }
+}
