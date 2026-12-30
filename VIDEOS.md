@@ -45,7 +45,7 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 39 | BG 2.66 | No steady mind, no peace. No peace, no joy. | Posted | 2026-12-27 19:36 | नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना । |
 | 40 | BG 3.19 | Work for the work, not for the applause. | Posted | 2026-12-28 16:37 | तस्मादसक्तः सततं कार्यं कर्म समाचर । |
 | 41 | BG 9.27 | Offer it with love. Ordinary turns sacred. | Posted | 2026-12-28 19:37 | यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् । |
-| 42 | BG 2.20 | What is real in us never dies. | Queued |  | न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः । |
-| 43 | BG 2.41 | One aim. One steady mind. | Queued |  | व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन । |
+| 42 | BG 2.20 | What is real in us never dies. | Posted | 2026-12-29 16:38 | न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः । |
+| 43 | BG 2.41 | One aim. One steady mind. | Posted | 2026-12-29 19:37 | व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन । |
 | 44 | BG 2.58 | Draw your senses in. Steady your mind. | Queued |  | यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः । |
 | 45 | BG 9.22 | Do your part. Trust Him with the rest. | Queued |  | अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते । |
