@@ -9,6 +9,7 @@ fps = 30
 with sync_playwright() as p:
     b = p.chromium.launch()
     pg = b.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
+    if os.environ.get("TM"): pg.add_init_script("window.TM=" + os.environ["TM"] + ";")
     pg.goto(html); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
     if len(sys.argv) > 3:  # stills
         for t in sys.argv[3].split(","):

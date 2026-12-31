@@ -66,13 +66,15 @@ const c=document.getElementById('bg'),g=c.getContext('2d');
 function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);}
 const stars=[...Array(220)].map((_,i)=>({x:rnd(i)*1080,y:rnd(i+999)*1920,r:.6+rnd(i+77)*2.2,p:rnd(i+5)*6.28,s:.5+rnd(i+3)*2}));
 const bursts=[{t:1.0,x:260,y:430,h:42},{t:1.7,x:820,y:330,h:28},{t:2.6,x:560,y:240,h:48},{t:3.4,x:200,y:1500,h:35},{t:4.1,x:860,y:1560,h:45},
- {t:21.6,x:250,y:380,h:40},{t:22.4,x:830,y:450,h:30},{t:23.5,x:540,y:1560,h:46}];
+ {t:0.6,x:250,y:380,h:40,s3:1},{t:1.4,x:830,y:450,h:30,s3:1},{t:2.5,x:540,y:1560,h:46,s3:1}];
+const TM=window.TM||{A1:7.6,D1:4.9,A2:15.9,D2:4.9,R:24.4,E:35.8};
+const S3=TM.E+0.4;
 const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
 const fade=(t,a,b,d=.7)=>Math.min(ease((t-a)/d),1-ease((t-b)/d));
 function op(id,v,dy){const e=document.getElementById(id);e.style.opacity=v;if(dy!==undefined)e.style.transform=`translateY(${(1-v)*dy}px)`;}
 function setTime(t){
   // background: midnight -> panel green-gold -> dawn warm
-  const k2=fade(t,5.6,20.8,1.2), k3=ease((t-20.8)/1.5);
+  const k2=fade(t,5.6,TM.E,1.2), k3=ease((t-TM.E)/1.5);
   g.clearRect(0,0,1080,1920);
   let gr=g.createLinearGradient(0,0,0,1920);
   const mix=(a,b,m)=>a.map((v,i)=>Math.round(v+(b[i]-v)*m));
@@ -90,7 +92,7 @@ function setTime(t){
   // stars
   for(const s of stars){const a=.25+.75*Math.abs(Math.sin(t*s.s+s.p));g.fillStyle=`rgba(255,226,160,${a*.8})`;g.beginPath();g.arc(s.x,s.y-(t*6*s.s)%1920,s.r,0,6.28);g.fill();}
   // fireworks
-  for(const b of bursts){const dt=t-b.t;if(dt<0||dt>2.4)continue;const R=ease(dt/1.4)*230,a=1-dt/2.4;
+  for(const b of bursts){const dt=t-b.t-(b.s3?S3:0);if(dt<0||dt>2.4)continue;const R=ease(dt/1.4)*230,a=1-dt/2.4;
     for(let i=0;i<36;i++){const an=i/36*6.283,x=b.x+Math.cos(an)*R,y=b.y+Math.sin(an)*R+dt*dt*30;
       g.fillStyle=`hsla(${b.h+(i%3)*8},95%,${65+(i%2)*15}%,${a})`;g.beginPath();g.arc(x,y,3.4*a+1,0,6.28);g.fill();
       g.strokeStyle=`hsla(${b.h},95%,70%,${a*.35})`;g.lineWidth=2;g.beginPath();g.moveTo(b.x+Math.cos(an)*R*.75,b.y+Math.sin(an)*R*.75+dt*dt*30);g.lineTo(x,y);g.stroke();}}
@@ -104,15 +106,20 @@ function setTime(t){
   const s1=fade(t,.2,5.4,.8);op('s1',s1);
   op('s1a',ease((t-.3)/1),20);op('s1b',ease((t-.8)/1.1),30);op('s1c',ease((t-1.8)/1.2),40);op('s1d',ease((t-2.8)/1),20);
   const sc=1+.03*Math.sin(t*2);document.getElementById('s1c').style.transform+=` scale(${sc})`;
-  // scene 2
-  op('s2',fade(t,6,20.6,.8));op('s2t',ease((t-6.2)/.8),12);op('s2s',ease((t-6.7)/.8),12);
+  // scene 2 (word reveal follows the recitation; on the repeat the line being recited glows brighter)
+  op('s2',fade(t,6,TM.E-.2,.8));op('s2t',ease((t-6.2)/.8),12);op('s2s',ease((t-6.7)/.8),12);
   const ws=[...document.querySelectorAll('#l1 .w')],ws2=[...document.querySelectorAll('#l2 .w')];
-  ws.forEach((w,i)=>{const v=ease((t-(7.6+i*.62))/.55);w.style.opacity=v;w.style.transform=`translateY(${(1-v)*14}px)`;});
-  op('e1',ease((t-11.6)/.9),14);
-  ws2.forEach((w,i)=>{const v=ease((t-(13.4+i*.62))/.55);w.style.opacity=v;w.style.transform=`translateY(${(1-v)*14}px)`;});
-  op('e2',ease((t-17.2)/.9),14);
+  ws.forEach((w,i)=>{const v=ease((t-(TM.A1+i*TM.D1*.9/ws.length))/.45);w.style.opacity=v;w.style.transform=`translateY(${(1-v)*14}px)`;});
+  op('e1',ease((t-(TM.A1+TM.D1+.4))/.9),14);
+  ws2.forEach((w,i)=>{const v=ease((t-(TM.A2+i*TM.D2*.9/ws2.length))/.45);w.style.opacity=v;w.style.transform=`translateY(${(1-v)*14}px)`;});
+  op('e2',ease((t-(TM.A2+TM.D2+.4))/.9),14);
+  const R2=TM.R+TM.D1+.5;
+  const hl=(a,d)=>Math.min(ease((t-a+.2)/.4),1-ease((t-a-d)/.6));
+  const h1=Math.max(hl(TM.A1,TM.D1),hl(TM.R,TM.D1)),h2=Math.max(hl(TM.A2,TM.D2),hl(R2,TM.D2));
+  for(const [id,h] of [['l1',h1],['l2',h2]]){const e=document.getElementById(id);
+    e.style.color=`rgb(${243+12*h},${211+30*h},${138+70*h})`;e.style.textShadow=`0 0 ${28+30*h}px rgba(255,200,110,${.55+.35*h}),0 0 6px rgba(255,220,150,.6)`;}
   // scene 3
-  op('s3',ease((t-21)/.8));op('w1',ease((t-21.2)/1),20);op('w2',ease((t-23.2)/1),30);op('w3',ease((t-25.4)/1),20);op('w4',ease((t-26.6)/.8),10);
+  op('s3',ease((t-S3)/.8));op('w1',ease((t-S3-.2)/1),20);op('w2',ease((t-S3-2.2)/1),30);op('w3',ease((t-S3-4.4)/1),20);op('w4',ease((t-S3-5.6)/.8),10);
   document.getElementById('frame').style.opacity=.5+.5*k2;
 }
 setTime(0);
