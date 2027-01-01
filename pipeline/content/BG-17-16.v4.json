@@ -1,0 +1,86 @@
+{
+  "id": "BG-17-16",
+  "chapter": 17,
+  "verse": 16,
+  "sanskrit": [
+    "मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः ।",
+    "भावसंशुद्धिरित्येतत्तपो मानसमुच्यते ॥"
+  ],
+  "english": [
+    "Serenity of mind, gentleness, silence, self-control,",
+    "and purity of heart: this is called austerity of the mind."
+  ],
+  "beats": [
+    {
+      "shot": "treadmill_step_watch",
+      "key": "b1"
+    },
+    {
+      "shot": "group_chat_snap",
+      "key": "b2"
+    },
+    {
+      "shot": "bus_tangled_thoughts",
+      "key": "b3"
+    },
+    {
+      "shot": "snow_hermitage_lamp",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_pearl",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_pearl",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_moon_courtyard",
+      "key": "b7"
+    },
+    {
+      "shot": "rooftop_dawn_sit",
+      "key": "b8"
+    },
+    {
+      "shot": "sofa_gentle_talk",
+      "key": "b9"
+    },
+    {
+      "shot": "foggy_window_wipe",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_pearl",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "You train your body every day. What about your mind? 🧘\n\n\"Serenity of mind, gentleness, silence, self-control and purity of heart: this is called austerity of the mind.\" (Bhagavad Gita 17.16)\n\nGive your mind a daily practice too: a little silence, a gentler word.\n\nShare this with someone who needs a calmer day.\n\n#bhagavadgita #gita #krishna #shloka #mindfulness #innerpeace #selfcontrol #meditation #kindness #mentalclarity #spirituality #hinduism #sanatandharma #wisdom #dailyquotes",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "We train our bodies, fix our diets, and count our steps.",
+        "b2": "But our minds stay noisy, sharp-tongued and restless.",
+        "b3": "We rarely think the mind needs training too.",
+        "b4": "Krishna described a discipline for the mind.",
+        "b5": "Serenity of mind, gentleness, silence, self-control,",
+        "b6": "and purity of heart: this is called austerity of the mind.",
+        "b7": "Krishna told Arjuna about three kinds of austerity: of the body, of speech, and of the mind. The mind's austerity is a calm, gentle and clear heart.",
+        "b8": "So begin your day with a few minutes of silence.",
+        "b9": "Answer gently, even when you could win the argument.",
+        "b10": "Keep your intentions clean, and the fog begins to lift.",
+        "b11": "Calm, gentle, clear. Train your mind."
+      }
+    }
+  }
+}

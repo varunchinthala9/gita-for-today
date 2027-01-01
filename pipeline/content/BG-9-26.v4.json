@@ -1,0 +1,86 @@
+{
+  "id": "BG-9-26",
+  "chapter": 9,
+  "verse": 26,
+  "sanskrit": [
+    "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।",
+    "तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥"
+  ],
+  "english": [
+    "Whoever offers Me with love a leaf, a flower, a fruit, or water,",
+    "that loving offering of a pure heart, I accept."
+  ],
+  "beats": [
+    {
+      "shot": "gift_price_tags",
+      "key": "b1"
+    },
+    {
+      "shot": "call_mom_hesitate",
+      "key": "b2"
+    },
+    {
+      "shot": "bouquet_feed_compare",
+      "key": "b3"
+    },
+    {
+      "shot": "roadside_shrine_offering",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_hibiscus",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_hibiscus",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_tulsi_courtyard",
+      "key": "b7"
+    },
+    {
+      "shot": "message_heart_sent",
+      "key": "b8"
+    },
+    {
+      "shot": "dandelion_for_grandma",
+      "key": "b9"
+    },
+    {
+      "shot": "mango_over_fence",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_hibiscus",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Think your gift is too small? 🌸\n\n\"Whoever offers Me with love a leaf, a flower, a fruit, or water, that offering I accept.\" (Bhagavad Gita 9.26)\n\nIt's not the size of what you give. It's the love in it.\n\nSend this to someone who always says \"it's nothing much\".\n\n#bhagavadgita #gita #krishna #shloka #love #kindness #gratitude #family #relationships #devotion #spirituality #hinduism #sanatandharma #wisdom #dailyquotes",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You worry that your gift isn't expensive enough.",
+        "b2": "You don't call your mother, because you have nothing big to say.",
+        "b3": "We start to believe that love has to be grand to count.",
+        "b4": "Krishna said something beautifully simple.",
+        "b5": "Whoever offers Me with love a leaf, a flower, a fruit, or water,",
+        "b6": "that loving offering of a pure heart, I accept.",
+        "b7": "Krishna told Arjuna that the size of the offering does not matter. Even a leaf or a little water, given with love, He gladly accepts.",
+        "b8": "So send the short message. It is enough.",
+        "b9": "Pick the one flower. Cook the simple meal.",
+        "b10": "What matters is the love you put into it.",
+        "b11": "Give with love. Small is enough."
+      }
+    }
+  }
+}

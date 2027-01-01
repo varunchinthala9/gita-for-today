@@ -49,7 +49,13 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 43 | BG 2.41 | One aim. One steady mind. | Posted | 2026-12-29 19:37 | व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन । |
 | 44 | BG 2.58 | Draw your senses in. Steady your mind. | Posted | 2026-12-30 16:38 | यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः । |
 | 45 | BG 9.22 | Do your part. Trust Him with the rest. | Posted | 2026-12-30 19:38 | अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते । |
-| 46 | BG 3.37 | Know the enemy. Then you can win. | Queued |  | काम एष क्रोध एष रजोगुणसमुद्भवः । |
-| 47 | BG 6.16 | Not too much. Not too little. Steady. | Queued |  | नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । |
+| 46 | BG 3.37 | Know the enemy. Then you can win. | Posted | 2026-12-31 16:37 | काम एष क्रोध एष रजोगुणसमुद्भवः । |
+| 47 | BG 6.16 | Not too much. Not too little. Steady. | Posted | 2026-12-31 19:37 | नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । |
 | 48 | BG 2.55 | Content within. Steady without. | Queued |  | प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् । |
 | 49 | BG 18.63 | Reflect deeply. Then choose freely. | Queued |  | इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया । |
+| 50 | BG 2027 |  | Posted | 2027-01-01 00:17 |  |
+| 51 | BG 2027.recited |  | Posted | 2027-01-01 04:33 |  |
+| 52 | BG 2.67 | Steer your mind. Don't let it drift. | Queued |  | इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते । |
+| 53 | BG 4.38 | Keep learning. Nothing clears the mind like it. | Queued |  | न हि ज्ञानेन सदृशं पवित्रमिह विद्यते । |
+| 54 | BG 9.26 | Give with love. Small is enough. | Queued |  | पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति । |
+| 55 | BG 17.16 | Calm, gentle, clear. Train your mind. | Queued |  | मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः । |

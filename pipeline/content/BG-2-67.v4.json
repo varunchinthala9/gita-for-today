@@ -1,0 +1,86 @@
+{
+  "id": "BG-2-67",
+  "chapter": 2,
+  "verse": 67,
+  "sanskrit": [
+    "इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते ।",
+    "तदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि ॥"
+  ],
+  "english": [
+    "When the mind runs after the roaming senses,",
+    "it carries away wisdom, as the wind carries a boat on the water."
+  ],
+  "beats": [
+    {
+      "shot": "study_phone_buzz",
+      "key": "b1"
+    },
+    {
+      "shot": "midnight_video_stack",
+      "key": "b2"
+    },
+    {
+      "shot": "goal_balloon_drift",
+      "key": "b3"
+    },
+    {
+      "shot": "ghat_sailboat_gale",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_monsoon",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_monsoon",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_shore_boat",
+      "key": "b7"
+    },
+    {
+      "shot": "phone_drawer_close",
+      "key": "b8"
+    },
+    {
+      "shot": "one_task_hourglass",
+      "key": "b9"
+    },
+    {
+      "shot": "rowing_calm_lake",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_monsoon",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "One quick check. Three hours gone. 📱\n\n\"When the mind runs after the roaming senses, it carries away wisdom, as the wind carries a boat on the water.\" (Bhagavad Gita 2.67)\n\nDecide where your attention goes, before something else decides for you.\n\nSave this for your next focus session.\n\n#bhagavadgita #gita #krishna #shloka #focus #distraction #digitaldetox #mindfulness #selfdiscipline #productivity #spirituality #hinduism #sanatandharma #wisdom #dailyquotes",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "You sit down to study. Just one quick look at your phone.",
+        "b2": "One video becomes ten. Suddenly, it's past midnight.",
+        "b3": "And the thing you really care about drifts further away.",
+        "b4": "Krishna described this drift with a simple picture.",
+        "b5": "When the mind runs after the roaming senses,",
+        "b6": "it carries away wisdom, as the wind carries a boat on the water.",
+        "b7": "Krishna was describing a steady mind to Arjuna. If the mind follows every pull of the senses, He said, it loses its wisdom, like a boat pushed around by the wind.",
+        "b8": "So choose where your attention goes, before the wind chooses for you.",
+        "b9": "Pick one clear task, and give it your full focus.",
+        "b10": "Let your mind hold the oars, steady and calm.",
+        "b11": "Steer your mind. Don't let it drift."
+      }
+    }
+  }
+}

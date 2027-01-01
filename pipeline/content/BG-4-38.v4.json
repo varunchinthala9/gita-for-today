@@ -1,0 +1,86 @@
+{
+  "id": "BG-4-38",
+  "chapter": 4,
+  "verse": 38,
+  "sanskrit": [
+    "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते ।",
+    "तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति ॥"
+  ],
+  "english": [
+    "Truly, nothing in this world purifies like knowledge.",
+    "One perfected in yoga finds it within himself, in time."
+  ],
+  "beats": [
+    {
+      "shot": "dusty_grad_cap",
+      "key": "b1"
+    },
+    {
+      "shot": "new_system_popup",
+      "key": "b2"
+    },
+    {
+      "shot": "guitar_corner_doubt",
+      "key": "b3"
+    },
+    {
+      "shot": "palm_leaf_library",
+      "key": "b4"
+    },
+    {
+      "shot": "shloka_inkwell",
+      "key": "b5",
+      "sanskrit": 0,
+      "pre": 1.7
+    },
+    {
+      "shot": "shloka_inkwell",
+      "key": "b6",
+      "sanskrit": 1,
+      "pre": 1.7
+    },
+    {
+      "shot": "krishna_rock_dawn",
+      "key": "b7"
+    },
+    {
+      "shot": "podcast_morning_walk",
+      "key": "b8"
+    },
+    {
+      "shot": "hand_raised_workshop",
+      "key": "b9"
+    },
+    {
+      "shot": "seedling_windowsill",
+      "key": "b10"
+    },
+    {
+      "shot": "takeaway_inkwell",
+      "key": "b11",
+      "big": true
+    }
+  ],
+  "caption": "Think it's too late to learn something new? 📚\n\n\"Truly, nothing in this world purifies like knowledge.\" (Bhagavad Gita 4.38)\n\nLearn one small thing today, and let understanding grow with time.\n\nSend this to someone starting something new.\n\n#bhagavadgita #gita #krishna #shloka #learning #knowledge #growthmindset #selfimprovement #curiosity #neverstoplearning #spirituality #hinduism #sanatandharma #wisdom #dailyquotes",
+  "lang": {
+    "en": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+0%",
+      "continuous": true,
+      "cta": "One shloka a day · Follow",
+      "lines": {
+        "b1": "Somewhere after school, you stopped learning new things.",
+        "b2": "New tools arrive at work, and you quietly feel left behind.",
+        "b3": "And a voice says: it's too late to start now.",
+        "b4": "Krishna spoke about knowledge in a special way.",
+        "b5": "Truly, nothing in this world purifies like knowledge.",
+        "b6": "One perfected in yoga finds it within himself, in time.",
+        "b7": "Krishna told Arjuna that real knowledge clears away confusion like nothing else. And it is found with time, by one who keeps practising.",
+        "b8": "So learn one small thing every day.",
+        "b9": "Ask questions, even when you feel like a beginner.",
+        "b10": "Give it time. Understanding grows quietly, like a seed.",
+        "b11": "Keep learning. Nothing clears the mind like it."
+      }
+    }
+  }
+}

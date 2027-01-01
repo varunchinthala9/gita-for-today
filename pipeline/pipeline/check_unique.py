@@ -31,7 +31,7 @@ def main(vid, content=None):
         c = json.load(open(content, encoding="utf-8"))
         if norm(c["sanskrit"][0]) in lines:
             sys.exit(f"DUPLICATE: same Sanskrit text as {lines[norm(c['sanskrit'][0])]}.")
-    print(f"OK: BG {key(vid)} is new. Already used: " + ", ".join(sorted(used, key=lambda k: tuple(map(int, k.split('.'))))))
+    print(f"OK: BG {key(vid)} is new. Already used: " + ", ".join(sorted(used, key=lambda k: tuple(int(x) for x in k.split('.')) if re.fullmatch(r"\d+\.\d+", k) else (999, 0))))
 
 
 if __name__ == "__main__":
