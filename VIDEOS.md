@@ -51,8 +51,8 @@ Every shloka appears once. `pipeline/pipeline/check_unique.py` refuses repeats.
 | 45 | BG 9.22 | Do your part. Trust Him with the rest. | Posted | 2026-12-30 19:38 | अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते । |
 | 46 | BG 3.37 | Know the enemy. Then you can win. | Posted | 2026-12-31 16:37 | काम एष क्रोध एष रजोगुणसमुद्भवः । |
 | 47 | BG 6.16 | Not too much. Not too little. Steady. | Posted | 2026-12-31 19:37 | नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । |
-| 48 | BG 2.55 | Content within. Steady without. | Queued |  | प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् । |
-| 49 | BG 18.63 | Reflect deeply. Then choose freely. | Queued |  | इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया । |
+| 48 | BG 2.55 | Content within. Steady without. | Posted | 2027-01-01 16:37 | प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् । |
+| 49 | BG 18.63 | Reflect deeply. Then choose freely. | Posted | 2027-01-01 19:38 | इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया । |
 | 50 | BG 2027 |  | Posted | 2027-01-01 00:17 |  |
 | 51 | BG 2027.recited |  | Posted | 2027-01-01 04:33 |  |
 | 52 | BG 2.67 | Steer your mind. Don't let it drift. | Queued |  | इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते । |
